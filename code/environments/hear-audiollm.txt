@@ -1,0 +1,9 @@
+# Validated Stage 3 Qwen3-Omni Transformers evaluation on 8 x RTX 5090.
+torch==2.13.0
+torchaudio==2.11.0
+transformers==5.15.0
+accelerate==1.14.0
+qwen-omni-utils==0.0.9
+soundfile==0.14.0
+librosa==0.11.0
+scipy==1.15.3

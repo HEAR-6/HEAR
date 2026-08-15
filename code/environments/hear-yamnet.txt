@@ -1,0 +1,9 @@
+# YAMNet; reference deployment versions. tensorflow-hub 0.16 still needs
+# pkg_resources, hence the explicit setuptools version.
+setuptools==80.10.2
+tensorflow==2.21.0
+tensorflow-hub==0.16.1
+soundfile==0.14.0
+resampy==0.4.3
+pandas==2.3.3
+numpy==2.2.6

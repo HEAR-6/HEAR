@@ -1,0 +1,42 @@
+# Local config (may contain machine-specific paths)
+code/config.env
+
+# Private deployment/rebuttal workspace (present next to code/ on the server)
+/experiment/
+
+# Runtime data (the tracked interface example lives in code/example/)
+code/data/
+runtime_data/
+
+# Legacy paths (if any remain)
+**/pipeline_runs/
+**/input_for_model/
+**/input_for_model_new/
+
+# Tool experiment artifacts
+**/outputs/
+**/__pycache__/
+**/.cache/
+**/.DS_Store
+**/._*
+*.log
+
+# Validation WAVs must not be published before per-item provenance and
+# redistribution permissions have been completed in manifest.csv.
+/evaluation_assets/
+evaluation_assets/validation_set/audio/audio_human/*.wav
+evaluation_assets/validation_set/audio/audio_machine/*.wav
+evaluation_assets/validation_set/audio/assembly_report.json
+
+# Model weights and generated third-party executables are installed by
+# code/scripts/download_assets.py and code/scripts/build_praat.sh.
+*.pt
+*.model
+*.npy
+*.pth
+*.ckpt
+code/1_Acoustic_Observation_Extraction/Extraction_tools/Librosa_and_praat/praat_barren
+code/models/
+
+# Docs (optional local copies)
+docs/

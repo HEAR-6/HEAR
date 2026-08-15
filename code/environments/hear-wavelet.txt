@@ -1,0 +1,9 @@
+# Wavelet prosody labeling; reference deployment versions.
+numpy==2.2.6
+scipy==1.15.3
+soundfile==0.14.0
+librosa==0.11.0
+matplotlib==3.10.9
+PyYAML==6.0.3
+pycwt==0.5.0b0
+tgt==1.5

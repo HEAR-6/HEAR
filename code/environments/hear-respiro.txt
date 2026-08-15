@@ -1,0 +1,7 @@
+# Respiro-en breath detection; reference deployment versions.
+torch==2.13.0
+torchaudio==2.11.0
+librosa==0.11.0
+numpy==2.2.6
+intervaltree==3.2.1
+matplotlib==3.10.9

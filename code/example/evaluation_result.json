@@ -1,0 +1,48 @@
+{
+  "evaluations": [
+    {
+      "dimension": "Rhythm & Pacing",
+      "rating": 4,
+      "reason": "Natural variations in speed and pauses, including intentional repetition ('they need to they need to') and rhythmic phrasing ('yes, yes'), though minor metronomic tendencies in longer segments."
+    },
+    {
+      "dimension": "Paralinguistic Cues",
+      "rating": 5,
+      "reason": "Authentic fillers ('uh'), conversational repetitions ('thank you' twice), and genuine laughter blended naturally into the speech flow."
+    },
+    {
+      "dimension": "Non-lexical Vocal Sounds",
+      "rating": 4,
+      "reason": "Subtle breathiness and vocal tension present, though slight artificiality in pause durations during complex phrases like 'keep making books into movies'."
+    },
+    {
+      "dimension": "Identity Consistency",
+      "rating": 5,
+      "reason": "Stable vocal quality, tone, and emotional cadence throughout the clip with no identity drift or unnatural shifts."
+    },
+    {
+      "dimension": "Stress & Intonation",
+      "rating": 4,
+      "reason": "Emphasis aligns with conversational meaning (e.g., 'good catch' and 'hollywood'), with natural pitch variations, though occasional flatness in filler words like 'uh'."
+    },
+    {
+      "dimension": "Acoustic Realism",
+      "rating": 4,
+      "reason": "Clean background lacks ambient noise but is offset by highly authentic speech patterns; 'Inside, small room' context aligns with natural vocal resonance."
+    },
+    {
+      "dimension": "Difficult-content Handling",
+      "rating": 4,
+      "reason": "Maintains natural flow during complex phrases ('books into movies') with subtle disfluencies rather than breaking down or over-rehearsing."
+    },
+    {
+      "dimension": "Error Correction",
+      "rating": 5,
+      "reason": "Natural self-correction ('I messed up my words') and hesitant repetition ('they need to they need to') mirror authentic human monitoring without robotic flawlessness."
+    }
+  ],
+  "overall_human_likeness": {
+    "rating": 4,
+    "reason": "Strong conversational authenticity with human-like errors and fillers, though minimal background noise slightly reduces environmental realism; overall indistinguishable from natural speech for average listeners."
+  }
+}

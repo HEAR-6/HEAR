@@ -1,0 +1,214 @@
+{
+  "global_tags": {"duration_tag": "very_long","word_count_tag": "very_many","speed_tag": "medium","speech_dominance_tag": "speech_dominant","strength_tag": "medium","prominence_tag": "scattered","end_boundary_mode_tag": "very_strong","rt60_tag": "not_assessable","jitter_tag": "slightly_high","shimmer_tag": "slightly_high","hnr_tag": "normal","pitch_variation_tag": "varied","mfcc_variation_tag": "highly_variable","acoustic_realism_tag": "no_rule_based_warning","speaker_stability_tag": "speaker_unstable"},
+  "word_level": [
+    {
+      "token": "yes","start": 0.34,"end": 0.78,"duration_tag": "long",
+      "stress_tag": "strong","boundary_tag": "strong","gap_after_tag": "short","repeat_with_next": true,"segment_break": true
+    },
+    {
+      "token": "yes","start": 0.81,"end": 1.17,"duration_tag": "long",
+      "stress_tag": "strong","boundary_tag": "medium","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "you're","start": 1.17,"end": 1.34,"duration_tag": "medium",
+      "stress_tag": "weak","boundary_tag": "very_weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "right","start": 1.34,"end": 1.57,"duration_tag": "medium",
+      "stress_tag": "weak","boundary_tag": "medium","gap_after_tag": "short","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "i","start": 1.6,"end": 1.72,"duration_tag": "medium",
+      "stress_tag": "weak","boundary_tag": "very_weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "messed","start": 1.72,"end": 2.01,"duration_tag": "medium",
+      "stress_tag": "weak","boundary_tag": "medium","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "up","start": 2.01,"end": 2.09,"duration_tag": "short",
+      "stress_tag": "weak","boundary_tag": "weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "my","start": 2.09,"end": 2.23,"duration_tag": "medium",
+      "stress_tag": "very_weak","boundary_tag": "very_weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "words","start": 2.23,"end": 2.58,"duration_tag": "long",
+      "stress_tag": "weak","boundary_tag": "medium","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "there","start": 2.58,"end": 2.87,"duration_tag": "medium",
+      "stress_tag": "weak","boundary_tag": "very_strong","gap_after_tag": "long","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "thank","start": 3.4,"end": 3.7,"duration_tag": "long",
+      "stress_tag": "strong","boundary_tag": "weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "you","start": 3.7,"end": 3.79,"duration_tag": "short",
+      "stress_tag": "very_weak","boundary_tag": "strong","gap_after_tag": "very_long","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "yep","start": 4.68,"end": 4.92,"duration_tag": "medium",
+      "stress_tag": "very_strong","boundary_tag": "strong","gap_after_tag": "short","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "thank","start": 4.96,"end": 5.27,"duration_tag": "long",
+      "stress_tag": "strong","boundary_tag": "weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "you","start": 5.27,"end": 5.39,"duration_tag": "medium",
+      "stress_tag": "weak","boundary_tag": "strong","gap_after_tag": "very_long","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "good","start": 6.59,"end": 6.75,"duration_tag": "medium",
+      "stress_tag": "very_strong","boundary_tag": "weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "catch","start": 6.75,"end": 7.1,"duration_tag": "long",
+      "stress_tag": "weak","boundary_tag": "strong","gap_after_tag": "very_long","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "so","start": 7.9,"end": 8.4,"duration_tag": "long",
+      "stress_tag": "weak","boundary_tag": "strong","gap_after_tag": "very_long","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "hollywood","start": 9.54,"end": 10.83,"duration_tag": "very_long",
+      "stress_tag": "strong","boundary_tag": "strong","gap_after_tag": "none","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "has","start": 10.83,"end": 10.92,"duration_tag": "short",
+      "stress_tag": "weak","boundary_tag": "strong","gap_after_tag": "medium","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "this","start": 11.12,"end": 11.28,"duration_tag": "medium",
+      "stress_tag": "weak","boundary_tag": "weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "thing","start": 11.28,"end": 11.57,"duration_tag": "medium",
+      "stress_tag": "strong","boundary_tag": "very_strong","gap_after_tag": "short","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "where","start": 11.66,"end": 12.29,"duration_tag": "long",
+      "stress_tag": "medium","boundary_tag": "strong","gap_after_tag": "short","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "they","start": 12.36,"end": 12.59,"duration_tag": "medium",
+      "stress_tag": "very_strong","boundary_tag": "very_strong","gap_after_tag": "medium","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "keep","start": 12.71,"end": 13.01,"duration_tag": "long",
+      "stress_tag": "medium","boundary_tag": "weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "making","start": 13.01,"end": 13.67,"duration_tag": "long",
+      "stress_tag": "very_weak","boundary_tag": "very_weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "books","start": 13.67,"end": 13.8,"duration_tag": "medium",
+      "stress_tag": "medium","boundary_tag": "very_strong","gap_after_tag": "medium","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "into","start": 13.97,"end": 14.2,"duration_tag": "medium",
+      "stress_tag": "medium","boundary_tag": "very_weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "movies","start": 14.2,"end": 14.46,"duration_tag": "medium",
+      "stress_tag": "medium","boundary_tag": "very_strong","gap_after_tag": "medium","repeat_with_next": false,"segment_break": true
+    },
+    {
+      "token": "and","start": 14.59,"end": 14.68,"duration_tag": "short",
+      "stress_tag": "very_weak","boundary_tag": "very_weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "they","start": 14.68,"end": 14.77,"duration_tag": "short",
+      "stress_tag": "very_weak","boundary_tag": "very_weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "need","start": 14.77,"end": 14.89,"duration_tag": "medium",
+      "stress_tag": "weak","boundary_tag": "very_weak","gap_after_tag": "none","repeat_with_next": false,"segment_break": false
+    },
+    {
+      "token": "to","start": 14.89,"end": 15.0,"duration_tag": "medium",
+      "stress_tag": "very_weak","boundary_tag": "strong","gap_after_tag": "none","repeat_with_next": false,"segment_break": true
+    }
+  ],
+  "segment_level": [
+    {
+      "segment_id": 1,"start": 0.34,"end": 0.78,"segment_text": "yes","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "medium","end_boundary_tag": "strong","pause_after_tag": "short","repeat_flag": "yes","stress_profile": "dominant","secondary_label_mode": "Narration, monologue","frame_state_tag": "speech_dominant","speaker_stability_tag": "not_assessable",
+      "strong_stress_tokens": ["yes"],"strong_boundary_tokens": ["yes"]
+    },
+    {
+      "segment_id": 2,"start": 0.81,"end": 2.87,"segment_text": "yes you're right i messed up my words there","duration_tag": "medium","word_count_tag": "some",
+      "tempo_tag": "fast","end_boundary_tag": "very_strong","pause_after_tag": "long","repeat_flag": "no","stress_profile": "scattered","secondary_label_mode": "Narration, monologue","frame_state_tag": "speech_dominant","speaker_stability_tag": "not_assessable",
+      "strong_stress_tokens": ["yes"],"strong_boundary_tokens": ["there"]
+    },
+    {
+      "segment_id": 3,"start": 3.4,"end": 3.79,"segment_text": "thank you","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "very_fast","end_boundary_tag": "strong","pause_after_tag": "very_long","repeat_flag": "no","stress_profile": "dominant","secondary_label_mode": null,"frame_state_tag": "speech_dominant","speaker_stability_tag": "unstable",
+      "strong_stress_tokens": ["thank"],"strong_boundary_tokens": ["you"]
+    },
+    {
+      "segment_id": 4,"start": 4.68,"end": 4.92,"segment_text": "yep","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "fast","end_boundary_tag": "strong","pause_after_tag": "short","repeat_flag": "no","stress_profile": "dominant","secondary_label_mode": "Narration, monologue","frame_state_tag": "speech_dominant","speaker_stability_tag": "unstable",
+      "strong_stress_tokens": ["yep"],"strong_boundary_tokens": ["yep"]
+    },
+    {
+      "segment_id": 5,"start": 4.96,"end": 5.39,"segment_text": "thank you","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "fast","end_boundary_tag": "strong","pause_after_tag": "very_long","repeat_flag": "no","stress_profile": "dominant","secondary_label_mode": "Inside, small room","frame_state_tag": "speech_dominant","speaker_stability_tag": "unstable",
+      "strong_stress_tokens": ["thank"],"strong_boundary_tokens": ["you"]
+    },
+    {
+      "segment_id": 6,"start": 6.59,"end": 7.1,"segment_text": "good catch","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "fast","end_boundary_tag": "strong","pause_after_tag": "very_long","repeat_flag": "no","stress_profile": "dominant","secondary_label_mode": "Narration, monologue","frame_state_tag": "speech_dominant","speaker_stability_tag": "unstable",
+      "strong_stress_tokens": ["good"],"strong_boundary_tokens": ["catch"]
+    },
+    {
+      "segment_id": 7,"start": 7.9,"end": 8.4,"segment_text": "so","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "medium","end_boundary_tag": "strong","pause_after_tag": "very_long","repeat_flag": "no","stress_profile": "dominant","secondary_label_mode": "Inside, small room","frame_state_tag": "speech_dominant","speaker_stability_tag": "unstable",
+      "strong_stress_tokens": [],"strong_boundary_tokens": ["so"]
+    },
+    {
+      "segment_id": 8,"start": 9.54,"end": 10.83,"segment_text": "hollywood","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "very_slow","end_boundary_tag": "strong","pause_after_tag": "none","repeat_flag": "no","stress_profile": "dominant","secondary_label_mode": "Narration, monologue","frame_state_tag": "speech_dominant","speaker_stability_tag": "stable",
+      "strong_stress_tokens": ["hollywood"],"strong_boundary_tokens": ["hollywood"]
+    },
+    {
+      "segment_id": 9,"start": 10.83,"end": 10.92,"segment_text": "has","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "very_fast","end_boundary_tag": "strong","pause_after_tag": "medium","repeat_flag": "no","stress_profile": "dominant","secondary_label_mode": null,"frame_state_tag": "speech_dominant","speaker_stability_tag": "stable",
+      "strong_stress_tokens": [],"strong_boundary_tokens": ["has"]
+    },
+    {
+      "segment_id": 10,"start": 11.12,"end": 11.57,"segment_text": "this thing","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "fast","end_boundary_tag": "very_strong","pause_after_tag": "short","repeat_flag": "no","stress_profile": "dominant","secondary_label_mode": "Conversation","frame_state_tag": "speech_dominant","speaker_stability_tag": "stable",
+      "strong_stress_tokens": ["thing"],"strong_boundary_tokens": ["thing"]
+    },
+    {
+      "segment_id": 11,"start": 11.66,"end": 12.29,"segment_text": "where","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "slow","end_boundary_tag": "strong","pause_after_tag": "short","repeat_flag": "no","stress_profile": "dominant","secondary_label_mode": "Conversation","frame_state_tag": "speech_dominant","speaker_stability_tag": "stable",
+      "strong_stress_tokens": [],"strong_boundary_tokens": ["where"]
+    },
+    {
+      "segment_id": 12,"start": 12.36,"end": 12.59,"segment_text": "they","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "fast","end_boundary_tag": "very_strong","pause_after_tag": "medium","repeat_flag": "no","stress_profile": "dominant","secondary_label_mode": "Conversation","frame_state_tag": "speech_dominant","speaker_stability_tag": "stable",
+      "strong_stress_tokens": ["they"],"strong_boundary_tokens": ["they"]
+    },
+    {
+      "segment_id": 13,"start": 12.71,"end": 13.8,"segment_text": "keep making books","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "medium","end_boundary_tag": "very_strong","pause_after_tag": "medium","repeat_flag": "no","stress_profile": "scattered","secondary_label_mode": "Narration, monologue","frame_state_tag": "speech_dominant","speaker_stability_tag": "stable",
+      "strong_stress_tokens": [],"strong_boundary_tokens": ["books"]
+    },
+    {
+      "segment_id": 14,"start": 13.97,"end": 14.46,"segment_text": "into movies","duration_tag": "short","word_count_tag": "few",
+      "tempo_tag": "fast","end_boundary_tag": "very_strong","pause_after_tag": "medium","repeat_flag": "no","stress_profile": "dominant","secondary_label_mode": "Conversation","frame_state_tag": "speech_dominant","speaker_stability_tag": "stable",
+      "strong_stress_tokens": [],"strong_boundary_tokens": ["movies"]
+    },
+    {
+      "segment_id": 15,"start": 14.59,"end": 15.0,"segment_text": "and they need to","duration_tag": "short","word_count_tag": "some",
+      "tempo_tag": "very_fast","end_boundary_tag": "strong","pause_after_tag": "none","repeat_flag": "no","stress_profile": "scattered","secondary_label_mode": null,"frame_state_tag": "speech_dominant","speaker_stability_tag": "stable",
+      "strong_stress_tokens": [],"strong_boundary_tokens": ["to"]
+    }
+  ]
+}

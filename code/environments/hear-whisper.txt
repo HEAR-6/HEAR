@@ -1,0 +1,8 @@
+# Whisper Large-v3 transcription; reference deployment versions.
+torch==2.13.0
+torchaudio==2.11.0
+transformers==5.15.0
+accelerate==1.14.0
+soundfile==0.14.0
+huggingface_hub[cli]
+tqdm==4.70.0

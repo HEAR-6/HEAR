@@ -1,0 +1,19 @@
+name: Validate HEAR code
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+      - name: Validate example interfaces
+        run: |
+          python code/scripts/validate_example.py
+      - name: Compile Python sources
+        run: python -m compileall -q code

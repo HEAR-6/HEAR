@@ -1,0 +1,505 @@
+{
+  "duration": 15.0,
+  "transcription": { "text": "Yes, yes, you're right. I messed up my words there. Thank you. Yep, thank you. Good catch. So Hollywood has this thing where they keep making books into movies and they need to" },
+  "alignment": {
+    "words": [
+      {
+        "text": "yes", "start": 0.34, "end": 0.78,
+        "prosody": { "stress": 0.935, "boundary_score": 1.13 }
+      },
+      {
+        "text": "yes", "start": 0.81, "end": 1.17,
+        "prosody": { "stress": 0.953, "boundary_score": 0.711 }
+      },
+      {
+        "text": "you're", "start": 1.17, "end": 1.34,
+        "prosody": { "stress": 0.511, "boundary_score": 0.049 }
+      },
+      {
+        "text": "right", "start": 1.34, "end": 1.57,
+        "prosody": { "stress": 0.347, "boundary_score": 0.638 }
+      },
+      {
+        "text": "i", "start": 1.6, "end": 1.72,
+        "prosody": { "stress": 0.438, "boundary_score": 0.013 }
+      },
+      {
+        "text": "messed", "start": 1.72, "end": 2.01,
+        "prosody": { "stress": 0.314, "boundary_score": 0.57 }
+      },
+      {
+        "text": "up", "start": 2.01, "end": 2.09,
+        "prosody": { "stress": 0.38, "boundary_score": 0.152 }
+      },
+      {
+        "text": "my", "start": 2.09, "end": 2.23,
+        "prosody": { "stress": 0.115, "boundary_score": 0.0 }
+      },
+      {
+        "text": "words", "start": 2.23, "end": 2.58,
+        "prosody": { "stress": 0.326, "boundary_score": 0.495 }
+      },
+      {
+        "text": "there", "start": 2.58, "end": 2.87,
+        "prosody": { "stress": 0.585, "boundary_score": 1.357 }
+      },
+      {
+        "text": "thank", "start": 3.4, "end": 3.7,
+        "prosody": { "stress": 1.144, "boundary_score": 0.246 }
+      },
+      {
+        "text": "you", "start": 3.7, "end": 3.79,
+        "prosody": { "stress": 0.226, "boundary_score": 0.874 }
+      },
+      {
+        "text": "yep", "start": 4.68, "end": 4.92,
+        "prosody": { "stress": 1.29, "boundary_score": 0.974 }
+      },
+      {
+        "text": "thank", "start": 4.96, "end": 5.27,
+        "prosody": { "stress": 0.928, "boundary_score": 0.186 }
+      },
+      {
+        "text": "you", "start": 5.27, "end": 5.39,
+        "prosody": { "stress": 0.418, "boundary_score": 0.941 }
+      },
+      {
+        "text": "good", "start": 6.59, "end": 6.75,
+        "prosody": { "stress": 1.242, "boundary_score": 0.175 }
+      },
+      {
+        "text": "catch", "start": 6.75, "end": 7.1,
+        "prosody": { "stress": 0.398, "boundary_score": 0.892 }
+      },
+      {
+        "text": "so", "start": 7.9, "end": 8.4,
+        "prosody": { "stress": 0.567, "boundary_score": 1.054 }
+      },
+      {
+        "text": "hollywood", "start": 9.54, "end": 10.83,
+        "prosody": { "stress": 1.039, "boundary_score": 0.856 }
+      },
+      {
+        "text": "has", "start": 10.83, "end": 10.92,
+        "prosody": { "stress": 0.525, "boundary_score": 0.864 }
+      },
+      {
+        "text": "this", "start": 11.12, "end": 11.28,
+        "prosody": { "stress": 0.547, "boundary_score": 0.264 }
+      },
+      {
+        "text": "thing", "start": 11.28, "end": 11.57,
+        "prosody": { "stress": 0.983, "boundary_score": 1.628 }
+      },
+      {
+        "text": "where", "start": 11.66, "end": 12.29,
+        "prosody": { "stress": 0.703, "boundary_score": 1.063 }
+      },
+      {
+        "text": "they", "start": 12.36, "end": 12.59,
+        "prosody": { "stress": 1.734, "boundary_score": 1.735 }
+      },
+      {
+        "text": "keep", "start": 12.71, "end": 13.01,
+        "prosody": { "stress": 0.892, "boundary_score": 0.267 }
+      },
+      {
+        "text": "making", "start": 13.01, "end": 13.67,
+        "prosody": { "stress": 0.237, "boundary_score": 0.0 }
+      },
+      {
+        "text": "books", "start": 13.67, "end": 13.8,
+        "prosody": { "stress": 0.839, "boundary_score": 2.068 }
+      },
+      {
+        "text": "into", "start": 13.97, "end": 14.2,
+        "prosody": { "stress": 0.847, "boundary_score": 0.0 }
+      },
+      {
+        "text": "movies", "start": 14.2, "end": 14.46,
+        "prosody": { "stress": 0.705, "boundary_score": 1.256 }
+      },
+      {
+        "text": "and", "start": 14.59, "end": 14.68,
+        "prosody": { "stress": 0.004, "boundary_score": 0.0 }
+      },
+      {
+        "text": "they", "start": 14.68, "end": 14.77,
+        "prosody": { "stress": 0.074, "boundary_score": 0.0 }
+      },
+      {
+        "text": "need", "start": 14.77, "end": 14.89,
+        "prosody": { "stress": 0.357, "boundary_score": 0.06 }
+      },
+      {
+        "text": "to", "start": 14.89, "end": 15.0,
+        "prosody": { "stress": 0.002, "boundary_score": 1.0 }
+      }
+    ]
+  },
+  "breath_detection": {
+    "threshold": 0.064, "min_length_ms": 20.0,
+    "intervals": [
+      {"start": 2.88, "end": 3.41, "duration": 0.53},
+      {"start": 4.12, "end": 4.67, "duration": 0.55},
+      {"start": 5.56, "end": 6.58, "duration": 1.02},
+      {"start": 7.14, "end": 7.88, "duration": 0.74},
+      {"start": 8.56, "end": 9.19, "duration": 0.63}
+    ]
+  },
+  "audio_classification": {
+    "source": "yamnet_frame_level", "frame_interval_sec": 0.48,
+    "frames": [
+      {
+        "frame": 0, "time_sec": 0.0,
+        "top5": [
+          {"class": "Speech", "score": 0.999, "index": 0},
+          {"class": "Conversation", "score": 0.033, "index": 2},
+          {"class": "Narration, monologue", "score": 0.018, "index": 3},
+          {"class": "Inside, small room", "score": 0.006, "index": 500},
+          {"class": "Child speech, kid speaking", "score": 0.003, "index": 1}
+        ]
+      },
+      {
+        "frame": 1, "time_sec": 0.48,
+        "top5": [
+          {"class": "Speech", "score": 1.0, "index": 0},
+          {"class": "Narration, monologue", "score": 0.06, "index": 3},
+          {"class": "Conversation", "score": 0.011, "index": 2},
+          {"class": "Inside, small room", "score": 0.002, "index": 500},
+          {"class": "Speech synthesizer", "score": 0.001, "index": 5}
+        ]
+      },
+      {
+        "frame": 2, "time_sec": 0.96,
+        "top5": [
+          {"class": "Speech", "score": 1.0, "index": 0},
+          {"class": "Narration, monologue", "score": 0.038, "index": 3},
+          {"class": "Conversation", "score": 0.007, "index": 2},
+          {"class": "Inside, small room", "score": 0.002, "index": 500},
+          {"class": "Inside, large room or hall", "score": 0.001, "index": 501}
+        ]
+      },
+      {
+        "frame": 3, "time_sec": 1.44,
+        "top5": [
+          {"class": "Speech", "score": 1.0, "index": 0},
+          {"class": "Narration, monologue", "score": 0.001, "index": 3},
+          {"class": "Inside, small room", "score": 0.001, "index": 500},
+          {"class": "Inside, large room or hall", "score": 0.0, "index": 501},
+          {"class": "Conversation", "score": 0.0, "index": 2}
+        ]
+      },
+      {
+        "frame": 4, "time_sec": 1.92,
+        "top5": [
+          {"class": "Speech", "score": 1.0, "index": 0},
+          {"class": "Narration, monologue", "score": 0.012, "index": 3},
+          {"class": "Inside, small room", "score": 0.0, "index": 500},
+          {"class": "Inside, large room or hall", "score": 0.0, "index": 501},
+          {"class": "Conversation", "score": 0.0, "index": 2}
+        ]
+      },
+      {
+        "frame": 5, "time_sec": 2.4,
+        "top5": [
+          {"class": "Speech", "score": 1.0, "index": 0},
+          {"class": "Narration, monologue", "score": 0.009, "index": 3},
+          {"class": "Inside, small room", "score": 0.001, "index": 500},
+          {"class": "Inside, large room or hall", "score": 0.0, "index": 501},
+          {"class": "Outside, rural or natural", "score": 0.0, "index": 504}
+        ]
+      },
+      {
+        "frame": 6, "time_sec": 2.88,
+        "top5": [
+          {"class": "Speech", "score": 0.999, "index": 0},
+          {"class": "Narration, monologue", "score": 0.094, "index": 3},
+          {"class": "Inside, small room", "score": 0.006, "index": 500},
+          {"class": "Conversation", "score": 0.006, "index": 2},
+          {"class": "Inside, large room or hall", "score": 0.002, "index": 501}
+        ]
+      },
+      {
+        "frame": 7, "time_sec": 3.36,
+        "top5": [
+          {"class": "Speech", "score": 0.984, "index": 0},
+          {"class": "Child speech, kid speaking", "score": 0.024, "index": 1},
+          {"class": "Conversation", "score": 0.021, "index": 2},
+          {"class": "Inside, small room", "score": 0.018, "index": 500},
+          {"class": "Speech synthesizer", "score": 0.011, "index": 5}
+        ]
+      },
+      {
+        "frame": 8, "time_sec": 3.84,
+        "top5": [
+          {"class": "Speech", "score": 0.846, "index": 0},
+          {"class": "Inside, small room", "score": 0.057, "index": 500},
+          {"class": "Child speech, kid speaking", "score": 0.049, "index": 1},
+          {"class": "Hiccup", "score": 0.036, "index": 54},
+          {"class": "Sneeze", "score": 0.032, "index": 44}
+        ]
+      },
+      {
+        "frame": 9, "time_sec": 4.32,
+        "top5": [
+          {"class": "Speech", "score": 0.998, "index": 0},
+          {"class": "Narration, monologue", "score": 0.008, "index": 3},
+          {"class": "Inside, small room", "score": 0.002, "index": 500},
+          {"class": "Conversation", "score": 0.001, "index": 2},
+          {"class": "Speech synthesizer", "score": 0.0, "index": 5}
+        ]
+      },
+      {
+        "frame": 10, "time_sec": 4.8,
+        "top5": [
+          {"class": "Speech", "score": 0.998, "index": 0},
+          {"class": "Narration, monologue", "score": 0.015, "index": 3},
+          {"class": "Inside, small room", "score": 0.001, "index": 500},
+          {"class": "Conversation", "score": 0.0, "index": 2},
+          {"class": "Inside, large room or hall", "score": 0.0, "index": 501}
+        ]
+      },
+      {
+        "frame": 11, "time_sec": 5.28,
+        "top5": [
+          {"class": "Speech", "score": 0.971, "index": 0},
+          {"class": "Inside, small room", "score": 0.039, "index": 500},
+          {"class": "Child speech, kid speaking", "score": 0.006, "index": 1},
+          {"class": "Conversation", "score": 0.006, "index": 2},
+          {"class": "Inside, large room or hall", "score": 0.003, "index": 501}
+        ]
+      },
+      {
+        "frame": 12, "time_sec": 5.76,
+        "top5": [
+          {"class": "Speech", "score": 0.912, "index": 0},
+          {"class": "Inside, small room", "score": 0.061, "index": 500},
+          {"class": "Child speech, kid speaking", "score": 0.02, "index": 1},
+          {"class": "Whispering", "score": 0.005, "index": 12},
+          {"class": "Inside, large room or hall", "score": 0.004, "index": 501}
+        ]
+      },
+      {
+        "frame": 13, "time_sec": 6.24,
+        "top5": [
+          {"class": "Speech", "score": 0.998, "index": 0},
+          {"class": "Narration, monologue", "score": 0.081, "index": 3},
+          {"class": "Conversation", "score": 0.005, "index": 2},
+          {"class": "Inside, small room", "score": 0.004, "index": 500},
+          {"class": "Speech synthesizer", "score": 0.002, "index": 5}
+        ]
+      },
+      {
+        "frame": 14, "time_sec": 6.72,
+        "top5": [
+          {"class": "Speech", "score": 0.995, "index": 0},
+          {"class": "Narration, monologue", "score": 0.017, "index": 3},
+          {"class": "Inside, small room", "score": 0.006, "index": 500},
+          {"class": "Conversation", "score": 0.001, "index": 2},
+          {"class": "Inside, large room or hall", "score": 0.001, "index": 501}
+        ]
+      },
+      {
+        "frame": 15, "time_sec": 7.2,
+        "top5": [
+          {"class": "Speech", "score": 0.418, "index": 0},
+          {"class": "Inside, small room", "score": 0.046, "index": 500},
+          {"class": "Inside, large room or hall", "score": 0.007, "index": 501},
+          {"class": "Groan", "score": 0.004, "index": 33},
+          {"class": "Sigh", "score": 0.002, "index": 23}
+        ]
+      },
+      {
+        "frame": 16, "time_sec": 7.68,
+        "top5": [
+          {"class": "Speech", "score": 0.796, "index": 0},
+          {"class": "Inside, small room", "score": 0.046, "index": 500},
+          {"class": "Whimper", "score": 0.042, "index": 21},
+          {"class": "Crying, sobbing", "score": 0.024, "index": 19},
+          {"class": "Inside, large room or hall", "score": 0.005, "index": 501}
+        ]
+      },
+      {
+        "frame": 17, "time_sec": 8.16,
+        "top5": [
+          {"class": "Speech", "score": 0.982, "index": 0},
+          {"class": "Inside, small room", "score": 0.023, "index": 500},
+          {"class": "Narration, monologue", "score": 0.005, "index": 3},
+          {"class": "Conversation", "score": 0.003, "index": 2},
+          {"class": "Inside, large room or hall", "score": 0.003, "index": 501}
+        ]
+      },
+      {
+        "frame": 18, "time_sec": 8.64,
+        "top5": [
+          {"class": "Speech", "score": 0.42, "index": 0},
+          {"class": "Inside, small room", "score": 0.061, "index": 500},
+          {"class": "Child speech, kid speaking", "score": 0.023, "index": 1},
+          {"class": "Sneeze", "score": 0.003, "index": 44},
+          {"class": "Crying, sobbing", "score": 0.003, "index": 19}
+        ]
+      },
+      {
+        "frame": 19, "time_sec": 9.12,
+        "top5": [
+          {"class": "Speech", "score": 0.981, "index": 0},
+          {"class": "Inside, small room", "score": 0.036, "index": 500},
+          {"class": "Conversation", "score": 0.008, "index": 2},
+          {"class": "Inside, large room or hall", "score": 0.004, "index": 501},
+          {"class": "Narration, monologue", "score": 0.002, "index": 3}
+        ]
+      },
+      {
+        "frame": 20, "time_sec": 9.6,
+        "top5": [
+          {"class": "Speech", "score": 0.998, "index": 0},
+          {"class": "Narration, monologue", "score": 0.005, "index": 3},
+          {"class": "Inside, small room", "score": 0.002, "index": 500},
+          {"class": "Inside, large room or hall", "score": 0.0, "index": 501},
+          {"class": "Conversation", "score": 0.0, "index": 2}
+        ]
+      },
+      {
+        "frame": 21, "time_sec": 10.08,
+        "top5": [
+          {"class": "Speech", "score": 0.958, "index": 0},
+          {"class": "Narration, monologue", "score": 0.007, "index": 3},
+          {"class": "Inside, small room", "score": 0.006, "index": 500},
+          {"class": "Outside, rural or natural", "score": 0.003, "index": 504},
+          {"class": "Radio", "score": 0.002, "index": 519}
+        ]
+      },
+      {
+        "frame": 22, "time_sec": 10.56,
+        "top5": [
+          {"class": "Speech", "score": 0.999, "index": 0},
+          {"class": "Narration, monologue", "score": 0.022, "index": 3},
+          {"class": "Inside, small room", "score": 0.003, "index": 500},
+          {"class": "Conversation", "score": 0.002, "index": 2},
+          {"class": "Speech synthesizer", "score": 0.002, "index": 5}
+        ]
+      },
+      {
+        "frame": 23, "time_sec": 11.04,
+        "top5": [
+          {"class": "Speech", "score": 0.98, "index": 0},
+          {"class": "Inside, small room", "score": 0.007, "index": 500},
+          {"class": "Conversation", "score": 0.006, "index": 2},
+          {"class": "Whimper", "score": 0.004, "index": 21},
+          {"class": "Gasp", "score": 0.003, "index": 39}
+        ]
+      },
+      {
+        "frame": 24, "time_sec": 11.52,
+        "top5": [
+          {"class": "Speech", "score": 0.966, "index": 0},
+          {"class": "Conversation", "score": 0.013, "index": 2},
+          {"class": "Inside, small room", "score": 0.008, "index": 500},
+          {"class": "Speech synthesizer", "score": 0.004, "index": 5},
+          {"class": "Narration, monologue", "score": 0.002, "index": 3}
+        ]
+      },
+      {
+        "frame": 25, "time_sec": 12.0,
+        "top5": [
+          {"class": "Speech", "score": 0.998, "index": 0},
+          {"class": "Conversation", "score": 0.009, "index": 2},
+          {"class": "Inside, small room", "score": 0.007, "index": 500},
+          {"class": "Narration, monologue", "score": 0.003, "index": 3},
+          {"class": "Child speech, kid speaking", "score": 0.001, "index": 1}
+        ]
+      },
+      {
+        "frame": 26, "time_sec": 12.48,
+        "top5": [
+          {"class": "Speech", "score": 0.998, "index": 0},
+          {"class": "Conversation", "score": 0.01, "index": 2},
+          {"class": "Narration, monologue", "score": 0.008, "index": 3},
+          {"class": "Speech synthesizer", "score": 0.004, "index": 5},
+          {"class": "Inside, small room", "score": 0.003, "index": 500}
+        ]
+      },
+      {
+        "frame": 27, "time_sec": 12.96,
+        "top5": [
+          {"class": "Speech", "score": 0.987, "index": 0},
+          {"class": "Inside, small room", "score": 0.009, "index": 500},
+          {"class": "Narration, monologue", "score": 0.007, "index": 3},
+          {"class": "Conversation", "score": 0.005, "index": 2},
+          {"class": "Child speech, kid speaking", "score": 0.004, "index": 1}
+        ]
+      },
+      {
+        "frame": 28, "time_sec": 13.44,
+        "top5": [
+          {"class": "Speech", "score": 0.99, "index": 0},
+          {"class": "Narration, monologue", "score": 0.017, "index": 3},
+          {"class": "Conversation", "score": 0.017, "index": 2},
+          {"class": "Inside, small room", "score": 0.006, "index": 500},
+          {"class": "Inside, large room or hall", "score": 0.001, "index": 501}
+        ]
+      },
+      {
+        "frame": 29, "time_sec": 13.92,
+        "top5": [
+          {"class": "Speech", "score": 0.999, "index": 0},
+          {"class": "Conversation", "score": 0.013, "index": 2},
+          {"class": "Inside, small room", "score": 0.008, "index": 500},
+          {"class": "Narration, monologue", "score": 0.006, "index": 3},
+          {"class": "Inside, large room or hall", "score": 0.001, "index": 501}
+        ]
+      },
+      {
+        "frame": 30, "time_sec": 14.4,
+        "top5": [
+          {"class": "Speech", "score": 0.995, "index": 0},
+          {"class": "Conversation", "score": 0.021, "index": 2},
+          {"class": "Inside, small room", "score": 0.015, "index": 500},
+          {"class": "Narration, monologue", "score": 0.004, "index": 3},
+          {"class": "Inside, large room or hall", "score": 0.001, "index": 501}
+        ]
+      }
+    ]
+  },
+  "speaker_stability_ecapa": {
+    "num_segments": 5,
+    "adjacent_similarities": [
+      0.769,
+      0.752,
+      0.85,
+      0.872
+    ]
+  },
+  "acoustic_features": {
+    "librosa": {
+      "rt60_seconds": null,
+      "time_domain": { "rms": 0.04, "zcr": 0.1 },
+      "frequency_domain": { "spectral_centroid_hz": 1596.72, "spectral_rolloff_hz": 3205.71 },
+      "mfcc": {
+        "coefficients": [
+          {"index": 0, "mean": -342.518, "std": 116.272},
+          {"index": 1, "mean": 72.892, "std": 40.753},
+          {"index": 2, "mean": -8.546, "std": 42.871},
+          {"index": 3, "mean": 26.951, "std": 25.328},
+          {"index": 4, "mean": -11.081, "std": 28.733},
+          {"index": 5, "mean": -2.881, "std": 17.71},
+          {"index": 6, "mean": 0.159, "std": 14.919},
+          {"index": 7, "mean": -10.433, "std": 16.207},
+          {"index": 8, "mean": -5.298, "std": 15.152},
+          {"index": 9, "mean": -8.238, "std": 14.958},
+          {"index": 10, "mean": 3.663, "std": 10.91},
+          {"index": 11, "mean": 2.608, "std": 13.389},
+          {"index": 12, "mean": 1.153, "std": 10.472}
+        ]
+      }
+    },
+    "praat": {
+      "jitter": { "local_percent": 1.84, "rap_percent": 0.678, "ppq5_percent": 0.831 },
+      "shimmer": { "local_percent": 6.653, "local_db": 0.709, "apq3_percent": 1.94 },
+      "hnr_db": 15.02,
+      "fundamental_frequency": { "mean_hz": 258.89, "std_hz": 68.79, "min_hz": 76.0, "max_hz": 547.47 },
+      "formants": { "f1_hz": 757.29, "f2_hz": 1942.99, "f3_hz": 3013.9 }
+    }
+  }
+}

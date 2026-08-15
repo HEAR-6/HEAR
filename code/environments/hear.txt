@@ -1,0 +1,6 @@
+# hear — master environment (unified entry, dispatches hear-* sub-environments)
+# Create: conda create -n hear python=3.10 -y
+# Install: conda activate hear && pip install -r environments/hear.txt
+#
+# This env runs only HEAR dispatcher scripts (stdlib is enough); acoustic tools
+# and AudioLLM inference run in dedicated sub-environments.

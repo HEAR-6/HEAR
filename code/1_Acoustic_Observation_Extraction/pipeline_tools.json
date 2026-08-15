@@ -1,0 +1,247 @@
+{
+  "defaults": {
+    "runner": { "type": "conda", "env": "hear-preprocess" },
+    "timeout_s": 72000
+  },
+  "tools": [
+    {
+      "name": "convert_mp3_to_wav",
+      "workdir": "Extraction_tools/preprocess",
+      "runner": { "type": "conda", "env": "hear-preprocess" },
+      "mode": "per_split_dir",
+      "batch_splits": false,
+      "command": [
+        "python",
+        "convert_mp3_to_wav.py",
+        "{input_dir}",
+        "-o",
+        "{run_root}/convert_mp3_to_wav/{split}",
+        "-r",
+        "--method",
+        "ffmpeg"
+      ],
+      "artifacts": [
+        "{run_root}/convert_mp3_to_wav/{split}/**/*.wav"
+      ]
+    },
+    {
+      "name": "resample_to_16k",
+      "workdir": "Extraction_tools/preprocess",
+      "runner": { "type": "conda", "env": "hear-preprocess" },
+      "mode": "per_split_dir",
+      "batch_splits": true,
+      "command": [
+        "python",
+        "resample_to_16k.py",
+        "{run_root}/convert_mp3_to_wav",
+        "-o",
+        "{run_root}/resample_to_16k",
+        "-r",
+        "--sample-rate",
+        "16000",
+        "--channels",
+        "1",
+        "--method",
+        "ffmpeg",
+        "--workers",
+        "8",
+        "--ffmpeg-threads",
+        "1"
+      ],
+      "artifacts": [
+        "{run_root}/resample_to_16k/**/*.wav"
+      ]
+    },
+    {
+      "name": "whisper_transcribe_lab",
+      "workdir": "Extraction_tools/whisper-large-v3",
+      "runner": { "type": "conda", "env": "hear-whisper" },
+      "mode": "per_split_dir",
+      "batch_splits": true,
+      "command": [
+        "python",
+        "whisper_large_v3_inference.py",
+        "--audio",
+        "{run_root}/resample_to_16k",
+        "--output-lab-dir",
+        "{run_root}/whisper_transcribe_lab",
+        "--device",
+        "cuda"
+      ],
+      "artifacts": [
+        "{run_root}/whisper_transcribe_lab/**/*.lab"
+      ]
+    },
+    {
+      "name": "mfa_align_from_lab",
+      "workdir": "Extraction_tools/Montreal_Forced_Aligner",
+      "runner": { "type": "conda", "env": "hear-aligner" },
+      "mode": "single",
+      "command": [
+        "python",
+        "mfa_align_auto_lang.py",
+        "{run_root}/whisper_transcribe_lab",
+        "{run_dir}",
+        "--wav-root",
+        "{run_root}/resample_to_16k",
+        "--jobs",
+        "1",
+        "--skip-existing",
+        "--single-speaker"
+      ],
+      "artifacts": [
+        "{run_dir}/**/*.TextGrid",
+        "{run_dir}/**/*.wav"
+      ]
+    },
+    {
+      "name": "wavelet",
+      "workdir": "Extraction_tools/wavelet_prosody_toolkit-master",
+      "runner": { "type": "conda", "env": "hear-wavelet" },
+      "mode": "per_split_dir",
+      "batch_splits": true,
+      "command": [
+        "python",
+        "wavelet_prosody_toolkit/prosody_labeller.py",
+        "{run_root}/resample_to_16k",
+        "-a",
+        "{run_root}/mfa_align_from_lab",
+        "-o",
+        "{run_root}/wavelet",
+        "-j",
+        "4"
+      ],
+      "artifacts": [
+        "{run_root}/wavelet/**/*.prom"
+      ]
+    },
+    {
+      "name": "yamnet_frame_level",
+      "workdir": "Extraction_tools/YAMNet",
+      "runner": { "type": "conda", "env": "hear-yamnet" },
+      "mode": "per_split_dir",
+      "batch_splits": true,
+      "command": [
+        "python",
+        "scripts/infer_dir_frame.py",
+        "--data_dir",
+        "{run_root}/resample_to_16k",
+        "--topk",
+        "5",
+        "--output_dir",
+        "{run_root}/yamnet_frame_level"
+      ],
+      "artifacts": [
+        "{run_root}/yamnet_frame_level/**/*_frame_results.csv"
+      ]
+    },
+    {
+      "name": "respiro_breath_detection",
+      "workdir": "Extraction_tools/Respiro-en-main",
+      "runner": { "type": "conda", "env": "hear-respiro" },
+      "mode": "per_split_dir",
+      "batch_splits": true,
+      "command": [
+        "python",
+        "run_detection_dir.py",
+        "{run_root}/resample_to_16k",
+        "--output-dir",
+        "{run_root}/respiro_breath_detection",
+        "--model_path",
+        "respiro-en.pt",
+        "--recursive",
+        "--skip-existing",
+        "--device",
+        "cuda"
+      ],
+      "artifacts": [
+        "{run_root}/respiro_breath_detection/**/*_breath_intervals.txt"
+      ]
+    },
+    {
+      "name": "sense_of_environment",
+      "workdir": "Extraction_tools/Librosa_and_praat",
+      "runner": { "type": "conda", "env": "hear-preprocess" },
+      "mode": "per_split_dir",
+      "batch_splits": true,
+      "command": [
+        "python",
+        "audio_authenticity_analyzer.py",
+        "{run_root}/resample_to_16k",
+        "--output-dir",
+        "{run_root}/sense_of_environment",
+        "--recursive",
+        "--no-images"
+      ],
+      "artifacts": [
+        "{run_root}/sense_of_environment/**/*_analysis.md"
+      ]
+    },
+    {
+      "name": "sidon_clean_wav",
+      "workdir": "Extraction_tools/Sidon",
+      "runner": { "type": "conda", "env": "hear-sidon" },
+      "mode": "per_split_dir",
+      "batch_splits": true,
+      "command": [
+        "bash",
+        "scripts/sidon_clean_pipeline.sh",
+        "{run_root}/resample_to_16k",
+        "{run_root}/sidon_clean_wav",
+        "{run_dir}/temp"
+      ],
+      "artifacts": [
+        "{run_root}/sidon_clean_wav/**/*.wav"
+      ]
+    },
+    {
+      "name": "sidon_clean_wav_resample_to_16k",
+      "workdir": "Extraction_tools/preprocess",
+      "runner": { "type": "conda", "env": "hear-preprocess" },
+      "mode": "per_split_dir",
+      "batch_splits": true,
+      "command": [
+        "python",
+        "resample_to_16k.py",
+        "{run_root}/sidon_clean_wav",
+        "-o",
+        "{run_root}/sidon_clean_wav_16k",
+        "-r",
+        "--sample-rate",
+        "16000",
+        "--channels",
+        "1",
+        "--method",
+        "ffmpeg",
+        "--workers",
+        "8",
+        "--ffmpeg-threads",
+        "1"
+      ],
+      "artifacts": [
+        "{run_root}/sidon_clean_wav_16k/**/*.wav"
+      ]
+    },
+    {
+      "name": "speaker_stability_ecapa",
+      "workdir": "Extraction_tools/ECAPA-TDNN",
+      "runner": { "type": "conda", "env": "hear-ecapa" },
+      "mode": "per_split_dir",
+      "batch_splits": true,
+      "command": [
+        "python",
+        "extract_embeddings_dir.py",
+        "--model_path",
+        "exps/pretrain.model",
+        "--wav_dir",
+        "{run_root}/sidon_clean_wav_16k",
+        "--recursive",
+        "--out_dir",
+        "{run_root}/speaker_stability_ecapa"
+      ],
+      "artifacts": [
+        "{run_root}/speaker_stability_ecapa/**/*.txt"
+      ]
+    }
+  ]
+}
