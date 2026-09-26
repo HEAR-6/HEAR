@@ -20,15 +20,19 @@ import json
 import os
 import re
 import time
+import hashlib
 from pathlib import Path
 from typing import Iterator
 
 import torch
 from qwen_omni_utils import process_mm_info
 from transformers import Qwen3OmniMoeForConditionalGeneration, Qwen3OmniMoeProcessor
+from output_contract import parse
+from valid_trials import next_trials
 
 
 PROMPT_FILE = "Human-likeness Judging Prompt.txt"
+DIMS = ['Rhythm & Pacing','Paralinguistic Cues','Non-lexical Vocal Sounds','Identity Consistency','Stress & Intonation','Acoustic Realism','Difficult-content Handling','Error Correction']
 AUDIO_EXTENSIONS = (".wav", ".mp3", ".flac", ".ogg", ".m4a", ".aac")
 SYSTEM_PROMPT = (
     "You are a professional speech perception evaluation expert. "
@@ -51,14 +55,7 @@ def env_flag(name: str, default: bool = False) -> bool:
 
 
 def extract_first_json(text: str) -> dict:
-    clean = re.sub(r"(?is)<think>.*?</think>", "", text)
-    match = re.search(r"\{.*\}", clean, flags=re.S)
-    if not match:
-        raise ValueError("No JSON object found in model output")
-    value = json.loads(match.group(0))
-    if not isinstance(value, dict):
-        raise ValueError("Model output JSON is not an object")
-    return value
+    return parse(text, dimensions=DIMS, overall='overall_human_likeness')[0]
 
 
 def iter_samples(
@@ -127,7 +124,8 @@ def main() -> int:
 
     seed = int(os.environ.get("SEED", "1234"))
     num_runs = int(os.environ.get("NUM_RUNS", "3"))
-    max_new_tokens = int(os.environ.get("MAX_NEW_TOKENS", "4096"))
+    max_new_tokens = int(os.environ.get("MAX_NEW_TOKENS", "8192"))
+    retry_max_tokens = int(os.environ.get('RETRY_MAX_NEW_TOKENS',str(max(max_new_tokens,16384))))
     attention = os.environ.get("TRANSFORMERS_ATTN_IMPLEMENTATION", "sdpa")
     smoke_prefill = env_flag("SMOKE_PREFILL_EMPTY_THINK", default=False)
     if num_runs < 1:
@@ -148,6 +146,18 @@ def main() -> int:
     if smoke_prefill:
         print("[WARN] SMOKE_PREFILL_EMPTY_THINK is enabled; outputs are smoke-only")
 
+    samples = list(iter_samples(input_root, audio_root, text_root))
+    fingerprint=lambda p: hashlib.sha256(p.read_bytes()).hexdigest()
+    plan={'model':str(model_path),'prompt_sha256':fingerprint(prompt_path),'required_valid':num_runs,'seed':seed,'max_new_tokens':max_new_tokens,'retry_max_new_tokens':retry_max_tokens,'smoke_prefill':smoke_prefill,'inputs':[{'sample':f'{s}/{b}','evidence_sha256':fingerprint(e),'audio_sha256':fingerprint(a),'text_sha256':fingerprint(t)} for s,b,e,a,t in samples]}
+    plan_path=result_root/'evaluation_plan.json'
+    if plan_path.exists():
+        if json.loads(plan_path.read_text())!=plan:
+            raise RuntimeError('Inputs or settings changed; use a new OUTPUT_ROOT to preserve previous attempts')
+    else:
+        if any(result_root.rglob('*.json')):
+            raise RuntimeError('Existing legacy outputs found; use a new OUTPUT_ROOT for valid-trial collection')
+        plan_path.write_text(json.dumps(plan,ensure_ascii=False,indent=2),encoding='utf-8')
+
     load_start = time.time()
     model = Qwen3OmniMoeForConditionalGeneration.from_pretrained(
         model_path,
@@ -160,16 +170,27 @@ def main() -> int:
     processor = Qwen3OmniMoeProcessor.from_pretrained(model_path)
     print(f"[INFO] model loaded in {time.time() - load_start:.1f}s")
 
-    samples = list(iter_samples(input_root, audio_root, text_root))
-    records: list[dict[str, object]] = []
-    for run_index in range(1, num_runs + 1):
-        for sample_index, (
+    progress_path = result_root/'attempt_progress.json'
+    records: list[dict[str, object]] = json.loads(progress_path.read_text())['records'] if progress_path.exists() else []
+    for record in records:
+        if fingerprint(result_root/record['raw_output'])!=record['raw_sha256']:
+            raise RuntimeError('Saved attempt hash mismatch; refusing to resume')
+    units=[('hear',f'{s}/{b}') for s,b,*_ in samples]
+    lookup={f'{s}/{b}':(i,item) for i,item in enumerate(samples,1) for s,b,*_ in [item]}
+    while True:
+        pending=next_trials(records,units,target=num_runs)
+        if not pending:break
+        for trial in pending:
+            sample_index, (
             subset,
             base,
             evidence_path,
             audio_path,
             target_path,
-        ) in enumerate(samples, start=1):
+            ) = lookup[trial['sample']]
+            run_index=trial['valid_index']
+            attempt=trial['attempt']
+            token_budget=retry_max_tokens if trial['had_truncation'] else max_new_tokens
             target_text = target_path.read_text(encoding="utf-8").strip()
             if not target_text:
                 raise ValueError(f"Target text is empty: {target_path}")
@@ -211,7 +232,7 @@ def main() -> int:
             )
             inputs = inputs.to(model.device).to(model.dtype)
 
-            run_seed = seed + run_index * 100_000 + sample_index
+            run_seed = seed + attempt * 100_000 + sample_index
             torch.manual_seed(run_seed)
             torch.cuda.manual_seed_all(run_seed)
             started = time.time()
@@ -221,7 +242,7 @@ def main() -> int:
                     return_audio=False,
                     thinker_return_dict_in_generate=True,
                     use_audio_in_video=False,
-                    thinker_max_new_tokens=max_new_tokens,
+                    thinker_max_new_tokens=token_budget,
                     thinker_do_sample=True,
                     thinker_temperature=0.6,
                     thinker_top_p=0.95,
@@ -239,35 +260,54 @@ def main() -> int:
             subset_dir = result_root / subset
             subset_dir.mkdir(parents=True, exist_ok=True)
             stem = f"{base}_{run_index}"
-            raw_path = subset_dir / f"{stem}.txt"
+            attempt_dir=result_root/'attempts'/subset
+            attempt_dir.mkdir(parents=True,exist_ok=True)
+            raw_path = attempt_dir / f"{base}_{attempt}.txt"
             json_path = subset_dir / f"{stem}.json"
-            error_path = subset_dir / f"{stem}.error.txt"
+            error_path = attempt_dir / f"{base}_{attempt}.error.txt"
             raw_path.write_text(decoded, encoding="utf-8")
+            generated_tokens=int(sequences.shape[1]-inputs['input_ids'].shape[1])
+            finish_reason='length' if generated_tokens>=token_budget else 'stop'
+            valid=False
+            error=None
             try:
-                parsed = extract_first_json(decoded)
+                parsed = parse(decoded,finish_reason,dimensions=DIMS,overall='overall_human_likeness')[0]
                 json_path.write_text(
                     json.dumps(parsed, ensure_ascii=False, indent=2),
                     encoding="utf-8",
                 )
                 error_path.unlink(missing_ok=True)
+                (subset_dir/f'{stem}.txt').write_text(decoded,encoding='utf-8')
+                valid=True
             except Exception as exc:
+                error=str(exc)
                 error_path.write_text(
                     f"JSON parse failed: {exc}\n\n{decoded}", encoding="utf-8"
                 )
-                raise
 
             elapsed = time.time() - started
             records.append(
                 {
                     "subset": subset,
-                    "sample": base,
-                    "run": run_index,
+                    "sample": f'{subset}/{base}',
+                    "condition": 'hear',
+                    "attempt": attempt,
+                    "run": run_index if valid else None,
+                    "valid": valid,
+                    "error": error,
+                    "finish_reason": finish_reason,
+                    "max_tokens": token_budget,
+                    "output_tokens": generated_tokens,
+                    "raw_output": str(raw_path.relative_to(result_root)),
+                    "raw_sha256": hashlib.sha256(raw_path.read_bytes()).hexdigest(),
                     "seed": run_seed,
                     "seconds": round(elapsed, 3),
-                    "output": str(json_path.relative_to(output_root)),
+                    "output": str(json_path.relative_to(output_root)) if valid else None,
                 }
             )
-            print(f"[OK] {subset}/{stem}: {elapsed:.1f}s -> {json_path}")
+            tmp=progress_path.with_suffix('.tmp')
+            tmp.write_text(json.dumps({'required_valid_per_sample':num_runs,'records':records},ensure_ascii=False,indent=2),encoding='utf-8');tmp.replace(progress_path)
+            print(f"[{'OK' if valid else 'RETRY'}] {subset}/{base}: attempt={attempt}, valid_index={run_index if valid else 'pending'}, {elapsed:.1f}s",flush=True)
             del inputs, generated, text_ids, sequences
             torch.cuda.empty_cache()
 
@@ -283,6 +323,8 @@ def main() -> int:
                 "attention_implementation": attention,
                 "max_new_tokens": max_new_tokens,
                 "num_runs": num_runs,
+                "completion_policy": 'first NUM_RUNS strictly valid outputs per sample; failures retained and not counted',
+                "retry_max_new_tokens": retry_max_tokens,
                 "base_seed": seed,
                 "smoke_prefill_empty_think": smoke_prefill,
                 "records": records,

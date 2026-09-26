@@ -1,0 +1,38 @@
+{
+  "dataset": "SpeechJudge-Eval",
+  "task": "pairwise_naturalness",
+  "model": "Qwen3-Omni-30B-A3B-Thinking",
+  "conditions": ["audio_only", "hear"],
+  "pairs": 1000,
+  "prompt": "prompt.txt",
+  "prompt_sha256": "87bee7d5bc343004e3f3c9943c1ad03ce299183402cb2d940b2dc5283d9b3c63",
+  "backend": "transformers",
+  "decoding": {
+    "enable_thinking": false,
+    "max_new_tokens": 512,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "repetition_penalty": 1.05,
+    "planned_batch_size": 4,
+    "observed_batch_sizes": [1, 2, 4],
+    "seed": "1234 + attempt * 100000 + integer pair_id; independent RNG per batch row"
+  },
+  "response": {
+    "score_fields": ["output_a_score", "output_b_score"],
+    "integer_score_range": [1, 10],
+    "nonempty_reason_required": true
+  },
+  "selection": {
+    "valid_outputs_generated_per_pair_and_condition": 3,
+    "paper_result": "first valid output per pair and condition",
+    "packaged_prediction_rows": 2000,
+    "preference": "A if score_a > score_b; B if score_b > score_a; otherwise Tie",
+    "ties_count_as_correct": false
+  },
+  "statistics": {
+    "paired_bootstrap_resamples": 5000,
+    "paired_bootstrap_seed": 20260921,
+    "bootstrap_unit": "pair"
+  }
+}

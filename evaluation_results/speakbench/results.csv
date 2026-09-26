@@ -1,0 +1,4 @@
+Dataset,Domain,Evaluator,Metric,Value,Unit,n
+SpeakBench,,TRACE,Four-way preference accuracy,54.3,%,497
+SpeakBench,,Gemini-3.5-Flash Audio-only,Four-way preference accuracy,59.4,%,497
+SpeakBench,,Gemini-3.5-Flash + HEAR,Four-way preference accuracy,60.4,%,497

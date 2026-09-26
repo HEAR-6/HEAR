@@ -1,0 +1,342 @@
+{
+  "variants": {
+    "fixed_tool_ablate_artifacts_v1": {
+      "paper_label": "Acoustic artifacts",
+      "group": "artifacts",
+      "tools": [
+        "acoustic_artifacts"
+      ],
+      "insertion_path": "tool_observations.added_step1_tools",
+      "selection_policy": "label_free",
+      "base_evidence": "fixed_no_pitch"
+    },
+    "fixed_tool_ablate_pyin_v1": {
+      "paper_label": "pYIN",
+      "group": "pyin",
+      "tools": [
+        "pyin"
+      ],
+      "insertion_path": "tool_observations.added_step1_tools",
+      "selection_policy": "label_free",
+      "base_evidence": "fixed_no_pitch"
+    },
+    "fixed_tool_ablate_crepe_v1": {
+      "paper_label": "CREPE",
+      "group": "crepe",
+      "tools": [
+        "crepe"
+      ],
+      "insertion_path": "tool_observations.added_step1_tools",
+      "selection_policy": "label_free",
+      "base_evidence": "fixed_no_pitch"
+    },
+    "fixed_tool_ablate_egemaps_v1": {
+      "paper_label": "eGeMAPS",
+      "group": "egemaps",
+      "tools": [
+        "opensmile_egemaps"
+      ],
+      "insertion_path": "tool_observations.added_step1_tools",
+      "selection_policy": "label_free",
+      "base_evidence": "fixed_no_pitch"
+    },
+    "fixed_tool_ablate_wavlm_v1": {
+      "paper_label": "WavLM",
+      "group": "wavlm",
+      "tools": [
+        "wavlm"
+      ],
+      "insertion_path": "tool_observations.added_step1_tools",
+      "selection_policy": "label_free",
+      "base_evidence": "fixed_no_pitch"
+    },
+    "fixed_tool_ablate_hubert_v1": {
+      "paper_label": "HuBERT",
+      "group": "hubert",
+      "tools": [
+        "hubert"
+      ],
+      "insertion_path": "tool_observations.added_step1_tools",
+      "selection_policy": "label_free",
+      "base_evidence": "fixed_no_pitch"
+    },
+    "fixed_tool_ablate_ssl_v1": {
+      "paper_label": "SSL combination",
+      "group": "ssl",
+      "tools": [
+        "wavlm",
+        "hubert"
+      ],
+      "insertion_path": "tool_observations.added_step1_tools",
+      "selection_policy": "label_free",
+      "base_evidence": "fixed_no_pitch"
+    },
+    "fixed_tool_ablate_pitch_ensemble_v1": {
+      "paper_label": "Pitch ensemble",
+      "group": "pitch_ensemble",
+      "tools": [
+        "pyin",
+        "crepe"
+      ],
+      "insertion_path": "tool_observations.added_step1_tools",
+      "selection_policy": "label_free",
+      "base_evidence": "fixed_no_pitch"
+    },
+    "fixed_tool_ablate_artifacts_egemaps_v1": {
+      "paper_label": "Artifacts + eGeMAPS",
+      "group": "artifacts_egemaps",
+      "tools": [
+        "acoustic_artifacts",
+        "opensmile_egemaps"
+      ],
+      "insertion_path": "tool_observations.added_step1_tools",
+      "selection_policy": "label_free",
+      "base_evidence": "fixed_no_pitch"
+    },
+    "fixed_tool_ablate_all_effective_v1": {
+      "paper_label": "All candidate tools",
+      "group": "all_effective",
+      "tools": [
+        "wavlm",
+        "hubert",
+        "crepe",
+        "pyin",
+        "acoustic_artifacts",
+        "opensmile_egemaps"
+      ],
+      "insertion_path": "tool_observations.added_step1_tools",
+      "selection_policy": "label_free",
+      "base_evidence": "fixed_no_pitch"
+    }
+  },
+  "observed_field_types": {
+    "acoustic_artifacts": [
+      "dict"
+    ],
+    "acoustic_artifacts.clipping_fraction": [
+      "float"
+    ],
+    "acoustic_artifacts.duration_seconds": [
+      "float"
+    ],
+    "acoustic_artifacts.failure_reason": [
+      "NoneType"
+    ],
+    "acoustic_artifacts.finite": [
+      "bool"
+    ],
+    "acoustic_artifacts.peak": [
+      "float"
+    ],
+    "acoustic_artifacts.reliability": [
+      "str"
+    ],
+    "acoustic_artifacts.rms": [
+      "float"
+    ],
+    "acoustic_artifacts.status": [
+      "str"
+    ],
+    "acoustic_artifacts.tool": [
+      "str"
+    ],
+    "acoustic_artifacts.zero_fraction": [
+      "float"
+    ],
+    "crepe": [
+      "dict"
+    ],
+    "crepe.failure_reason": [
+      "NoneType"
+    ],
+    "crepe.hop_length": [
+      "int"
+    ],
+    "crepe.implementation": [
+      "str"
+    ],
+    "crepe.mean_hz": [
+      "float"
+    ],
+    "crepe.mean_periodicity": [
+      "float"
+    ],
+    "crepe.median_hz": [
+      "float"
+    ],
+    "crepe.periodicity_threshold": [
+      "float"
+    ],
+    "crepe.reliability": [
+      "str"
+    ],
+    "crepe.status": [
+      "str"
+    ],
+    "crepe.std_hz": [
+      "float"
+    ],
+    "crepe.tool": [
+      "str"
+    ],
+    "crepe.voiced_fraction": [
+      "float"
+    ],
+    "hubert": [
+      "dict"
+    ],
+    "hubert.embedding_dim": [
+      "int"
+    ],
+    "hubert.failure_reason": [
+      "NoneType"
+    ],
+    "hubert.first_last_cosine": [
+      "float"
+    ],
+    "hubert.mean_embedding_l2": [
+      "float"
+    ],
+    "hubert.mean_feature_std": [
+      "float"
+    ],
+    "hubert.mean_temporal_delta_l2": [
+      "float"
+    ],
+    "hubert.model_id": [
+      "str"
+    ],
+    "hubert.num_frames": [
+      "int"
+    ],
+    "hubert.reliability": [
+      "str"
+    ],
+    "hubert.status": [
+      "str"
+    ],
+    "hubert.tool": [
+      "str"
+    ],
+    "opensmile_egemaps": [
+      "dict"
+    ],
+    "opensmile_egemaps.failure_reason": [
+      "NoneType"
+    ],
+    "opensmile_egemaps.feature_level": [
+      "str"
+    ],
+    "opensmile_egemaps.feature_set": [
+      "str"
+    ],
+    "opensmile_egemaps.reliability": [
+      "str"
+    ],
+    "opensmile_egemaps.selected_features": [
+      "dict"
+    ],
+    "opensmile_egemaps.selected_features.F0semitoneFrom27.5Hz_sma3nz_amean": [
+      "float"
+    ],
+    "opensmile_egemaps.selected_features.F0semitoneFrom27.5Hz_sma3nz_stddevNorm": [
+      "float"
+    ],
+    "opensmile_egemaps.selected_features.HNRdBACF_sma3nz_amean": [
+      "float"
+    ],
+    "opensmile_egemaps.selected_features.MeanVoicedSegmentLengthSec": [
+      "float"
+    ],
+    "opensmile_egemaps.selected_features.StddevVoicedSegmentLengthSec": [
+      "float"
+    ],
+    "opensmile_egemaps.selected_features.VoicedSegmentsPerSec": [
+      "float"
+    ],
+    "opensmile_egemaps.selected_features.jitterLocal_sma3nz_amean": [
+      "float"
+    ],
+    "opensmile_egemaps.selected_features.loudness_sma3_amean": [
+      "float"
+    ],
+    "opensmile_egemaps.selected_features.loudness_sma3_stddevNorm": [
+      "float"
+    ],
+    "opensmile_egemaps.selected_features.shimmerLocaldB_sma3nz_amean": [
+      "float"
+    ],
+    "opensmile_egemaps.selected_features.spectralFlux_sma3_amean": [
+      "float"
+    ],
+    "opensmile_egemaps.status": [
+      "str"
+    ],
+    "opensmile_egemaps.tool": [
+      "str"
+    ],
+    "opensmile_egemaps.total_functionals": [
+      "int"
+    ],
+    "pyin": [
+      "dict"
+    ],
+    "pyin.failure_reason": [
+      "NoneType"
+    ],
+    "pyin.mean_hz": [
+      "float"
+    ],
+    "pyin.reliability": [
+      "str"
+    ],
+    "pyin.status": [
+      "str"
+    ],
+    "pyin.std_hz": [
+      "float"
+    ],
+    "pyin.tool": [
+      "str"
+    ],
+    "pyin.valid_fraction": [
+      "float"
+    ],
+    "wavlm": [
+      "dict"
+    ],
+    "wavlm.embedding_dim": [
+      "int"
+    ],
+    "wavlm.failure_reason": [
+      "NoneType"
+    ],
+    "wavlm.first_last_cosine": [
+      "float"
+    ],
+    "wavlm.mean_embedding_l2": [
+      "float"
+    ],
+    "wavlm.mean_feature_std": [
+      "float"
+    ],
+    "wavlm.mean_temporal_delta_l2": [
+      "float"
+    ],
+    "wavlm.model_id": [
+      "str"
+    ],
+    "wavlm.num_frames": [
+      "int"
+    ],
+    "wavlm.reliability": [
+      "str"
+    ],
+    "wavlm.status": [
+      "str"
+    ],
+    "wavlm.tool": [
+      "str"
+    ]
+  }
+}

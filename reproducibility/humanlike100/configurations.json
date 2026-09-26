@@ -1,0 +1,62 @@
+{
+  "description": "Selected settings for the bundled Humanlike-100 experiments, extracted from executed records. This is a configuration summary, not a new run plan.",
+  "Qwen3-Omni-Thinking": {
+    "required_valid_repeats": 3,
+    "initial_max_tokens": 8192,
+    "after_length_failure_max_tokens": 16384,
+    "max_model_len": 32768,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "repetition_penalty": 1.05,
+    "batch_size": 8,
+    "retry_policy": "collect first three strictly valid outputs, independent of scores; retain every failure; invalid inputs need repair rather than repeated model calls",
+    "input_truncation": false,
+    "labels_loaded": false,
+    "checkpoint": "Qwen3-Omni-30B-A3B-Thinking"
+  },
+  "Gemini-3.5-Flash": {
+    "required_valid_repeats": 3,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "max_tokens": 4096,
+    "reasoning_effort": "low",
+    "response_format": {
+      "type": "json_object"
+    },
+    "retry_policy": "transport retries plus at most 3 schema retries; first valid per frozen attempt",
+    "labels_loaded": false
+  },
+  "input_comparisons": {
+    "Without audio": {
+      "reference": "unmasked evidence control; differs from the final HEAR field exclusions",
+      "include_audio": false,
+      "removed_keys": []
+    },
+    "Without word records": {
+      "reference": "unmasked evidence control; differs from the final HEAR field exclusions",
+      "include_audio": true,
+      "removed_keys": [
+        "word_level"
+      ]
+    },
+    "Without segment records": {
+      "reference": "unmasked evidence control; differs from the final HEAR field exclusions",
+      "include_audio": true,
+      "removed_keys": [
+        "segment_level"
+      ]
+    },
+    "Without tool-observation records": {
+      "reference": "unmasked evidence control; differs from the final HEAR field exclusions",
+      "include_audio": true,
+      "removed_keys": [
+        "tool_observations"
+      ]
+    }
+  },
+  "overall_only_controls": {
+    "Audio-only": "100 provided per-audio means; repeat-level outputs and full matching settings are not included.",
+    "Raw JSON": "286 valid outputs: 86 utterances with three, 14 with two; average available outputs."
+  }
+}

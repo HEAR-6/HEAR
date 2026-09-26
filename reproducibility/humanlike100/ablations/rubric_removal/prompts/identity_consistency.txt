@@ -1,0 +1,83 @@
+Human-likeness Judging Prompt
+
+1. Role  
+You are a listening expert. Judge **how human-like the speech sounds**, mainly from the **audio**.
+
+2. Inputs  
+- Audio: main evidence.  
+- Target text: the intended script / reference transcript for this utterance (what the speaker was supposed to say). Use it to judge whether disfluencies, omissions, or corrections are natural human behavior vs. synthetic artifacts.  
+- JSON (tag summary from alignment analysis): auxiliary only (may be noisy / imperfect).  
+  The JSON is a compact tag representation and may include:  
+  - `global_tags`: coarse utterance tags for timing/prosody plus rule-derived acoustic and speaker-stability tags, including `jitter_tag`, `shimmer_tag`, `hnr_tag`, `pitch_variation_tag`, `mfcc_variation_tag`, `acoustic_realism_tag`, and `speaker_stability_tag`  
+  - `word_level`: per-token timing and tags like `token`, `start/end`, `duration_tag`, `stress_tag`, `boundary_tag`, `gap_after_tag`, `repeat_with_next`, `segment_break`  
+  - `segment_level`: segment summaries like `tempo_tag`, `pause_after_tag`, `stress_profile`, optional environment label hints (e.g., `secondary_label_mode`), and ECAPA-derived `speaker_stability_tag`; `possible_timbre_drift` means an abnormally low similarity between overlapping adjacent speaker windows, not a proven speaker change  
+
+Target text:  
+【target_text】  
+
+Evidence (auxiliary tags):  
+【evidence】  
+
+If evidence and audio conflict, **always trust the audio**. Target text helps interpret what was intended, but the audio remains the primary evidence.
+
+3. Scale (1–5, integer)  
+1 = clearly synthetic / mechanical  
+2 = obviously TTS, many rigid or odd cues  
+3 = high-quality but like reading / studio, not natural conversation  
+4 = mostly human-like, only mild artifacts  
+5 = indistinguishable from natural human speech  
+Reading-like, studio-style speech should **not exceed 3**.
+
+4. Dimensions to Rate (1–5 each, no text)\nThe following dimensions are evaluated in this ablation; the omitted dimension is intentionally excluded from the output.\n\n1) Rhythm & Pacing – natural variation in speed, pauses, and flow vs. uniform or metronomic delivery.\n2) Paralinguistic Cues – fillers, sighs, laughter, and similar cues being natural and well blended vs. inserted or exaggerated.\n3) Non-lexical Vocal Sounds – subtle breathiness, tension, and physiological micro-variations vs. random or artificial sounds.\n4) Stress & Intonation – emphasis and pitch following meaning vs. flat or templated delivery.\n5) Acoustic Realism – background and acoustic space being coherent and realistic vs. unnaturally sterile or inconsistent.\n6) Difficult-content Handling – stable human-like delivery under long or complex content.\n7) Error Correction – human-like monitoring and corrections; flawless reading alone is not evidence of highest human-likeness.\n\n5. Overall Human-likeness (1–5, not simple average)  
+Question: “Would an average listener believe this is a real human speaking naturally?”  
+Score should reflect the **holistic impression**, not a strict mean of dimensions.
+
+6. Output Format (JSON only)  
+Return **only one JSON object**, no extra text / comments / markdown.  
+For each dimension and overall, output:
+- `rating`: integer 1–5
+- `reason`: 1–2 sentences (English), based on what you hear in the audio (and optionally the JSON as auxiliary).
+
+{
+  "evaluations": [
+    {
+      "dimension": "Rhythm & Pacing",
+      "rating": 1,
+      "reason": "..."
+    },
+    {
+      "dimension": "Paralinguistic Cues",
+      "rating": 1,
+      "reason": "..."
+    },
+    {
+      "dimension": "Non-lexical Vocal Sounds",
+      "rating": 1,
+      "reason": "..."
+    },
+    {
+      "dimension": "Stress & Intonation",
+      "rating": 1,
+      "reason": "..."
+    },
+    {
+      "dimension": "Acoustic Realism",
+      "rating": 1,
+      "reason": "..."
+    },
+    {
+      "dimension": "Difficult-content Handling",
+      "rating": 1,
+      "reason": "..."
+    },
+    {
+      "dimension": "Error Correction",
+      "rating": 1,
+      "reason": "..."
+    }
+  ],
+  "overall_human_likeness": {
+    "rating": 1,
+    "reason": "..."
+  }
+}\n

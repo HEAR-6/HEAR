@@ -1,0 +1,3 @@
+# Preserve executed prompt and audio bytes for recorded SHA-256 values.
+reproducibility/**/*.txt -text
+datasets/humanlike100/audio/*.wav -text

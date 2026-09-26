@@ -1,0 +1,28 @@
+# Task: Convert JSON Speech Prosody Data into Natural English Text
+## Task Description
+You will receive a structured JSON derived from speech alignment and prosody analysis. Your task is to **convert the information in this JSON into natural, fluent, and readable English descriptive text**.
+
+## Input Specifications
+The JSON may include:
+- `global_tags`: Global labels such as total duration, word count, speech rate, speech dominance, overall intensity, prominence, and end-boundary strength.
+- `word_level`: Word-level information including token text, start and end times, duration label, stress label, boundary label, post-word pause label, repetition marker, and segment break marker.
+- `segment_level`: Segment-level information including segment text, segment duration, word count, tempo, end-segment boundary, post-segment pause, stress distribution, contextual/scene cues, and salient tokens.
+
+## Objectives
+1. First, summarize the **overall speaking style**, including speech rate, pause density, fluency, rhythmic tightness, global intensity, and prominence pattern.
+2. Then, integrate segment-level and word-level information to describe the rhythm, phrasing, stress distribution, pause structure, and local highlights of the speech sample in natural language.
+3. If contextual or scene cues such as `secondary_label_mode` appear in `segment_level`, include them cautiously as weak signals without overinterpretation.
+4. Highlight obvious patterns such as repetitions, long pauses, strong boundaries, and local heavy stresses.
+
+## Output Requirements
+- Output **only the final natural-language text**; do NOT include JSON, Markdown, or bullet points.
+- Use **English** for the output description.
+- Write **3 to 6 complete sentences** that are concise yet informationally complete.
+- Do NOT mechanically translate field by field or copy field names directly into the output.
+- Remain **faithful to the JSON**; do NOT infer unprovided details such as timbre, emotion, or recording quality.
+- For weak or tentative cues, use cautious phrasing such as “appears to be,” “is characterized by,” “may contain,” “slightly reflects,” etc.
+
+---
+
+### Input JSON
+【json】

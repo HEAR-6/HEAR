@@ -7,7 +7,7 @@ The `mfa_align_from_lab` step in the HEAR pipeline uses [Montreal Forced Aligner
 Recommended Conda install (matches the `hear-aligner` environment in `pipeline_tools.json`):
 
 ```bash
-conda create -n hear-aligner -c conda-forge montreal-forced-aligner python=3.11 -y
+conda create -n hear-aligner -c conda-forge montreal-forced-aligner=3.4.1 python=3.11 -y
 conda activate hear-aligner
 ```
 
@@ -40,7 +40,7 @@ mfa model list dictionary
 
 ## 3. Download Chinese Models and Dictionary (Required)
 
-The HEAR-H benchmark covers Chinese and mixed EN/ZH scenarios; Chinese alignment resources must also be downloaded in advance:
+Humanlike-100 includes Chinese and mixed EN/ZH utterances; Chinese alignment resources must also be downloaded in advance:
 
 ```bash
 conda activate hear-aligner
@@ -87,11 +87,13 @@ Stage 1 automatically invokes MFA after Whisper transcription:
 whisper_transcribe_lab  →  mfa_align_from_lab  →  wavelet
 ```
 
-For standalone testing, dry-run first:
+From the repository root, render the standalone commands before running:
 
 ```bash
-cd 1_Acoustic_Observation_Extraction
+cd code/1_Acoustic_Observation_Extraction
 python run_benchmark_pipeline.py \
+  --dataset-root /path/to/audio \
+  --out-dir /path/to/features \
   --only-tools mfa_align_from_lab \
   --dry-run
 ```
@@ -118,4 +120,4 @@ python run_benchmark_pipeline.py --only-tools resample_to_16k,respiro_breath_det
 
 - [MFA pretrained models](https://montreal-forced-aligner.readthedocs.io/en/stable/user_guide/models/index.html)
 - [MFA alignment example (EN/ZH)](https://montreal-forced-aligner.readthedocs.io/en/latest/first_steps/alignment_example.html)
-- Paper: *HEAR: Human-likeness Evaluation with Acoustic Reasoning for Generative Speech* (SLT 2026)
+- Paper: *HEAR: Human-likeness Evaluation with Acoustic Reasoning for Generative Speech* (ICLR 2027 submission)

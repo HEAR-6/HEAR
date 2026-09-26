@@ -1,0 +1,25 @@
+Dataset,Domain,Evaluator,Metric,Value,Unit,n
+TTSDS2,Clean,TTSDS 2.1.1,System MOS Spearman rho,0.553,Correlation,20
+TTSDS2,Noisy,TTSDS 2.1.1,System MOS Spearman rho,0.383,Correlation,20
+TTSDS2,Wild,TTSDS 2.1.1,System MOS Spearman rho,0.689,Correlation,20
+TTSDS2,Kids,TTSDS 2.1.1,System MOS Spearman rho,0.388,Correlation,20
+TTSDS2,Clean,UTMOS,System MOS Spearman rho,0.612,Correlation,20
+TTSDS2,Noisy,UTMOS,System MOS Spearman rho,0.472,Correlation,20
+TTSDS2,Wild,UTMOS,System MOS Spearman rho,-0.119,Correlation,20
+TTSDS2,Kids,UTMOS,System MOS Spearman rho,0.059,Correlation,20
+TTSDS2,Clean,UTMOSv2,System MOS Spearman rho,0.647,Correlation,20
+TTSDS2,Noisy,UTMOSv2,System MOS Spearman rho,0.540,Correlation,20
+TTSDS2,Wild,UTMOSv2,System MOS Spearman rho,0.192,Correlation,20
+TTSDS2,Kids,UTMOSv2,System MOS Spearman rho,0.188,Correlation,20
+TTSDS2,Clean,Qwen3-Omni-Thinking,System MOS Spearman rho,0.401,Correlation,20
+TTSDS2,Noisy,Qwen3-Omni-Thinking,System MOS Spearman rho,0.420,Correlation,20
+TTSDS2,Wild,Qwen3-Omni-Thinking,System MOS Spearman rho,0.470,Correlation,20
+TTSDS2,Kids,Qwen3-Omni-Thinking,System MOS Spearman rho,0.252,Correlation,20
+TTSDS2,Clean,Qwen3-Omni-Thinking + HEAR,System MOS Spearman rho,0.501,Correlation,20
+TTSDS2,Noisy,Qwen3-Omni-Thinking + HEAR,System MOS Spearman rho,0.600,Correlation,20
+TTSDS2,Wild,Qwen3-Omni-Thinking + HEAR,System MOS Spearman rho,0.643,Correlation,20
+TTSDS2,Kids,Qwen3-Omni-Thinking + HEAR,System MOS Spearman rho,0.377,Correlation,20
+TTSDS2,Pooled,Qwen3-Omni-Thinking,System MOS Pearson r,0.660,Correlation,20
+TTSDS2,Pooled,Qwen3-Omni-Thinking,System MOS Spearman rho,0.671,Correlation,20
+TTSDS2,Pooled,Qwen3-Omni-Thinking + HEAR,System MOS Pearson r,0.806,Correlation,20
+TTSDS2,Pooled,Qwen3-Omni-Thinking + HEAR,System MOS Spearman rho,0.711,Correlation,20

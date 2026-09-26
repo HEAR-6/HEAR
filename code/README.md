@@ -1,12 +1,15 @@
 # HEAR evaluator
 
+> This is the generic pipeline interface. Its default Stage 2 and inference settings are not the complete ICLR 2027 paper configuration. See the [frozen rules and field exclusions](../reproducibility/README.md) and [experiment coverage](../reproducibility/README.md) for the corresponding settings and reproduction scope.
+
+
 HEAR is a training-free evaluator for the human-likeness of generated speech.
 It extracts acoustic observations, organizes them into rule-based evidence,
 then asks an AudioLLM to judge the **raw audio together with that evidence**.
 
 ## What is runnable
 
-The released implementation has one command-line entry and three stages:
+The implementation has one command-line entry and three stages:
 
 | Command | Output | Implementation |
 |---|---|---|
@@ -26,7 +29,7 @@ rule tags. Acoustic/voice-quality summaries are added to `global_tags`, while
 ECAPA adjacent-window stability is summarized globally and localized as
 `speaker_stability_tag` on overlapping entries in `segment_level`. Stage-2
 output has exactly three top-level fields: `global_tags`, `word_level`, and
-`segment_level`. See the four-file schema example in [`example/`](example/).
+`segment_level`. See the four-file schema example in [`example/`](example).
 
 ## Supported platform
 
@@ -37,8 +40,7 @@ platforms or AudioLLMs need adaptation and are not claimed as tested paths.
 
 Conda environments are intentionally isolated because TensorFlow/YAMNet, MFA,
 and the PyTorch tools have different dependency stacks. The only authoritative
-dependency files are under [`environments/`](environments/). Conflicting
-historical requirement files from vendored upstream snapshots are omitted.
+dependency files are under [`environments/`](environments). Upstream snapshots use these shared dependency definitions.
 
 ## Install
 
@@ -114,7 +116,11 @@ data/
 
 Audio input can be WAV, MP3, FLAC, OGG, M4A, or AAC; Stage 1 standardizes it to
 16 kHz mono WAV for extraction. Stage 3 reads the original input audio and a
-`.txt` target for every evidence JSON, with exact matching basenames.
+`.txt` target for every evidence JSON, with exact matching basenames. The bundled
+Humanlike-100 sample IDs already equal their audio filename stems
+(`1_humanlike100` through `100_humanlike100`); use those same stems for new
+target-text files and predictions. The data package does not include target-text
+files. Join predictions and human scores directly on these IDs.
 
 ## Run the complete evaluator
 
@@ -181,16 +187,21 @@ to `1` changes inference behavior; such results are software tests only.
 
 ## Verify interfaces without models
 
-The repository includes no example audio, but the complete JSON/text interface
-can be validated with only Python:
+The interface example in `code/example/` contains no audio. Its complete
+JSON/text interface can be validated with only Python:
 
 ```bash
 python scripts/validate_example.py
 ```
 
-Validation data, released human scores, baseline results, and correlation
-utilities are intentionally excluded from this initial code release and will
-be published separately.
+Paper result tables and per-item predictions are in
+[`evaluation_results/`](../evaluation_results/README.md); local statistics commands
+are in [`reproducibility/`](../reproducibility/README.md).
+Humanlike-100 audio and human-rating tables are included in the
+[data package](../datasets/humanlike100/README.md). The offline aggregation scripts
+use its mean scores by default. The
+[experiment guide](../reproducibility/README.md) states which runs are covered
+and distinguishes this generic pipeline from the exact paper configurations.
 
 ## Configuration reference
 

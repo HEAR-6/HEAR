@@ -1,0 +1,30 @@
+﻿Dataset,Group,Configuration,Overall Pearson r,Overall Spearman rho
+Humanlike-100,Reference,Full HEAR (O + D + R),0.477,0.524
+Humanlike-100,Reference,Audio-only (no evidence),0.197,0.253
+Humanlike-100,Removed input,Without audio,0.210,0.205
+Humanlike-100,Removed tool observations,Whisper,0.368,0.394
+Humanlike-100,Removed tool observations,MFA,0.341,0.378
+Humanlike-100,Removed tool observations,Wavelet prosody,0.463,0.465
+Humanlike-100,Removed tool observations,Librosa and Praat,0.494,0.439
+Humanlike-100,Removed tool observations,YAMNet,0.370,0.404
+Humanlike-100,Removed tool observations,Sidon,0.470,0.402
+Humanlike-100,Removed tool observations,Respiro-en,0.418,0.463
+Humanlike-100,Removed tool observations,ECAPA-TDNN,0.356,0.405
+Humanlike-100,Removed rubric dimension,Rhythm and pacing,0.353,0.365
+Humanlike-100,Removed rubric dimension,Paralinguistic cues,0.337,0.339
+Humanlike-100,Removed rubric dimension,Non-lexical sounds,0.367,0.379
+Humanlike-100,Removed rubric dimension,Identity consistency,0.351,0.339
+Humanlike-100,Removed rubric dimension,Stress and intonation,0.332,0.344
+Humanlike-100,Removed rubric dimension,Acoustic realism,0.334,0.349
+Humanlike-100,Removed rubric dimension,Difficult-content handling,0.305,0.319
+Humanlike-100,Removed rubric dimension,Error correction,0.378,0.373
+Humanlike-100,Evidence organization,Raw JSON,0.288,0.355
+Humanlike-100,Evidence organization,Natural-Instruct,0.333,0.386
+Humanlike-100,Evidence organization,Natural-Thinking,0.293,0.337
+Humanlike-100,Removed input,Tool-observation records,0.228,0.313
+Humanlike-100,Removed input,Word records,0.313,0.343
+Humanlike-100,Removed input,Segment records,0.175,0.293
+Humanlike-100,Requested outputs,O only,0.376,0.388
+Humanlike-100,Requested outputs,O + R,0.392,0.418
+Humanlike-100,Requested outputs,O + D,0.393,0.406
+Humanlike-100,Overall score aggregation,Dimension averaging,0.475,0.521

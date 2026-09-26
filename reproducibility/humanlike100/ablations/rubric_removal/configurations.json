@@ -1,0 +1,550 @@
+{
+  "base_evidence": "fixed_no_pitch",
+  "conditions": {
+    "rhythm_pacing": {
+      "source_run": "extra_dim_ablate_rhythm_pacing_v1_didi100_all_hear",
+      "source_plan_sha256": "b06f37334051bc0475270afabf2482a9173647c5e8a8b9a1c518874fded60c7e",
+      "plan": {
+        "dataset": "humanlike100",
+        "conditions": [
+          "hear"
+        ],
+        "subset": "all",
+        "samples": 100,
+        "required_valid_repeats": 3,
+        "total_valid_required": 300,
+        "model": "${MODEL_ROOT}/Qwen3-Omni-30B-A3B-Thinking",
+        "prompt_sha256": "ed90506f3dcfddedcdbe9b31add18c2d13345d0280e9d1a0e5fb7d43ef314bb0",
+        "script_sha256": "ba2b35313c983fdd7f03e6f43895eab568e77cc1e5e418cca684e721a604623c",
+        "parser_sha256": "359934dcebb9f9a0221fc3b9f44b43b8c738d462d6e6918e54fc48b490d01f53",
+        "initial_max_tokens": 8192,
+        "after_length_failure_max_tokens": 16384,
+        "max_model_len": 32768,
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "repetition_penalty": 1.05,
+        "batch_size": 8,
+        "seed": "1234 + attempt*100000 + sorted full-dataset index (one-based)",
+        "retry_invalid_outputs": true,
+        "retry_policy": "collect first three strictly valid outputs, independent of scores; retain every failure; invalid inputs need repair rather than repeated model calls",
+        "input_truncation": false,
+        "labels_loaded": false,
+        "coverage_policy": "requires verified repaired evidence before inference"
+      },
+      "source_design_sha256": "6ca4e623aa3b00aaa8e3537b826a9da999c0fd64a5d0f08020a8e6d338960e51",
+      "design": {
+        "variant": "dim_ablate_rhythm_pacing_v1",
+        "omitted_dimension": "Rhythm & Pacing",
+        "included_dimensions": [
+          "Paralinguistic Cues",
+          "Non-lexical Vocal Sounds",
+          "Identity Consistency",
+          "Stress & Intonation",
+          "Acoustic Realism",
+          "Difficult-content Handling",
+          "Error Correction"
+        ],
+        "samples": 100,
+        "labels_loaded": false,
+        "required_valid_repeats": 3,
+        "base": "fixed_no_pitch",
+        "purpose": "output-dimension ablation; compare overall and retained dimensions"
+      },
+      "source_manifest_sha256": "34d5ea49c1bb33546365833bf55d55f1f83e7744383c4654f0562edf262e9774",
+      "source_audit_sha256": "36d0c0ff5981739763023e65811e2b042b575e382bb836d37116737e06abdb5e",
+      "source_audit": {
+        "variant": "dim_ablate_rhythm_pacing_v1",
+        "omitted_dimension": "Rhythm & Pacing",
+        "labels_loaded": false,
+        "evidence_reused_without_copy": true,
+        "base": "fixed_no_pitch",
+        "manifest_sha256": null
+      },
+      "source_complete_sha256": "c9a1fc0a4c94e6e5dba97f48952a36ccd2450bc4f60d0490d3b3bdf8be4f376c",
+      "prompt_file": "prompts/rhythm_pacing.txt",
+      "prompt_sha256": "ed90506f3dcfddedcdbe9b31add18c2d13345d0280e9d1a0e5fb7d43ef314bb0",
+      "paper_overall_rounded": {
+        "pearson": 0.353,
+        "spearman": 0.365
+      }
+    },
+    "paralinguistic_cues": {
+      "source_run": "extra_dim_ablate_paralinguistic_cues_v1_didi100_all_hear",
+      "source_plan_sha256": "35856f7723a8427695d8b240b58f6e27325e931cf09003532857dd1835971eb1",
+      "plan": {
+        "dataset": "humanlike100",
+        "conditions": [
+          "hear"
+        ],
+        "subset": "all",
+        "samples": 100,
+        "required_valid_repeats": 3,
+        "total_valid_required": 300,
+        "model": "${MODEL_ROOT}/Qwen3-Omni-30B-A3B-Thinking",
+        "prompt_sha256": "35b907e67ff890afa58db92d5d545c5692af50867512562a025a157110598b42",
+        "script_sha256": "ba2b35313c983fdd7f03e6f43895eab568e77cc1e5e418cca684e721a604623c",
+        "parser_sha256": "359934dcebb9f9a0221fc3b9f44b43b8c738d462d6e6918e54fc48b490d01f53",
+        "initial_max_tokens": 8192,
+        "after_length_failure_max_tokens": 16384,
+        "max_model_len": 32768,
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "repetition_penalty": 1.05,
+        "batch_size": 8,
+        "seed": "1234 + attempt*100000 + sorted full-dataset index (one-based)",
+        "retry_invalid_outputs": true,
+        "retry_policy": "collect first three strictly valid outputs, independent of scores; retain every failure; invalid inputs need repair rather than repeated model calls",
+        "input_truncation": false,
+        "labels_loaded": false,
+        "coverage_policy": "requires verified repaired evidence before inference"
+      },
+      "source_design_sha256": "3d091324d5139a7ad9c26916b0ad193aef9b47d4afe964658722dbce3bcb6953",
+      "design": {
+        "variant": "dim_ablate_paralinguistic_cues_v1",
+        "omitted_dimension": "Paralinguistic Cues",
+        "included_dimensions": [
+          "Rhythm & Pacing",
+          "Non-lexical Vocal Sounds",
+          "Identity Consistency",
+          "Stress & Intonation",
+          "Acoustic Realism",
+          "Difficult-content Handling",
+          "Error Correction"
+        ],
+        "samples": 100,
+        "labels_loaded": false,
+        "required_valid_repeats": 3,
+        "base": "fixed_no_pitch",
+        "purpose": "output-dimension ablation; compare overall and retained dimensions"
+      },
+      "source_manifest_sha256": "34d5ea49c1bb33546365833bf55d55f1f83e7744383c4654f0562edf262e9774",
+      "source_audit_sha256": "edc00c513a5fcd333f2838887fc495e9208a50e8ad2a7ab03b0349371d9ce1a7",
+      "source_audit": {
+        "variant": "dim_ablate_paralinguistic_cues_v1",
+        "omitted_dimension": "Paralinguistic Cues",
+        "labels_loaded": false,
+        "evidence_reused_without_copy": true,
+        "base": "fixed_no_pitch",
+        "manifest_sha256": null
+      },
+      "source_complete_sha256": "c9a1fc0a4c94e6e5dba97f48952a36ccd2450bc4f60d0490d3b3bdf8be4f376c",
+      "prompt_file": "prompts/paralinguistic_cues.txt",
+      "prompt_sha256": "35b907e67ff890afa58db92d5d545c5692af50867512562a025a157110598b42",
+      "paper_overall_rounded": {
+        "pearson": 0.337,
+        "spearman": 0.339
+      }
+    },
+    "non_lexical_vocal_sounds": {
+      "source_run": "extra_dim_ablate_non_lexical_vocal_sounds_v1_didi100_all_hear",
+      "source_plan_sha256": "e11bd235c67929ff602ea6a48559aceb64b57c617f9d27d340a16f159de04bcc",
+      "plan": {
+        "dataset": "humanlike100",
+        "conditions": [
+          "hear"
+        ],
+        "subset": "all",
+        "samples": 100,
+        "required_valid_repeats": 3,
+        "total_valid_required": 300,
+        "model": "${MODEL_ROOT}/Qwen3-Omni-30B-A3B-Thinking",
+        "prompt_sha256": "52d4629d6c142edb0bad7e0e0e9ee4bbff239d2e1a12171727f7e225b0cab4cd",
+        "script_sha256": "ba2b35313c983fdd7f03e6f43895eab568e77cc1e5e418cca684e721a604623c",
+        "parser_sha256": "359934dcebb9f9a0221fc3b9f44b43b8c738d462d6e6918e54fc48b490d01f53",
+        "initial_max_tokens": 8192,
+        "after_length_failure_max_tokens": 16384,
+        "max_model_len": 32768,
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "repetition_penalty": 1.05,
+        "batch_size": 8,
+        "seed": "1234 + attempt*100000 + sorted full-dataset index (one-based)",
+        "retry_invalid_outputs": true,
+        "retry_policy": "collect first three strictly valid outputs, independent of scores; retain every failure; invalid inputs need repair rather than repeated model calls",
+        "input_truncation": false,
+        "labels_loaded": false,
+        "coverage_policy": "requires verified repaired evidence before inference"
+      },
+      "source_design_sha256": "527817e4f32532a8254eed0c1465deee137a6621140e1e51c733cd269e28873f",
+      "design": {
+        "variant": "dim_ablate_non_lexical_vocal_sounds_v1",
+        "omitted_dimension": "Non-lexical Vocal Sounds",
+        "included_dimensions": [
+          "Rhythm & Pacing",
+          "Paralinguistic Cues",
+          "Identity Consistency",
+          "Stress & Intonation",
+          "Acoustic Realism",
+          "Difficult-content Handling",
+          "Error Correction"
+        ],
+        "samples": 100,
+        "labels_loaded": false,
+        "required_valid_repeats": 3,
+        "base": "fixed_no_pitch",
+        "purpose": "output-dimension ablation; compare overall and retained dimensions"
+      },
+      "source_manifest_sha256": "34d5ea49c1bb33546365833bf55d55f1f83e7744383c4654f0562edf262e9774",
+      "source_audit_sha256": "a0d869449aabb46e07fb5ce231f734cb32127db7b40bdffbc67f1f1d853479ac",
+      "source_audit": {
+        "variant": "dim_ablate_non_lexical_vocal_sounds_v1",
+        "omitted_dimension": "Non-lexical Vocal Sounds",
+        "labels_loaded": false,
+        "evidence_reused_without_copy": true,
+        "base": "fixed_no_pitch",
+        "manifest_sha256": null
+      },
+      "source_complete_sha256": "c9a1fc0a4c94e6e5dba97f48952a36ccd2450bc4f60d0490d3b3bdf8be4f376c",
+      "prompt_file": "prompts/non_lexical_vocal_sounds.txt",
+      "prompt_sha256": "52d4629d6c142edb0bad7e0e0e9ee4bbff239d2e1a12171727f7e225b0cab4cd",
+      "paper_overall_rounded": {
+        "pearson": 0.367,
+        "spearman": 0.379
+      }
+    },
+    "identity_consistency": {
+      "source_run": "extra_dim_ablate_identity_consistency_v1_didi100_all_hear",
+      "source_plan_sha256": "5d62894482dfbb47928d8adf43c1999b4772da5b10917356f68b7bb15b635ddf",
+      "plan": {
+        "dataset": "humanlike100",
+        "conditions": [
+          "hear"
+        ],
+        "subset": "all",
+        "samples": 100,
+        "required_valid_repeats": 3,
+        "total_valid_required": 300,
+        "model": "${MODEL_ROOT}/Qwen3-Omni-30B-A3B-Thinking",
+        "prompt_sha256": "8ab86d6eef151ca47b0f677b596075c6fda14e063f9a5347a687d0630d5dba8d",
+        "script_sha256": "ba2b35313c983fdd7f03e6f43895eab568e77cc1e5e418cca684e721a604623c",
+        "parser_sha256": "359934dcebb9f9a0221fc3b9f44b43b8c738d462d6e6918e54fc48b490d01f53",
+        "initial_max_tokens": 8192,
+        "after_length_failure_max_tokens": 16384,
+        "max_model_len": 32768,
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "repetition_penalty": 1.05,
+        "batch_size": 8,
+        "seed": "1234 + attempt*100000 + sorted full-dataset index (one-based)",
+        "retry_invalid_outputs": true,
+        "retry_policy": "collect first three strictly valid outputs, independent of scores; retain every failure; invalid inputs need repair rather than repeated model calls",
+        "input_truncation": false,
+        "labels_loaded": false,
+        "coverage_policy": "requires verified repaired evidence before inference"
+      },
+      "source_design_sha256": "4b5c9f53d379b6bb3ecd45c2607435680d33a7d2c3c2af298610116c382556cb",
+      "design": {
+        "variant": "dim_ablate_identity_consistency_v1",
+        "omitted_dimension": "Identity Consistency",
+        "included_dimensions": [
+          "Rhythm & Pacing",
+          "Paralinguistic Cues",
+          "Non-lexical Vocal Sounds",
+          "Stress & Intonation",
+          "Acoustic Realism",
+          "Difficult-content Handling",
+          "Error Correction"
+        ],
+        "samples": 100,
+        "labels_loaded": false,
+        "required_valid_repeats": 3,
+        "base": "fixed_no_pitch",
+        "purpose": "output-dimension ablation; compare overall and retained dimensions"
+      },
+      "source_manifest_sha256": "34d5ea49c1bb33546365833bf55d55f1f83e7744383c4654f0562edf262e9774",
+      "source_audit_sha256": "30d00cb6c1d9847a14a93ff550d745d5f5867e58cd4b6e0335636963a5974afd",
+      "source_audit": {
+        "variant": "dim_ablate_identity_consistency_v1",
+        "omitted_dimension": "Identity Consistency",
+        "labels_loaded": false,
+        "evidence_reused_without_copy": true,
+        "base": "fixed_no_pitch",
+        "manifest_sha256": null
+      },
+      "source_complete_sha256": "8d2c99a43eae423a1a1bb66b0a940ec84cc8327651597348702346df4011b7f6",
+      "prompt_file": "prompts/identity_consistency.txt",
+      "prompt_sha256": "8ab86d6eef151ca47b0f677b596075c6fda14e063f9a5347a687d0630d5dba8d",
+      "paper_overall_rounded": {
+        "pearson": 0.351,
+        "spearman": 0.339
+      }
+    },
+    "stress_intonation": {
+      "source_run": "extra_dim_ablate_stress_intonation_v1_didi100_all_hear",
+      "source_plan_sha256": "12e8f10be57a5efa32e03740cd41181dc88ba8695e304e64dd7cf3658ebaa6ae",
+      "plan": {
+        "dataset": "humanlike100",
+        "conditions": [
+          "hear"
+        ],
+        "subset": "all",
+        "samples": 100,
+        "required_valid_repeats": 3,
+        "total_valid_required": 300,
+        "model": "${MODEL_ROOT}/Qwen3-Omni-30B-A3B-Thinking",
+        "prompt_sha256": "782e62eaef5ea4e6bf2bd37bed4acc6905f2e1290da9cfea0e6522db6a685d6d",
+        "script_sha256": "ba2b35313c983fdd7f03e6f43895eab568e77cc1e5e418cca684e721a604623c",
+        "parser_sha256": "359934dcebb9f9a0221fc3b9f44b43b8c738d462d6e6918e54fc48b490d01f53",
+        "initial_max_tokens": 8192,
+        "after_length_failure_max_tokens": 16384,
+        "max_model_len": 32768,
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "repetition_penalty": 1.05,
+        "batch_size": 8,
+        "seed": "1234 + attempt*100000 + sorted full-dataset index (one-based)",
+        "retry_invalid_outputs": true,
+        "retry_policy": "collect first three strictly valid outputs, independent of scores; retain every failure; invalid inputs need repair rather than repeated model calls",
+        "input_truncation": false,
+        "labels_loaded": false,
+        "coverage_policy": "requires verified repaired evidence before inference"
+      },
+      "source_design_sha256": "bd7a36bdf309255c3e0ab2a7c2e2f0fd94194e098da08cef1f2771d147c48eb2",
+      "design": {
+        "variant": "dim_ablate_stress_intonation_v1",
+        "omitted_dimension": "Stress & Intonation",
+        "included_dimensions": [
+          "Rhythm & Pacing",
+          "Paralinguistic Cues",
+          "Non-lexical Vocal Sounds",
+          "Identity Consistency",
+          "Acoustic Realism",
+          "Difficult-content Handling",
+          "Error Correction"
+        ],
+        "samples": 100,
+        "labels_loaded": false,
+        "required_valid_repeats": 3,
+        "base": "fixed_no_pitch",
+        "purpose": "output-dimension ablation; compare overall and retained dimensions"
+      },
+      "source_manifest_sha256": "34d5ea49c1bb33546365833bf55d55f1f83e7744383c4654f0562edf262e9774",
+      "source_audit_sha256": "290a026ee40ac3bc097612e109efdd7462f4b9387112a31173abd3cb3645343e",
+      "source_audit": {
+        "variant": "dim_ablate_stress_intonation_v1",
+        "omitted_dimension": "Stress & Intonation",
+        "labels_loaded": false,
+        "evidence_reused_without_copy": true,
+        "base": "fixed_no_pitch",
+        "manifest_sha256": null
+      },
+      "source_complete_sha256": "8d2c99a43eae423a1a1bb66b0a940ec84cc8327651597348702346df4011b7f6",
+      "prompt_file": "prompts/stress_intonation.txt",
+      "prompt_sha256": "782e62eaef5ea4e6bf2bd37bed4acc6905f2e1290da9cfea0e6522db6a685d6d",
+      "paper_overall_rounded": {
+        "pearson": 0.332,
+        "spearman": 0.344
+      }
+    },
+    "acoustic_realism": {
+      "source_run": "extra_dim_ablate_acoustic_realism_v1_didi100_all_hear",
+      "source_plan_sha256": "6f1d2401f8ca095ebcf7f610f2923028a5456051417f33f7b3fb2992495190e1",
+      "plan": {
+        "dataset": "humanlike100",
+        "conditions": [
+          "hear"
+        ],
+        "subset": "all",
+        "samples": 100,
+        "required_valid_repeats": 3,
+        "total_valid_required": 300,
+        "model": "${MODEL_ROOT}/Qwen3-Omni-30B-A3B-Thinking",
+        "prompt_sha256": "a22a953174769d49079c0e55bbae09199332736b872ac8126c3e765f2dda6a6e",
+        "script_sha256": "ba2b35313c983fdd7f03e6f43895eab568e77cc1e5e418cca684e721a604623c",
+        "parser_sha256": "359934dcebb9f9a0221fc3b9f44b43b8c738d462d6e6918e54fc48b490d01f53",
+        "initial_max_tokens": 8192,
+        "after_length_failure_max_tokens": 16384,
+        "max_model_len": 32768,
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "repetition_penalty": 1.05,
+        "batch_size": 8,
+        "seed": "1234 + attempt*100000 + sorted full-dataset index (one-based)",
+        "retry_invalid_outputs": true,
+        "retry_policy": "collect first three strictly valid outputs, independent of scores; retain every failure; invalid inputs need repair rather than repeated model calls",
+        "input_truncation": false,
+        "labels_loaded": false,
+        "coverage_policy": "requires verified repaired evidence before inference"
+      },
+      "source_design_sha256": "a5e3ecad7c6378261d248171816f720bd96f6e04995896e3f4112c1dbbb684fb",
+      "design": {
+        "variant": "dim_ablate_acoustic_realism_v1",
+        "omitted_dimension": "Acoustic Realism",
+        "included_dimensions": [
+          "Rhythm & Pacing",
+          "Paralinguistic Cues",
+          "Non-lexical Vocal Sounds",
+          "Identity Consistency",
+          "Stress & Intonation",
+          "Difficult-content Handling",
+          "Error Correction"
+        ],
+        "samples": 100,
+        "labels_loaded": false,
+        "required_valid_repeats": 3,
+        "base": "fixed_no_pitch",
+        "purpose": "output-dimension ablation; compare overall and retained dimensions"
+      },
+      "source_manifest_sha256": "34d5ea49c1bb33546365833bf55d55f1f83e7744383c4654f0562edf262e9774",
+      "source_audit_sha256": "d5e391134378ed1a680da95ce00296302453fe6b054a55309dbb1595a8f54fd2",
+      "source_audit": {
+        "variant": "dim_ablate_acoustic_realism_v1",
+        "omitted_dimension": "Acoustic Realism",
+        "labels_loaded": false,
+        "evidence_reused_without_copy": true,
+        "base": "fixed_no_pitch",
+        "manifest_sha256": null
+      },
+      "source_complete_sha256": "c9a1fc0a4c94e6e5dba97f48952a36ccd2450bc4f60d0490d3b3bdf8be4f376c",
+      "prompt_file": "prompts/acoustic_realism.txt",
+      "prompt_sha256": "a22a953174769d49079c0e55bbae09199332736b872ac8126c3e765f2dda6a6e",
+      "paper_overall_rounded": {
+        "pearson": 0.334,
+        "spearman": 0.349
+      }
+    },
+    "difficult_content_handling": {
+      "source_run": "extra_dim_ablate_difficult_content_handling_v1_didi100_all_hear",
+      "source_plan_sha256": "ce8126c0c698dd29ed4abb5ecbdb98eda1afa698d8c80b94d66f77cc5812b534",
+      "plan": {
+        "dataset": "humanlike100",
+        "conditions": [
+          "hear"
+        ],
+        "subset": "all",
+        "samples": 100,
+        "required_valid_repeats": 3,
+        "total_valid_required": 300,
+        "model": "${MODEL_ROOT}/Qwen3-Omni-30B-A3B-Thinking",
+        "prompt_sha256": "467ad12b259523c57b4c01a65a98736400c62a8df961bae49e3c07620924c7c5",
+        "script_sha256": "ba2b35313c983fdd7f03e6f43895eab568e77cc1e5e418cca684e721a604623c",
+        "parser_sha256": "359934dcebb9f9a0221fc3b9f44b43b8c738d462d6e6918e54fc48b490d01f53",
+        "initial_max_tokens": 8192,
+        "after_length_failure_max_tokens": 16384,
+        "max_model_len": 32768,
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "repetition_penalty": 1.05,
+        "batch_size": 8,
+        "seed": "1234 + attempt*100000 + sorted full-dataset index (one-based)",
+        "retry_invalid_outputs": true,
+        "retry_policy": "collect first three strictly valid outputs, independent of scores; retain every failure; invalid inputs need repair rather than repeated model calls",
+        "input_truncation": false,
+        "labels_loaded": false,
+        "coverage_policy": "requires verified repaired evidence before inference"
+      },
+      "source_design_sha256": "f4532b4c8925c6170862be919a6d3e90693092e5fa5a57b40bdf65cffe7d5560",
+      "design": {
+        "variant": "dim_ablate_difficult_content_handling_v1",
+        "omitted_dimension": "Difficult-content Handling",
+        "included_dimensions": [
+          "Rhythm & Pacing",
+          "Paralinguistic Cues",
+          "Non-lexical Vocal Sounds",
+          "Identity Consistency",
+          "Stress & Intonation",
+          "Acoustic Realism",
+          "Error Correction"
+        ],
+        "samples": 100,
+        "labels_loaded": false,
+        "required_valid_repeats": 3,
+        "base": "fixed_no_pitch",
+        "purpose": "output-dimension ablation; compare overall and retained dimensions"
+      },
+      "source_manifest_sha256": "34d5ea49c1bb33546365833bf55d55f1f83e7744383c4654f0562edf262e9774",
+      "source_audit_sha256": "2c9702c3a9c26bcebb05a336773db1092e473c9ae44f085f7217a8fe9df50664",
+      "source_audit": {
+        "variant": "dim_ablate_difficult_content_handling_v1",
+        "omitted_dimension": "Difficult-content Handling",
+        "labels_loaded": false,
+        "evidence_reused_without_copy": true,
+        "base": "fixed_no_pitch",
+        "manifest_sha256": null
+      },
+      "source_complete_sha256": "c9a1fc0a4c94e6e5dba97f48952a36ccd2450bc4f60d0490d3b3bdf8be4f376c",
+      "prompt_file": "prompts/difficult_content_handling.txt",
+      "prompt_sha256": "467ad12b259523c57b4c01a65a98736400c62a8df961bae49e3c07620924c7c5",
+      "paper_overall_rounded": {
+        "pearson": 0.305,
+        "spearman": 0.319
+      }
+    },
+    "error_correction": {
+      "source_run": "extra_dim_ablate_error_correction_v1_didi100_all_hear",
+      "source_plan_sha256": "ed9854708969bace2957c37525fb41b42fa7c2200b5f8da1e72401d1327293c3",
+      "plan": {
+        "dataset": "humanlike100",
+        "conditions": [
+          "hear"
+        ],
+        "subset": "all",
+        "samples": 100,
+        "required_valid_repeats": 3,
+        "total_valid_required": 300,
+        "model": "${MODEL_ROOT}/Qwen3-Omni-30B-A3B-Thinking",
+        "prompt_sha256": "46bdc1e24a38b3538724c5aeb7f4c1e4a4a309cc0dbe87361e5787c3eea45cae",
+        "script_sha256": "ba2b35313c983fdd7f03e6f43895eab568e77cc1e5e418cca684e721a604623c",
+        "parser_sha256": "359934dcebb9f9a0221fc3b9f44b43b8c738d462d6e6918e54fc48b490d01f53",
+        "initial_max_tokens": 8192,
+        "after_length_failure_max_tokens": 16384,
+        "max_model_len": 32768,
+        "temperature": 0.6,
+        "top_p": 0.95,
+        "top_k": 20,
+        "repetition_penalty": 1.05,
+        "batch_size": 8,
+        "seed": "1234 + attempt*100000 + sorted full-dataset index (one-based)",
+        "retry_invalid_outputs": true,
+        "retry_policy": "collect first three strictly valid outputs, independent of scores; retain every failure; invalid inputs need repair rather than repeated model calls",
+        "input_truncation": false,
+        "labels_loaded": false,
+        "coverage_policy": "requires verified repaired evidence before inference"
+      },
+      "source_design_sha256": "8251354dcd8d480baea7766c4c289417e7b07333fb2c54245a82ae9530215df0",
+      "design": {
+        "variant": "dim_ablate_error_correction_v1",
+        "omitted_dimension": "Error Correction",
+        "included_dimensions": [
+          "Rhythm & Pacing",
+          "Paralinguistic Cues",
+          "Non-lexical Vocal Sounds",
+          "Identity Consistency",
+          "Stress & Intonation",
+          "Acoustic Realism",
+          "Difficult-content Handling"
+        ],
+        "samples": 100,
+        "labels_loaded": false,
+        "required_valid_repeats": 3,
+        "base": "fixed_no_pitch",
+        "purpose": "output-dimension ablation; compare overall and retained dimensions"
+      },
+      "source_manifest_sha256": "34d5ea49c1bb33546365833bf55d55f1f83e7744383c4654f0562edf262e9774",
+      "source_audit_sha256": "8be3ed7fa1f02f4e293672b5fd117827cd35fd01dfe011767ae2c535eb0b5eb4",
+      "source_audit": {
+        "variant": "dim_ablate_error_correction_v1",
+        "omitted_dimension": "Error Correction",
+        "labels_loaded": false,
+        "evidence_reused_without_copy": true,
+        "base": "fixed_no_pitch",
+        "manifest_sha256": null
+      },
+      "source_complete_sha256": "c9a1fc0a4c94e6e5dba97f48952a36ccd2450bc4f60d0490d3b3bdf8be4f376c",
+      "prompt_file": "prompts/error_correction.txt",
+      "prompt_sha256": "46bdc1e24a38b3538724c5aeb7f4c1e4a4a309cc0dbe87361e5787c3eea45cae",
+      "paper_overall_rounded": {
+        "pearson": 0.378,
+        "spearman": 0.373
+      }
+    }
+  },
+  "protocol_note": "Each prompt replaces the rubric section with seven descriptions and removes the corresponding output entry. This is a joint rubric/output ablation; it is not only deleting one line from the original prompt."
+}

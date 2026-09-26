@@ -1,0 +1,39 @@
+{
+  "description": "Executed settings for the three methods on SpeakBench and S2S-Arena; statistical code only, no inference runner.",
+  "TRACE": {
+    "model": "Qwen3-Omni-30B-A3B-Thinking",
+    "input": "text-only TRACE feature blueprints",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 8192,
+    "valid_outputs_per_pair": 1,
+    "trace_commit": "9cb2a59bedf3d85bffd1446e1555706805fb3ba0",
+    "fusion": "official dataset-specific TRACE rules"
+  },
+  "Audio-only": {
+    "model": "Gemini-3.5-Flash",
+    "datasets": [
+      "SpeakBench",
+      "S2S-Arena"
+    ],
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": 4096,
+    "reasoning_effort": "low"
+  },
+  "HEAR": {
+    "model": "Gemini-3.5-Flash",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "SpeakBench": {
+      "max_tokens": 4096,
+      "reasoning_effort": "low",
+      "content": "audio judgment"
+    },
+    "S2S-Arena": {
+      "max_tokens": 2048,
+      "reasoning_effort": "low",
+      "content": "reuse the same pair Audio-only decision"
+    }
+  }
+}

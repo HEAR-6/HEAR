@@ -1,0 +1,97 @@
+{
+  "source_run": "suite/baselines/auto_att_humanlike100_v1/full",
+  "design": {
+    "model_id": "AGI-Eval/Auto-ATT",
+    "revision": "5dd1bb0b5d88f13613eb8b8d4716f7f906a55d00",
+    "task": "Humanlike-100",
+    "input": "audio_only",
+    "official_prompt": true,
+    "anchor_order": [
+      "Good",
+      "Fair",
+      "Bad"
+    ],
+    "aggregation": "3*P(Good)+2*P(Fair)+1*P(Bad)",
+    "sample_count": 100,
+    "anchor_token_ids": [
+      15216,
+      60795,
+      17082
+    ],
+    "anchor_tokens": [
+      "Good",
+      "Fair",
+      "Bad"
+    ],
+    "audio_scp_sha256": "91d28397d8346bd20700282dcc0b47b49554389d3b9be79f875b887587659a36",
+    "labels_sha256": "d6e18a2bb0b8f195d5ceb1794e391c47a5a01581c5eeaee2b47685ad65d90ab3"
+  },
+  "execution": {
+    "audio_preprocessing": "librosa.load(sr=16000, mono=True)",
+    "system_prompt": "You are a helpful assistant.",
+    "max_new_tokens": 1,
+    "do_sample": false,
+    "probabilities": "softmax over Good/Fair/Bad anchor logits only",
+    "saved_hls_precision": "float32 weighted sum rounded to six decimal places"
+  },
+  "coverage": {
+    "valid": 100,
+    "target": 100,
+    "failed": 0
+  },
+  "source_file_sha256": {
+    "design.json": "b8554f28a9be52a16e63657a20d008f78cf8adac9fa9a98a7fe8699c9ddbb709",
+    "per_item_scores.csv": "e25cfff582577921639c1714330db67901303ec16cc5b22cb88e03c629eff8d2",
+    "results_latest.json": "9d6d798876bb8bdcc4f844f56322451ef56e4a49796a7bd556a15e0b2ad8e0a7"
+  },
+  "source_runner_sha256": "bb54efbacb8ed7379bb88a32c7e91546d68938eea13e6a6d57fdae3bb38bf1b6",
+  "prompt_sha256": "119b5b546cb42d916996c2aaf623b0e9660e3a238ec21bfec4dde3ec44f7ed1f",
+  "reference_metrics_by_human_column": {
+    "overall_score": {
+      "n": 100,
+      "pearson": 0.35132117115437184,
+      "spearman": 0.33233451993970364
+    },
+    "rhythm_and_pace": {
+      "n": 100,
+      "pearson": 0.22825585347419672,
+      "spearman": 0.2254662450608537
+    },
+    "stress": {
+      "n": 100,
+      "pearson": 0.25319077239629373,
+      "spearman": 0.29008111076954035
+    },
+    "non_lexical_sounds": {
+      "n": 100,
+      "pearson": 0.26460913493737176,
+      "spearman": 0.2499302991816821
+    },
+    "paralinguistics": {
+      "n": 100,
+      "pearson": 0.2837611847945524,
+      "spearman": 0.25826004023879273
+    },
+    "identity_stability": {
+      "n": 100,
+      "pearson": 0.29077414010889213,
+      "spearman": 0.319721392175645
+    },
+    "environmental_realism": {
+      "n": 100,
+      "pearson": 0.25325747102652035,
+      "spearman": 0.2705956479102795
+    },
+    "error_correction": {
+      "n": 100,
+      "pearson": 0.26895519592926004,
+      "spearman": 0.28623257183566314
+    },
+    "difficult_content_handling": {
+      "n": 100,
+      "pearson": 0.23839951097510903,
+      "spearman": 0.21514453034271014
+    }
+  },
+  "scope": "Saved HLS/probabilities, exact prompt text extracted from executed local runner, and offline statistics. No inference runner is packaged."
+}

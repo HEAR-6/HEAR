@@ -12,7 +12,7 @@ authors = [
   {name="Sébastien Le Maguer", email="sebastien.lemaguer@helsinki.fi"}
 ]
 description = "Prosody wavelet analysis toolkit"
-readme = {file="README.rst", content-type="text/x-rst"}
+readme = {file="README.md", content-type="text/markdown"}
 classifiers = [
   'Development Status :: 4 - Beta',
   # Audience
@@ -59,8 +59,6 @@ dev = ["pre-commit"]
 
 [project.scripts]
 prosody_labeller = "wavelet_prosody_toolkit.prosody_labeller:main"
-cwt_analysis_synthesis = "wavelet_prosody_toolkit.cwt_analysis_synthesis:main"
-wavelet_gui = "wavelet_prosody_toolkit.wavelet_gui:main"
 
 [project.urls]
 Homepage = "https://github.com/asuni/wavelet_prosody_toolkit"

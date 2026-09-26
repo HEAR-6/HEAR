@@ -1,0 +1,91 @@
+{
+  "description": "Normalized parser outputs, not unnormalized API text. Original validators coerce and strip decision values; reasoning text is omitted from public result snapshots.",
+  "schemas": {
+    "three_dimensions": {
+      "type": "object",
+      "required": [
+        "reasoning",
+        "content",
+        "voice_quality",
+        "paralinguistics",
+        "fused_rating"
+      ],
+      "properties": {
+        "reasoning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "both_good",
+            "both_bad"
+          ]
+        },
+        "voice_quality": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "both_good",
+            "both_bad"
+          ]
+        },
+        "paralinguistics": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "both_good",
+            "both_bad"
+          ]
+        },
+        "fused_rating": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "both_good",
+            "both_bad"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "voice_only_v4": {
+      "type": "object",
+      "required": [
+        "reasoning",
+        "voice_quality",
+        "paralinguistics"
+      ],
+      "properties": {
+        "reasoning": {
+          "type": "string",
+          "minLength": 1
+        },
+        "voice_quality": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "both_good",
+            "both_bad"
+          ]
+        },
+        "paralinguistics": {
+          "type": "string",
+          "enum": [
+            "1",
+            "2",
+            "both_good",
+            "both_bad"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

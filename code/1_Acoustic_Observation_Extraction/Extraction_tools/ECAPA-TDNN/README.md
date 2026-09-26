@@ -1,4 +1,28 @@
-## Introduction
+# ECAPA-TDNN in HEAR
+
+This directory contains the inference model and extraction wrappers derived from
+[TaoRuijie/ECAPA-TDNN](https://github.com/TaoRuijie/ECAPA-TDNN), with the
+[upstream MIT license](LICENSE.md). Use the HEAR [installer](../../../README.md#install)
+and [reference environment](../../../environments/hear-ecapa.txt).
+
+From this directory, the included batch wrapper accepts restored 16-kHz WAVs
+and a downloaded checkpoint:
+
+```bash
+python extract_embeddings_dir.py \
+  --wav_dir /path/to/restored_16k_audio \
+  --model_path /path/to/ecapa_checkpoint.model \
+  --out_dir /path/to/embeddings \
+  --segment_sec 6 --hop_sec 3 --with_times
+```
+
+The HEAR pipeline uses this speaker branch after Sidon; the AudioLLM still
+receives the original recording. The upstream description and citations below
+are retained for attribution. Its training/evaluation scripts, training datasets,
+and example `exps/` outputs are not included in this inference copy; use the
+linked upstream project to follow those training instructions.
+
+## Upstream introduction
 
 This repository contains my unofficial reimplementation of the standard [ECAPA-TDNN](https://arxiv.org/pdf/2005.07143.pdf), which is the speaker recognition in VoxCeleb2 dataset.
 
@@ -20,19 +44,16 @@ I have uploaded the [system description](https://arxiv.org/pdf/2111.06671.pdf), 
 
 ### Dependencies
 
-Note: That is the setting based on my device, you can modify the torch and torchaudio version based on your device.
+For HEAR, use the shared installer linked above. To install only this tool's
+Python requirements into an already compatible environment, run from this
+directory:
 
-Start from building the environment
-```
-conda create -n ECAPA python=3.7.9 anaconda
-conda activate ECAPA
-pip install -r requirements.txt
+```bash
+python -m pip install -r ../../../environments/hear-ecapa.txt
 ```
 
-Start from the existing environment
-```
-pip install -r requirements.txt
-```
+The following training instructions belong to the upstream project and require
+its full checkout.
 
 ### Data preparation
 

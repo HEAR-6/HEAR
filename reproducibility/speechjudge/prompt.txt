@@ -1,0 +1,16 @@
+We are comparing the naturalness of two speech outputs from two text-to-speech systems. Both outputs should speak the target text accurately and naturally.
+
+Target text:
+【target_text】
+
+Output A and Output B are provided as two audio clips. Listen to both clips and score each one from 1 to 10 according to:
+1. Prosody and Intonation
+2. Pacing and Rhythm
+3. Articulation and Clarity
+4. Overall Naturalness
+
+Use the same criteria for both outputs. Do not judge whether either output is human or synthetic. Do not use system identity or human labels. If auxiliary evidence is provided, treat it as fallible diagnostic information rather than ground truth; an isolated numerical anomaly must not determine the score.
+
+Return only one JSON object:
+{"output_a_score":1,"output_b_score":1,"reason":"one concise English sentence explaining the main audible comparison"}
+Both scores must be integers from 1 to 10. Do not include markdown or extra text.

@@ -1,0 +1,2487 @@
+model,condition,sample,repeat,overall,rhythm_and_pacing,paralinguistic_cues,non_lexical_vocal_sounds,identity_consistency,stress_and_intonation,acoustic_realism,difficult_content_handling,error_correction
+Gemini-3.5-Flash,Audio-only,1_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,1_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,1_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,2_humanlike100,1,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,2_humanlike100,2,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,2_humanlike100,3,4,4,5,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,3_humanlike100,1,4,4,3,4,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,3_humanlike100,2,4,5,4,4,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,3_humanlike100,3,5,5,4,4,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,4_humanlike100,1,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,Audio-only,4_humanlike100,2,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,4_humanlike100,3,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,5_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,5_humanlike100,2,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,5_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,6_humanlike100,1,5,5,5,4,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,6_humanlike100,2,5,5,4,4,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,6_humanlike100,3,4,5,4,4,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,7_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,7_humanlike100,2,5,5,5,5,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,7_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,8_humanlike100,1,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,8_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,8_humanlike100,3,3,3,2,2,5,3,4,3,1
+Gemini-3.5-Flash,Audio-only,9_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,9_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,9_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,10_humanlike100,1,2,2,1,2,4,2,3,2,1
+Gemini-3.5-Flash,Audio-only,10_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,10_humanlike100,3,3,2,1,2,5,3,3,3,2
+Gemini-3.5-Flash,Audio-only,11_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,11_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,11_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,12_humanlike100,1,4,5,4,4,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,12_humanlike100,2,4,4,3,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,12_humanlike100,3,4,4,3,3,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,13_humanlike100,1,3,3,2,3,5,3,3,4,2
+Gemini-3.5-Flash,Audio-only,13_humanlike100,2,2,2,1,2,4,2,3,3,1
+Gemini-3.5-Flash,Audio-only,13_humanlike100,3,2,2,1,2,4,2,3,3,1
+Gemini-3.5-Flash,Audio-only,14_humanlike100,1,5,5,5,4,5,5,4,5,5
+Gemini-3.5-Flash,Audio-only,14_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,14_humanlike100,3,4,4,4,4,5,4,4,5,4
+Gemini-3.5-Flash,Audio-only,15_humanlike100,1,2,3,1,2,4,2,3,3,1
+Gemini-3.5-Flash,Audio-only,15_humanlike100,2,2,2,1,2,4,2,3,3,1
+Gemini-3.5-Flash,Audio-only,15_humanlike100,3,3,3,1,2,4,3,4,4,1
+Gemini-3.5-Flash,Audio-only,16_humanlike100,1,4,4,3,3,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,16_humanlike100,2,4,4,3,3,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,16_humanlike100,3,4,4,3,3,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,17_humanlike100,1,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,17_humanlike100,2,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,17_humanlike100,3,5,5,5,4,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,18_humanlike100,1,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,Audio-only,18_humanlike100,2,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,Audio-only,18_humanlike100,3,3,3,1,2,4,3,4,4,1
+Gemini-3.5-Flash,Audio-only,19_humanlike100,1,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,19_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,19_humanlike100,3,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,20_humanlike100,1,2,3,1,2,5,2,3,3,1
+Gemini-3.5-Flash,Audio-only,20_humanlike100,2,2,2,1,1,4,2,3,3,1
+Gemini-3.5-Flash,Audio-only,20_humanlike100,3,1,1,1,1,3,1,2,2,1
+Gemini-3.5-Flash,Audio-only,21_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,21_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,21_humanlike100,3,5,5,4,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,22_humanlike100,1,1,1,1,1,4,1,2,1,1
+Gemini-3.5-Flash,Audio-only,22_humanlike100,2,2,2,1,1,4,2,3,2,1
+Gemini-3.5-Flash,Audio-only,22_humanlike100,3,2,2,1,1,4,2,3,3,1
+Gemini-3.5-Flash,Audio-only,23_humanlike100,1,3,3,2,2,5,3,4,4,2
+Gemini-3.5-Flash,Audio-only,23_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,23_humanlike100,3,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,24_humanlike100,1,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,24_humanlike100,2,3,3,1,2,4,3,3,4,1
+Gemini-3.5-Flash,Audio-only,24_humanlike100,3,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,25_humanlike100,1,5,5,5,4,5,5,4,5,5
+Gemini-3.5-Flash,Audio-only,25_humanlike100,2,5,5,4,4,5,5,4,5,5
+Gemini-3.5-Flash,Audio-only,25_humanlike100,3,5,5,4,4,5,5,4,5,5
+Gemini-3.5-Flash,Audio-only,26_humanlike100,1,3,4,3,3,5,4,3,4,2
+Gemini-3.5-Flash,Audio-only,26_humanlike100,2,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,26_humanlike100,3,3,3,3,3,4,3,4,4,3
+Gemini-3.5-Flash,Audio-only,27_humanlike100,1,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,27_humanlike100,2,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,27_humanlike100,3,3,3,2,3,4,3,4,4,1
+Gemini-3.5-Flash,Audio-only,28_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,28_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,28_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,29_humanlike100,1,3,3,3,3,4,3,4,4,3
+Gemini-3.5-Flash,Audio-only,29_humanlike100,2,3,3,2,2,5,3,4,3,1
+Gemini-3.5-Flash,Audio-only,29_humanlike100,3,3,3,1,2,4,3,3,3,1
+Gemini-3.5-Flash,Audio-only,30_humanlike100,1,4,4,4,4,5,4,4,5,4
+Gemini-3.5-Flash,Audio-only,30_humanlike100,2,4,4,4,3,5,4,4,4,4
+Gemini-3.5-Flash,Audio-only,30_humanlike100,3,3,3,3,3,4,3,4,3,4
+Gemini-3.5-Flash,Audio-only,31_humanlike100,1,2,2,1,2,4,2,3,3,1
+Gemini-3.5-Flash,Audio-only,31_humanlike100,2,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,Audio-only,31_humanlike100,3,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,Audio-only,32_humanlike100,1,3,4,3,3,5,4,3,4,3
+Gemini-3.5-Flash,Audio-only,32_humanlike100,2,3,3,2,3,5,3,4,5,1
+Gemini-3.5-Flash,Audio-only,32_humanlike100,3,3,3,2,2,5,3,3,4,1
+Gemini-3.5-Flash,Audio-only,33_humanlike100,1,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,Audio-only,33_humanlike100,2,3,3,1,3,4,3,4,4,1
+Gemini-3.5-Flash,Audio-only,33_humanlike100,3,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,34_humanlike100,1,3,4,3,3,5,3,4,4,3
+Gemini-3.5-Flash,Audio-only,34_humanlike100,2,3,3,3,3,5,3,4,4,3
+Gemini-3.5-Flash,Audio-only,34_humanlike100,3,3,3,1,2,4,3,4,4,1
+Gemini-3.5-Flash,Audio-only,35_humanlike100,1,5,5,5,5,5,5,5,5,3
+Gemini-3.5-Flash,Audio-only,35_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,35_humanlike100,3,5,5,5,5,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,36_humanlike100,1,3,3,2,2,5,3,4,3,1
+Gemini-3.5-Flash,Audio-only,36_humanlike100,2,3,3,2,2,4,3,3,3,2
+Gemini-3.5-Flash,Audio-only,36_humanlike100,3,3,4,3,3,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,37_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,37_humanlike100,2,5,5,5,4,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,37_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,38_humanlike100,1,4,5,4,4,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,38_humanlike100,2,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,38_humanlike100,3,4,4,3,3,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,39_humanlike100,1,5,5,4,4,5,5,5,5,3
+Gemini-3.5-Flash,Audio-only,39_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,39_humanlike100,3,5,5,4,4,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,40_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,40_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,40_humanlike100,3,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,41_humanlike100,1,4,5,4,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,41_humanlike100,2,4,4,3,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,41_humanlike100,3,5,5,4,4,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,42_humanlike100,1,3,3,2,2,4,3,3,4,2
+Gemini-3.5-Flash,Audio-only,42_humanlike100,2,3,3,1,2,4,3,3,3,1
+Gemini-3.5-Flash,Audio-only,42_humanlike100,3,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,Audio-only,43_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,43_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,43_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,44_humanlike100,1,3,3,2,2,5,3,3,4,2
+Gemini-3.5-Flash,Audio-only,44_humanlike100,2,3,3,2,2,5,3,3,4,2
+Gemini-3.5-Flash,Audio-only,44_humanlike100,3,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,Audio-only,45_humanlike100,1,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,45_humanlike100,2,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,45_humanlike100,3,4,4,4,4,5,5,4,4,3
+Gemini-3.5-Flash,Audio-only,46_humanlike100,1,3,3,2,3,4,3,4,4,1
+Gemini-3.5-Flash,Audio-only,46_humanlike100,2,2,2,1,2,3,2,2,2,1
+Gemini-3.5-Flash,Audio-only,46_humanlike100,3,3,3,2,2,4,3,3,4,2
+Gemini-3.5-Flash,Audio-only,47_humanlike100,1,4,4,3,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,47_humanlike100,2,2,2,1,1,4,2,2,2,1
+Gemini-3.5-Flash,Audio-only,47_humanlike100,3,3,3,2,2,4,3,3,3,2
+Gemini-3.5-Flash,Audio-only,48_humanlike100,1,5,5,4,4,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,48_humanlike100,2,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,48_humanlike100,3,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,49_humanlike100,1,1,1,1,1,3,1,2,2,1
+Gemini-3.5-Flash,Audio-only,49_humanlike100,2,1,1,1,1,3,1,2,2,1
+Gemini-3.5-Flash,Audio-only,49_humanlike100,3,1,1,1,1,4,1,2,2,1
+Gemini-3.5-Flash,Audio-only,50_humanlike100,1,5,5,4,4,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,50_humanlike100,2,5,5,4,4,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,50_humanlike100,3,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,51_humanlike100,1,3,3,2,2,4,3,3,3,2
+Gemini-3.5-Flash,Audio-only,51_humanlike100,2,3,3,2,2,4,3,3,3,2
+Gemini-3.5-Flash,Audio-only,51_humanlike100,3,3,3,2,2,4,3,3,3,2
+Gemini-3.5-Flash,Audio-only,52_humanlike100,1,5,5,4,5,5,5,5,5,3
+Gemini-3.5-Flash,Audio-only,52_humanlike100,2,5,5,4,5,5,5,5,5,3
+Gemini-3.5-Flash,Audio-only,52_humanlike100,3,5,5,4,4,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,53_humanlike100,1,3,3,1,2,4,3,4,4,1
+Gemini-3.5-Flash,Audio-only,53_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,53_humanlike100,3,3,3,2,2,4,3,3,3,1
+Gemini-3.5-Flash,Audio-only,54_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,54_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,54_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,55_humanlike100,1,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,55_humanlike100,2,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,55_humanlike100,3,4,4,4,4,5,3,4,4,3
+Gemini-3.5-Flash,Audio-only,56_humanlike100,1,3,3,2,2,4,3,3,4,2
+Gemini-3.5-Flash,Audio-only,56_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,56_humanlike100,3,3,3,1,2,4,3,4,4,1
+Gemini-3.5-Flash,Audio-only,57_humanlike100,1,3,3,3,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,57_humanlike100,2,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,57_humanlike100,3,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,Audio-only,58_humanlike100,1,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,Audio-only,58_humanlike100,2,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,Audio-only,58_humanlike100,3,3,3,1,2,4,3,4,4,1
+Gemini-3.5-Flash,Audio-only,59_humanlike100,1,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,59_humanlike100,2,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,59_humanlike100,3,4,4,3,4,5,4,4,5,2
+Gemini-3.5-Flash,Audio-only,60_humanlike100,1,2,2,1,2,3,2,3,3,1
+Gemini-3.5-Flash,Audio-only,60_humanlike100,2,2,2,1,1,3,2,3,3,1
+Gemini-3.5-Flash,Audio-only,60_humanlike100,3,1,1,1,1,3,1,2,2,1
+Gemini-3.5-Flash,Audio-only,61_humanlike100,1,3,3,1,2,4,3,4,4,1
+Gemini-3.5-Flash,Audio-only,61_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,61_humanlike100,3,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,62_humanlike100,1,5,5,4,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,62_humanlike100,2,5,5,4,4,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,62_humanlike100,3,5,5,4,4,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,63_humanlike100,1,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,63_humanlike100,2,2,2,1,2,4,2,3,2,1
+Gemini-3.5-Flash,Audio-only,63_humanlike100,3,3,3,2,3,5,3,3,3,2
+Gemini-3.5-Flash,Audio-only,64_humanlike100,1,4,4,3,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,64_humanlike100,2,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,Audio-only,64_humanlike100,3,4,4,4,4,5,4,4,4,4
+Gemini-3.5-Flash,Audio-only,65_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,65_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,65_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,66_humanlike100,1,2,2,1,2,4,2,3,2,1
+Gemini-3.5-Flash,Audio-only,66_humanlike100,2,1,1,1,1,3,1,2,1,1
+Gemini-3.5-Flash,Audio-only,66_humanlike100,3,2,2,1,1,4,2,3,2,1
+Gemini-3.5-Flash,Audio-only,67_humanlike100,1,3,3,1,2,4,3,3,4,1
+Gemini-3.5-Flash,Audio-only,67_humanlike100,2,3,3,1,2,4,3,3,4,1
+Gemini-3.5-Flash,Audio-only,67_humanlike100,3,3,3,2,3,5,3,4,4,3
+Gemini-3.5-Flash,Audio-only,68_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,68_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,68_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,69_humanlike100,1,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,69_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,69_humanlike100,3,3,4,3,3,5,4,3,4,3
+Gemini-3.5-Flash,Audio-only,70_humanlike100,1,4,4,3,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,70_humanlike100,2,2,3,1,2,4,2,3,4,2
+Gemini-3.5-Flash,Audio-only,70_humanlike100,3,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,Audio-only,71_humanlike100,1,4,4,3,4,5,5,4,4,3
+Gemini-3.5-Flash,Audio-only,71_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,71_humanlike100,3,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,72_humanlike100,1,3,3,1,2,4,3,3,4,1
+Gemini-3.5-Flash,Audio-only,72_humanlike100,2,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,72_humanlike100,3,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,73_humanlike100,1,2,3,2,3,5,2,4,4,3
+Gemini-3.5-Flash,Audio-only,73_humanlike100,2,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,73_humanlike100,3,3,3,2,3,5,3,4,4,3
+Gemini-3.5-Flash,Audio-only,74_humanlike100,1,3,3,3,3,4,3,3,4,3
+Gemini-3.5-Flash,Audio-only,74_humanlike100,2,3,3,1,2,4,3,3,3,1
+Gemini-3.5-Flash,Audio-only,74_humanlike100,3,2,2,1,2,4,2,3,3,1
+Gemini-3.5-Flash,Audio-only,75_humanlike100,1,5,5,4,4,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,75_humanlike100,2,4,4,3,3,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,75_humanlike100,3,4,4,3,3,5,4,4,4,4
+Gemini-3.5-Flash,Audio-only,76_humanlike100,1,3,3,2,3,4,3,4,4,1
+Gemini-3.5-Flash,Audio-only,76_humanlike100,2,3,3,1,2,5,4,4,4,1
+Gemini-3.5-Flash,Audio-only,76_humanlike100,3,2,3,1,2,4,3,3,3,1
+Gemini-3.5-Flash,Audio-only,77_humanlike100,1,5,5,5,5,5,5,4,5,5
+Gemini-3.5-Flash,Audio-only,77_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,77_humanlike100,3,5,5,5,4,5,5,4,5,5
+Gemini-3.5-Flash,Audio-only,78_humanlike100,1,3,3,2,2,4,3,3,3,2
+Gemini-3.5-Flash,Audio-only,78_humanlike100,2,2,2,1,2,4,2,3,3,1
+Gemini-3.5-Flash,Audio-only,78_humanlike100,3,3,3,2,3,4,3,3,3,2
+Gemini-3.5-Flash,Audio-only,79_humanlike100,1,3,4,3,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,79_humanlike100,2,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,Audio-only,79_humanlike100,3,4,4,3,4,5,4,4,5,2
+Gemini-3.5-Flash,Audio-only,80_humanlike100,1,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,80_humanlike100,2,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,80_humanlike100,3,3,3,3,3,4,3,4,3,2
+Gemini-3.5-Flash,Audio-only,81_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,81_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,81_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,82_humanlike100,1,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,82_humanlike100,2,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,82_humanlike100,3,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,83_humanlike100,1,3,3,2,3,4,3,4,3,2
+Gemini-3.5-Flash,Audio-only,83_humanlike100,2,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,Audio-only,83_humanlike100,3,2,2,1,2,4,2,3,2,2
+Gemini-3.5-Flash,Audio-only,84_humanlike100,1,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,84_humanlike100,2,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,84_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,85_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,85_humanlike100,2,5,5,5,4,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,85_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,86_humanlike100,1,2,2,1,2,4,2,3,3,1
+Gemini-3.5-Flash,Audio-only,86_humanlike100,2,2,2,1,2,3,2,3,3,1
+Gemini-3.5-Flash,Audio-only,86_humanlike100,3,3,3,2,2,4,3,4,4,2
+Gemini-3.5-Flash,Audio-only,87_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,87_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,87_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,88_humanlike100,1,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,88_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,88_humanlike100,3,3,3,1,3,5,3,4,4,1
+Gemini-3.5-Flash,Audio-only,89_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,89_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,89_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,90_humanlike100,1,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,90_humanlike100,2,3,3,3,3,4,3,4,3,2
+Gemini-3.5-Flash,Audio-only,90_humanlike100,3,3,3,3,3,4,3,4,4,2
+Gemini-3.5-Flash,Audio-only,91_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,91_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,91_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,92_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,92_humanlike100,2,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,Audio-only,92_humanlike100,3,4,5,4,4,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,93_humanlike100,1,5,5,5,5,5,5,4,5,5
+Gemini-3.5-Flash,Audio-only,93_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,93_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,94_humanlike100,1,3,3,2,3,4,3,3,3,2
+Gemini-3.5-Flash,Audio-only,94_humanlike100,2,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,Audio-only,94_humanlike100,3,2,2,1,2,4,2,2,3,1
+Gemini-3.5-Flash,Audio-only,95_humanlike100,1,5,5,5,5,5,5,4,5,3
+Gemini-3.5-Flash,Audio-only,95_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,95_humanlike100,3,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,96_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,96_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,96_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,97_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,97_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,97_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,98_humanlike100,1,5,5,4,4,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,98_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,98_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,99_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,99_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,99_humanlike100,3,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,Audio-only,100_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,Audio-only,100_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,Audio-only,100_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,1_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,1_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,1_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,2_humanlike100,1,3,3,4,4,4,4,3,4,3
+Gemini-3.5-Flash,HEAR,2_humanlike100,2,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,2_humanlike100,3,3,3,3,3,5,3,4,4,2
+Gemini-3.5-Flash,HEAR,3_humanlike100,1,5,5,4,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,3_humanlike100,2,5,5,4,5,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,3_humanlike100,3,5,5,4,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,4_humanlike100,1,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,4_humanlike100,2,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,4_humanlike100,3,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,5_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,5_humanlike100,2,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,5_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,6_humanlike100,1,2,3,3,3,4,3,4,1,2
+Gemini-3.5-Flash,HEAR,6_humanlike100,2,3,4,4,4,4,4,4,1,2
+Gemini-3.5-Flash,HEAR,6_humanlike100,3,2,4,4,4,5,4,4,1,1
+Gemini-3.5-Flash,HEAR,7_humanlike100,1,5,5,4,4,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,7_humanlike100,2,5,5,4,4,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,7_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,8_humanlike100,1,3,3,1,2,4,3,4,3,1
+Gemini-3.5-Flash,HEAR,8_humanlike100,2,3,3,2,2,4,3,3,2,1
+Gemini-3.5-Flash,HEAR,8_humanlike100,3,3,3,1,2,4,3,4,3,1
+Gemini-3.5-Flash,HEAR,9_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,9_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,9_humanlike100,3,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,10_humanlike100,1,3,3,2,3,4,3,4,3,2
+Gemini-3.5-Flash,HEAR,10_humanlike100,2,3,3,1,2,4,3,4,3,1
+Gemini-3.5-Flash,HEAR,10_humanlike100,3,2,2,1,2,4,2,3,2,1
+Gemini-3.5-Flash,HEAR,11_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,11_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,11_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,12_humanlike100,1,5,5,5,4,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,12_humanlike100,2,5,5,4,4,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,12_humanlike100,3,5,5,4,4,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,13_humanlike100,1,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,13_humanlike100,2,4,4,3,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,13_humanlike100,3,3,3,3,3,4,3,4,4,3
+Gemini-3.5-Flash,HEAR,14_humanlike100,1,4,4,4,4,5,4,4,5,4
+Gemini-3.5-Flash,HEAR,14_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,14_humanlike100,3,5,5,5,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,15_humanlike100,1,3,3,2,3,5,3,4,3,1
+Gemini-3.5-Flash,HEAR,15_humanlike100,2,3,3,2,3,4,3,4,3,2
+Gemini-3.5-Flash,HEAR,15_humanlike100,3,3,3,3,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,16_humanlike100,1,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,16_humanlike100,2,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,16_humanlike100,3,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,17_humanlike100,1,5,5,5,4,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,17_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,17_humanlike100,3,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,18_humanlike100,1,3,3,2,3,4,3,4,3,1
+Gemini-3.5-Flash,HEAR,18_humanlike100,2,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,18_humanlike100,3,3,3,3,3,5,3,4,4,3
+Gemini-3.5-Flash,HEAR,19_humanlike100,1,3,3,1,2,4,3,4,3,1
+Gemini-3.5-Flash,HEAR,19_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,19_humanlike100,3,3,3,1,2,4,3,4,3,1
+Gemini-3.5-Flash,HEAR,20_humanlike100,1,2,2,1,2,4,2,3,2,1
+Gemini-3.5-Flash,HEAR,20_humanlike100,2,3,3,2,2,5,3,4,3,1
+Gemini-3.5-Flash,HEAR,20_humanlike100,3,2,2,1,2,4,2,4,2,1
+Gemini-3.5-Flash,HEAR,21_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,21_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,21_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,22_humanlike100,1,3,3,1,3,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,22_humanlike100,2,3,3,2,3,4,3,4,3,2
+Gemini-3.5-Flash,HEAR,22_humanlike100,3,3,3,1,2,4,3,4,3,1
+Gemini-3.5-Flash,HEAR,23_humanlike100,1,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,23_humanlike100,2,3,3,2,3,4,3,4,4,3
+Gemini-3.5-Flash,HEAR,23_humanlike100,3,3,3,2,3,4,3,3,4,2
+Gemini-3.5-Flash,HEAR,24_humanlike100,1,3,3,1,2,5,3,3,3,1
+Gemini-3.5-Flash,HEAR,24_humanlike100,2,3,3,1,2,4,3,4,3,1
+Gemini-3.5-Flash,HEAR,24_humanlike100,3,3,3,2,3,5,3,4,3,1
+Gemini-3.5-Flash,HEAR,25_humanlike100,1,4,4,4,4,5,4,4,5,4
+Gemini-3.5-Flash,HEAR,25_humanlike100,2,4,4,4,4,5,4,4,4,5
+Gemini-3.5-Flash,HEAR,25_humanlike100,3,5,5,4,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,26_humanlike100,1,4,4,5,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,26_humanlike100,2,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,26_humanlike100,3,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,27_humanlike100,1,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,27_humanlike100,2,4,4,3,3,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,27_humanlike100,3,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,HEAR,28_humanlike100,1,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,28_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,28_humanlike100,3,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,29_humanlike100,1,3,4,3,3,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,29_humanlike100,2,3,3,3,3,5,3,4,4,3
+Gemini-3.5-Flash,HEAR,29_humanlike100,3,3,3,3,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,30_humanlike100,1,5,5,5,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,30_humanlike100,2,5,5,5,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,30_humanlike100,3,5,5,5,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,31_humanlike100,1,3,3,1,2,4,3,4,4,1
+Gemini-3.5-Flash,HEAR,31_humanlike100,2,3,3,1,2,4,3,3,3,1
+Gemini-3.5-Flash,HEAR,31_humanlike100,3,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,32_humanlike100,1,3,3,2,3,4,3,3,4,2
+Gemini-3.5-Flash,HEAR,32_humanlike100,2,3,3,1,2,4,3,3,4,1
+Gemini-3.5-Flash,HEAR,32_humanlike100,3,3,3,1,2,4,3,3,4,1
+Gemini-3.5-Flash,HEAR,33_humanlike100,1,3,3,2,3,4,3,3,4,1
+Gemini-3.5-Flash,HEAR,33_humanlike100,2,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,33_humanlike100,3,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,34_humanlike100,1,4,4,3,3,5,4,4,4,4
+Gemini-3.5-Flash,HEAR,34_humanlike100,2,2,3,2,2,4,2,3,4,2
+Gemini-3.5-Flash,HEAR,34_humanlike100,3,5,5,4,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,35_humanlike100,1,4,4,3,4,4,4,4,5,3
+Gemini-3.5-Flash,HEAR,35_humanlike100,2,4,4,4,4,5,5,4,5,3
+Gemini-3.5-Flash,HEAR,35_humanlike100,3,3,4,3,3,4,4,3,4,3
+Gemini-3.5-Flash,HEAR,36_humanlike100,1,3,3,3,3,5,3,4,4,3
+Gemini-3.5-Flash,HEAR,36_humanlike100,2,3,3,2,3,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,36_humanlike100,3,4,4,3,3,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,37_humanlike100,1,5,5,5,4,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,37_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,37_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,38_humanlike100,1,4,4,3,4,4,4,4,4,3
+Gemini-3.5-Flash,HEAR,38_humanlike100,2,4,4,4,4,5,4,4,4,4
+Gemini-3.5-Flash,HEAR,38_humanlike100,3,4,4,4,4,4,5,4,4,3
+Gemini-3.5-Flash,HEAR,39_humanlike100,1,5,5,4,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,39_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,39_humanlike100,3,5,5,5,4,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,40_humanlike100,1,4,4,4,4,4,4,4,4,3
+Gemini-3.5-Flash,HEAR,40_humanlike100,2,4,4,4,4,3,4,4,4,3
+Gemini-3.5-Flash,HEAR,40_humanlike100,3,4,4,4,4,4,5,4,4,3
+Gemini-3.5-Flash,HEAR,41_humanlike100,1,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,41_humanlike100,2,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,41_humanlike100,3,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,42_humanlike100,1,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,42_humanlike100,2,3,3,1,3,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,42_humanlike100,3,3,3,1,3,4,3,4,4,1
+Gemini-3.5-Flash,HEAR,43_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,43_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,43_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,44_humanlike100,1,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,HEAR,44_humanlike100,2,3,3,1,2,5,3,3,4,1
+Gemini-3.5-Flash,HEAR,44_humanlike100,3,3,3,1,2,5,3,3,4,1
+Gemini-3.5-Flash,HEAR,45_humanlike100,1,4,4,3,3,5,5,4,4,3
+Gemini-3.5-Flash,HEAR,45_humanlike100,2,3,3,2,2,4,3,3,3,2
+Gemini-3.5-Flash,HEAR,45_humanlike100,3,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,46_humanlike100,1,3,3,3,3,3,3,4,4,3
+Gemini-3.5-Flash,HEAR,46_humanlike100,2,4,4,4,4,5,5,4,4,3
+Gemini-3.5-Flash,HEAR,46_humanlike100,3,3,3,3,3,4,3,4,4,3
+Gemini-3.5-Flash,HEAR,47_humanlike100,1,3,3,3,3,4,3,4,3,3
+Gemini-3.5-Flash,HEAR,47_humanlike100,2,3,3,2,3,4,3,4,3,2
+Gemini-3.5-Flash,HEAR,47_humanlike100,3,3,3,4,4,5,3,4,3,3
+Gemini-3.5-Flash,HEAR,48_humanlike100,1,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,48_humanlike100,2,5,5,4,4,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,48_humanlike100,3,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,49_humanlike100,1,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,49_humanlike100,2,2,2,1,2,5,2,3,3,1
+Gemini-3.5-Flash,HEAR,49_humanlike100,3,3,3,1,2,5,3,4,3,1
+Gemini-3.5-Flash,HEAR,50_humanlike100,1,4,4,3,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,50_humanlike100,2,5,5,4,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,50_humanlike100,3,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,51_humanlike100,1,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,51_humanlike100,2,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,51_humanlike100,3,4,4,3,4,5,5,4,4,3
+Gemini-3.5-Flash,HEAR,52_humanlike100,1,5,5,4,4,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,52_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,52_humanlike100,3,4,5,4,4,5,5,5,5,3
+Gemini-3.5-Flash,HEAR,53_humanlike100,1,3,3,1,2,4,3,3,4,1
+Gemini-3.5-Flash,HEAR,53_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,53_humanlike100,3,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,HEAR,54_humanlike100,1,5,5,5,5,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,54_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,54_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,55_humanlike100,1,3,3,3,3,4,3,4,4,3
+Gemini-3.5-Flash,HEAR,55_humanlike100,2,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,55_humanlike100,3,3,3,3,3,4,3,4,3,3
+Gemini-3.5-Flash,HEAR,56_humanlike100,1,3,3,1,3,4,3,4,4,1
+Gemini-3.5-Flash,HEAR,56_humanlike100,2,3,3,1,3,4,3,4,4,1
+Gemini-3.5-Flash,HEAR,56_humanlike100,3,3,3,3,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,57_humanlike100,1,3,3,2,3,5,3,3,4,2
+Gemini-3.5-Flash,HEAR,57_humanlike100,2,3,3,3,3,5,3,4,4,2
+Gemini-3.5-Flash,HEAR,57_humanlike100,3,3,3,3,3,4,3,3,4,2
+Gemini-3.5-Flash,HEAR,58_humanlike100,1,3,3,2,3,5,3,4,3,1
+Gemini-3.5-Flash,HEAR,58_humanlike100,2,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,58_humanlike100,3,3,3,2,2,4,3,3,3,2
+Gemini-3.5-Flash,HEAR,59_humanlike100,1,3,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,59_humanlike100,2,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,59_humanlike100,3,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,60_humanlike100,1,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,60_humanlike100,2,3,3,2,3,5,3,4,4,3
+Gemini-3.5-Flash,HEAR,60_humanlike100,3,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,61_humanlike100,1,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,61_humanlike100,2,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,HEAR,61_humanlike100,3,3,3,2,3,5,3,3,4,2
+Gemini-3.5-Flash,HEAR,62_humanlike100,1,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,62_humanlike100,2,4,4,3,3,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,62_humanlike100,3,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,63_humanlike100,1,3,3,3,3,5,3,4,3,3
+Gemini-3.5-Flash,HEAR,63_humanlike100,2,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,HEAR,63_humanlike100,3,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,64_humanlike100,1,5,5,5,4,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,64_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,64_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,65_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,65_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,65_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,66_humanlike100,1,3,4,3,3,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,66_humanlike100,2,3,3,2,2,4,3,3,3,2
+Gemini-3.5-Flash,HEAR,66_humanlike100,3,3,3,2,3,4,3,4,3,2
+Gemini-3.5-Flash,HEAR,67_humanlike100,1,3,3,1,3,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,67_humanlike100,2,3,3,1,2,4,3,3,4,1
+Gemini-3.5-Flash,HEAR,67_humanlike100,3,3,3,2,3,4,3,4,4,1
+Gemini-3.5-Flash,HEAR,68_humanlike100,1,5,5,4,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,68_humanlike100,2,5,5,4,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,68_humanlike100,3,5,5,4,4,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,69_humanlike100,1,3,3,1,2,4,3,4,4,1
+Gemini-3.5-Flash,HEAR,69_humanlike100,2,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,69_humanlike100,3,3,3,1,3,4,3,4,4,1
+Gemini-3.5-Flash,HEAR,70_humanlike100,1,2,2,2,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,70_humanlike100,2,2,2,2,3,4,3,3,4,2
+Gemini-3.5-Flash,HEAR,70_humanlike100,3,2,2,2,2,4,2,3,3,2
+Gemini-3.5-Flash,HEAR,71_humanlike100,1,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,71_humanlike100,2,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,71_humanlike100,3,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,72_humanlike100,1,3,3,3,4,5,3,4,4,3
+Gemini-3.5-Flash,HEAR,72_humanlike100,2,3,3,2,3,4,3,3,4,3
+Gemini-3.5-Flash,HEAR,72_humanlike100,3,3,3,2,3,4,3,3,4,2
+Gemini-3.5-Flash,HEAR,73_humanlike100,1,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,73_humanlike100,2,5,5,4,4,5,5,4,4,4
+Gemini-3.5-Flash,HEAR,73_humanlike100,3,4,4,3,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,74_humanlike100,1,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,74_humanlike100,2,3,3,3,3,4,3,4,4,3
+Gemini-3.5-Flash,HEAR,74_humanlike100,3,3,3,3,3,4,3,4,4,3
+Gemini-3.5-Flash,HEAR,75_humanlike100,1,2,2,1,2,3,2,3,3,1
+Gemini-3.5-Flash,HEAR,75_humanlike100,2,3,3,2,2,4,3,4,3,3
+Gemini-3.5-Flash,HEAR,75_humanlike100,3,2,2,1,2,3,2,3,2,2
+Gemini-3.5-Flash,HEAR,76_humanlike100,1,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,76_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,76_humanlike100,3,3,3,3,4,5,3,4,4,3
+Gemini-3.5-Flash,HEAR,77_humanlike100,1,5,5,5,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,77_humanlike100,2,5,5,4,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,77_humanlike100,3,5,5,4,4,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,78_humanlike100,1,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,78_humanlike100,2,2,3,1,2,2,3,2,3,1
+Gemini-3.5-Flash,HEAR,78_humanlike100,3,3,3,1,2,3,3,3,3,1
+Gemini-3.5-Flash,HEAR,79_humanlike100,1,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,79_humanlike100,2,3,3,2,3,5,4,4,4,1
+Gemini-3.5-Flash,HEAR,79_humanlike100,3,3,3,2,3,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,80_humanlike100,1,3,3,2,3,2,3,4,3,1
+Gemini-3.5-Flash,HEAR,80_humanlike100,2,3,3,2,3,3,2,3,3,2
+Gemini-3.5-Flash,HEAR,80_humanlike100,3,3,3,2,3,3,3,4,3,2
+Gemini-3.5-Flash,HEAR,81_humanlike100,1,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,81_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,81_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,82_humanlike100,1,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,82_humanlike100,2,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,82_humanlike100,3,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,83_humanlike100,1,3,3,2,3,4,3,4,4,3
+Gemini-3.5-Flash,HEAR,83_humanlike100,2,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,83_humanlike100,3,3,3,2,3,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,84_humanlike100,1,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,84_humanlike100,2,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,84_humanlike100,3,4,4,4,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,85_humanlike100,1,5,5,5,5,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,85_humanlike100,2,5,5,5,5,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,85_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,86_humanlike100,1,3,3,2,3,2,3,4,3,2
+Gemini-3.5-Flash,HEAR,86_humanlike100,2,3,3,2,3,3,3,4,4,2
+Gemini-3.5-Flash,HEAR,86_humanlike100,3,3,3,2,3,3,3,4,4,2
+Gemini-3.5-Flash,HEAR,87_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,87_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,87_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,88_humanlike100,1,3,3,2,3,5,3,4,4,2
+Gemini-3.5-Flash,HEAR,88_humanlike100,2,3,3,1,2,5,3,4,4,1
+Gemini-3.5-Flash,HEAR,88_humanlike100,3,3,3,1,2,4,3,4,4,2
+Gemini-3.5-Flash,HEAR,89_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,89_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,89_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,90_humanlike100,1,3,3,3,3,5,3,3,4,2
+Gemini-3.5-Flash,HEAR,90_humanlike100,2,4,4,4,4,5,4,4,4,3
+Gemini-3.5-Flash,HEAR,90_humanlike100,3,3,3,3,3,4,3,3,4,2
+Gemini-3.5-Flash,HEAR,91_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,91_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,91_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,92_humanlike100,1,4,4,3,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,92_humanlike100,2,4,4,4,4,5,5,4,5,3
+Gemini-3.5-Flash,HEAR,92_humanlike100,3,5,5,4,4,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,93_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,93_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,93_humanlike100,3,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,94_humanlike100,1,3,3,2,3,4,3,4,3,2
+Gemini-3.5-Flash,HEAR,94_humanlike100,2,3,3,2,3,4,3,4,3,2
+Gemini-3.5-Flash,HEAR,94_humanlike100,3,3,3,2,2,4,3,4,3,1
+Gemini-3.5-Flash,HEAR,95_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,95_humanlike100,2,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,95_humanlike100,3,4,4,5,4,5,4,4,5,3
+Gemini-3.5-Flash,HEAR,96_humanlike100,1,5,5,5,5,5,5,4,5,3
+Gemini-3.5-Flash,HEAR,96_humanlike100,2,5,5,5,5,4,5,4,5,3
+Gemini-3.5-Flash,HEAR,96_humanlike100,3,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,97_humanlike100,1,5,5,5,5,4,5,5,5,5
+Gemini-3.5-Flash,HEAR,97_humanlike100,2,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,97_humanlike100,3,5,5,5,5,4,5,5,5,5
+Gemini-3.5-Flash,HEAR,98_humanlike100,1,5,5,5,5,5,5,4,5,3
+Gemini-3.5-Flash,HEAR,98_humanlike100,2,5,5,5,4,5,5,5,5,3
+Gemini-3.5-Flash,HEAR,98_humanlike100,3,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,99_humanlike100,1,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,99_humanlike100,2,5,5,5,5,5,5,4,5,4
+Gemini-3.5-Flash,HEAR,99_humanlike100,3,5,5,5,5,5,5,5,5,4
+Gemini-3.5-Flash,HEAR,100_humanlike100,1,5,5,5,5,5,5,5,5,5
+Gemini-3.5-Flash,HEAR,100_humanlike100,2,5,5,5,5,5,5,4,5,5
+Gemini-3.5-Flash,HEAR,100_humanlike100,3,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Audio-only,1_humanlike100,mean,3.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,2_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,3_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,4_humanlike100,mean,3.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,5_humanlike100,mean,3.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,6_humanlike100,mean,3.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,7_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,8_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,9_humanlike100,mean,4.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,10_humanlike100,mean,1.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,11_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,12_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,13_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,14_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,15_humanlike100,mean,2.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,16_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,17_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,18_humanlike100,mean,2.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,19_humanlike100,mean,2.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,20_humanlike100,mean,2.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,21_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,22_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,23_humanlike100,mean,1.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,24_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,25_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,26_humanlike100,mean,2.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,27_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,28_humanlike100,mean,3.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,29_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,30_humanlike100,mean,3.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,31_humanlike100,mean,2.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,32_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,33_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,34_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,35_humanlike100,mean,3.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,36_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,37_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,38_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,39_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,40_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,41_humanlike100,mean,2.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,42_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,43_humanlike100,mean,4.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,44_humanlike100,mean,2.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,45_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,46_humanlike100,mean,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,47_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,48_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,49_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,50_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,51_humanlike100,mean,3.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,52_humanlike100,mean,3.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,53_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,54_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,55_humanlike100,mean,2.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,56_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,57_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,58_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,59_humanlike100,mean,3.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,60_humanlike100,mean,1.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,61_humanlike100,mean,2.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,62_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,63_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,64_humanlike100,mean,3.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,65_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,66_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,67_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,68_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,69_humanlike100,mean,3.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,70_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,71_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,72_humanlike100,mean,2.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,73_humanlike100,mean,3.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,74_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,75_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,76_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,77_humanlike100,mean,4.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,78_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,79_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,80_humanlike100,mean,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,81_humanlike100,mean,3.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,82_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,83_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,84_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,85_humanlike100,mean,3.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,86_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,87_humanlike100,mean,4.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,88_humanlike100,mean,2.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,89_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,90_humanlike100,mean,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,91_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,92_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,93_humanlike100,mean,4.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,94_humanlike100,mean,3.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,95_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,96_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,97_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,98_humanlike100,mean,3.666666666666667,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,99_humanlike100,mean,4.333333333333333,,,,,,,,
+Qwen3-Omni-Thinking,Audio-only,100_humanlike100,mean,4.0,,,,,,,,
+Qwen3-Omni-Thinking,HEAR,1_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,1_humanlike100,2,4,4,5,4,4,4,3,4,4
+Qwen3-Omni-Thinking,HEAR,1_humanlike100,3,4,4,5,4,4,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,2_humanlike100,1,3,3,2,2,4,2,2,3,2
+Qwen3-Omni-Thinking,HEAR,2_humanlike100,2,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,2_humanlike100,3,3,4,3,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,3_humanlike100,1,2,2,2,3,3,2,3,3,2
+Qwen3-Omni-Thinking,HEAR,3_humanlike100,2,3,4,2,4,4,4,3,4,2
+Qwen3-Omni-Thinking,HEAR,3_humanlike100,3,2,2,2,2,3,2,2,2,2
+Qwen3-Omni-Thinking,HEAR,4_humanlike100,1,3,4,2,3,5,4,4,4,2
+Qwen3-Omni-Thinking,HEAR,4_humanlike100,2,2,2,1,2,4,2,3,1,1
+Qwen3-Omni-Thinking,HEAR,4_humanlike100,3,2,2,1,2,4,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,5_humanlike100,1,3,4,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,HEAR,5_humanlike100,2,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,5_humanlike100,3,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,6_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,6_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,6_humanlike100,3,2,3,2,2,2,3,2,2,2
+Qwen3-Omni-Thinking,HEAR,7_humanlike100,1,5,5,5,5,5,5,5,5,4
+Qwen3-Omni-Thinking,HEAR,7_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,7_humanlike100,3,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,8_humanlike100,1,1,2,1,2,2,2,2,1,1
+Qwen3-Omni-Thinking,HEAR,8_humanlike100,2,2,2,2,3,2,3,2,2,1
+Qwen3-Omni-Thinking,HEAR,8_humanlike100,3,2,4,2,3,2,3,3,4,2
+Qwen3-Omni-Thinking,HEAR,9_humanlike100,1,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,HEAR,9_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,9_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,10_humanlike100,1,1,2,1,2,3,2,3,1,1
+Qwen3-Omni-Thinking,HEAR,10_humanlike100,2,1,1,1,1,2,1,2,1,1
+Qwen3-Omni-Thinking,HEAR,10_humanlike100,3,2,2,1,3,4,2,3,1,1
+Qwen3-Omni-Thinking,HEAR,11_humanlike100,1,4,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,HEAR,11_humanlike100,2,4,4,5,4,4,4,4,4,5
+Qwen3-Omni-Thinking,HEAR,11_humanlike100,3,4,4,5,4,4,4,4,4,5
+Qwen3-Omni-Thinking,HEAR,12_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,12_humanlike100,2,4,4,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,HEAR,12_humanlike100,3,4,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,HEAR,13_humanlike100,1,3,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,13_humanlike100,2,3,3,2,3,4,3,4,5,2
+Qwen3-Omni-Thinking,HEAR,13_humanlike100,3,2,2,2,2,4,3,2,4,2
+Qwen3-Omni-Thinking,HEAR,14_humanlike100,1,5,5,5,4,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,14_humanlike100,2,5,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,HEAR,14_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,15_humanlike100,1,2,2,1,1,5,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,15_humanlike100,2,2,4,3,4,5,4,4,2,3
+Qwen3-Omni-Thinking,HEAR,15_humanlike100,3,2,4,3,4,4,4,4,2,2
+Qwen3-Omni-Thinking,HEAR,16_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,16_humanlike100,2,3,3,3,2,4,3,2,3,3
+Qwen3-Omni-Thinking,HEAR,16_humanlike100,3,4,4,4,3,4,4,3,4,3
+Qwen3-Omni-Thinking,HEAR,17_humanlike100,1,4,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,17_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,17_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,18_humanlike100,1,2,2,1,2,3,2,3,2,1
+Qwen3-Omni-Thinking,HEAR,18_humanlike100,2,2,3,2,2,4,3,3,2,1
+Qwen3-Omni-Thinking,HEAR,18_humanlike100,3,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,HEAR,19_humanlike100,1,2,2,1,2,3,2,2,1,1
+Qwen3-Omni-Thinking,HEAR,19_humanlike100,2,3,3,2,2,4,3,2,3,2
+Qwen3-Omni-Thinking,HEAR,19_humanlike100,3,3,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,20_humanlike100,1,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,20_humanlike100,2,2,2,1,2,4,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,20_humanlike100,3,3,3,2,3,4,3,3,3,2
+Qwen3-Omni-Thinking,HEAR,21_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,21_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,21_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,22_humanlike100,1,1,2,1,2,3,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,22_humanlike100,2,1,2,1,2,4,2,3,1,1
+Qwen3-Omni-Thinking,HEAR,22_humanlike100,3,2,2,1,2,4,2,3,2,1
+Qwen3-Omni-Thinking,HEAR,23_humanlike100,1,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,23_humanlike100,2,3,4,2,4,5,5,4,5,3
+Qwen3-Omni-Thinking,HEAR,23_humanlike100,3,3,4,4,4,4,4,3,4,3
+Qwen3-Omni-Thinking,HEAR,24_humanlike100,1,2,2,1,2,3,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,24_humanlike100,2,2,2,1,2,4,2,3,2,3
+Qwen3-Omni-Thinking,HEAR,24_humanlike100,3,2,2,1,2,3,2,3,1,1
+Qwen3-Omni-Thinking,HEAR,25_humanlike100,1,5,4,4,4,5,4,4,5,5
+Qwen3-Omni-Thinking,HEAR,25_humanlike100,2,5,5,4,4,5,5,4,5,5
+Qwen3-Omni-Thinking,HEAR,25_humanlike100,3,5,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,HEAR,26_humanlike100,1,4,4,5,4,4,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,26_humanlike100,2,4,4,5,4,4,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,26_humanlike100,3,4,4,5,4,4,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,27_humanlike100,1,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,27_humanlike100,2,2,2,2,3,4,3,3,3,2
+Qwen3-Omni-Thinking,HEAR,27_humanlike100,3,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,28_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,28_humanlike100,2,4,4,5,4,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,28_humanlike100,3,4,4,5,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,29_humanlike100,1,3,4,3,4,4,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,29_humanlike100,2,3,4,3,3,4,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,29_humanlike100,3,3,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,30_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,30_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,30_humanlike100,3,4,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,HEAR,31_humanlike100,1,2,3,2,2,3,3,2,2,2
+Qwen3-Omni-Thinking,HEAR,31_humanlike100,2,1,2,1,1,2,2,1,2,1
+Qwen3-Omni-Thinking,HEAR,31_humanlike100,3,3,3,2,2,3,3,2,3,2
+Qwen3-Omni-Thinking,HEAR,32_humanlike100,1,2,2,1,2,4,2,2,4,2
+Qwen3-Omni-Thinking,HEAR,32_humanlike100,2,2,2,1,2,2,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,32_humanlike100,3,2,2,2,2,4,3,2,4,3
+Qwen3-Omni-Thinking,HEAR,33_humanlike100,1,4,4,3,3,4,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,33_humanlike100,2,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,33_humanlike100,3,3,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,HEAR,34_humanlike100,1,4,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,34_humanlike100,2,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,34_humanlike100,3,4,4,4,4,4,4,4,5,5
+Qwen3-Omni-Thinking,HEAR,35_humanlike100,1,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,HEAR,35_humanlike100,2,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,35_humanlike100,3,2,3,2,2,3,3,2,3,2
+Qwen3-Omni-Thinking,HEAR,36_humanlike100,1,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,36_humanlike100,2,3,3,2,3,4,3,3,3,2
+Qwen3-Omni-Thinking,HEAR,36_humanlike100,3,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,37_humanlike100,1,4,4,4,3,5,4,3,4,4
+Qwen3-Omni-Thinking,HEAR,37_humanlike100,2,4,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,37_humanlike100,3,3,4,2,4,5,4,3,4,2
+Qwen3-Omni-Thinking,HEAR,38_humanlike100,1,2,2,1,1,3,2,2,1,1
+Qwen3-Omni-Thinking,HEAR,38_humanlike100,2,4,4,4,5,5,5,4,5,3
+Qwen3-Omni-Thinking,HEAR,38_humanlike100,3,4,4,4,4,3,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,39_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,39_humanlike100,2,4,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,HEAR,39_humanlike100,3,4,4,4,4,5,4,4,4,5
+Qwen3-Omni-Thinking,HEAR,40_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,40_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,40_humanlike100,3,4,4,4,4,4,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,41_humanlike100,1,4,4,4,4,5,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,41_humanlike100,2,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,41_humanlike100,3,5,4,5,5,5,4,5,5,5
+Qwen3-Omni-Thinking,HEAR,42_humanlike100,1,3,4,4,5,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,42_humanlike100,2,3,3,3,3,4,4,3,4,4
+Qwen3-Omni-Thinking,HEAR,42_humanlike100,3,3,4,3,3,4,4,3,4,3
+Qwen3-Omni-Thinking,HEAR,43_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,43_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,43_humanlike100,3,4,4,5,4,4,4,4,5,5
+Qwen3-Omni-Thinking,HEAR,44_humanlike100,1,3,4,2,3,5,4,3,5,2
+Qwen3-Omni-Thinking,HEAR,44_humanlike100,2,1,2,1,2,3,2,2,1,1
+Qwen3-Omni-Thinking,HEAR,44_humanlike100,3,3,4,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,HEAR,45_humanlike100,1,2,2,2,2,4,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,45_humanlike100,2,2,2,2,2,4,3,2,4,2
+Qwen3-Omni-Thinking,HEAR,45_humanlike100,3,2,3,2,2,4,2,2,3,1
+Qwen3-Omni-Thinking,HEAR,46_humanlike100,1,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,46_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,46_humanlike100,3,2,2,3,2,3,4,2,2,3
+Qwen3-Omni-Thinking,HEAR,47_humanlike100,1,3,4,3,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,47_humanlike100,2,2,2,2,2,4,3,2,1,2
+Qwen3-Omni-Thinking,HEAR,47_humanlike100,3,2,3,2,3,4,3,3,2,2
+Qwen3-Omni-Thinking,HEAR,48_humanlike100,1,2,3,2,2,3,3,2,3,2
+Qwen3-Omni-Thinking,HEAR,48_humanlike100,2,3,4,2,3,4,4,2,4,2
+Qwen3-Omni-Thinking,HEAR,48_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,49_humanlike100,1,3,3,2,3,4,3,3,3,2
+Qwen3-Omni-Thinking,HEAR,49_humanlike100,2,2,3,2,2,4,3,2,4,2
+Qwen3-Omni-Thinking,HEAR,49_humanlike100,3,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,HEAR,50_humanlike100,1,1,2,1,1,4,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,50_humanlike100,2,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,50_humanlike100,3,2,2,2,2,4,1,2,2,2
+Qwen3-Omni-Thinking,HEAR,51_humanlike100,1,4,4,4,5,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,51_humanlike100,2,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,HEAR,51_humanlike100,3,5,5,4,5,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,52_humanlike100,1,3,4,3,4,5,4,3,4,3
+Qwen3-Omni-Thinking,HEAR,52_humanlike100,2,3,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,52_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,53_humanlike100,1,2,3,2,2,3,3,2,3,2
+Qwen3-Omni-Thinking,HEAR,53_humanlike100,2,3,3,2,2,4,4,3,3,2
+Qwen3-Omni-Thinking,HEAR,53_humanlike100,3,3,3,2,3,4,3,3,4,2
+Qwen3-Omni-Thinking,HEAR,54_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,54_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,54_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,55_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,55_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,55_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,56_humanlike100,1,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,56_humanlike100,2,3,4,3,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,56_humanlike100,3,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,57_humanlike100,1,2,3,2,2,4,3,2,3,2
+Qwen3-Omni-Thinking,HEAR,57_humanlike100,2,2,2,1,1,4,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,57_humanlike100,3,2,3,2,2,4,3,2,3,2
+Qwen3-Omni-Thinking,HEAR,58_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,HEAR,58_humanlike100,2,2,2,1,1,4,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,58_humanlike100,3,3,3,2,3,4,4,3,3,2
+Qwen3-Omni-Thinking,HEAR,59_humanlike100,1,2,2,1,2,3,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,59_humanlike100,2,3,3,2,3,4,3,3,3,2
+Qwen3-Omni-Thinking,HEAR,59_humanlike100,3,3,4,3,3,5,4,4,4,2
+Qwen3-Omni-Thinking,HEAR,60_humanlike100,1,4,4,3,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,60_humanlike100,2,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,60_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,61_humanlike100,1,2,2,1,2,4,2,2,3,1
+Qwen3-Omni-Thinking,HEAR,61_humanlike100,2,2,2,2,2,4,3,3,3,2
+Qwen3-Omni-Thinking,HEAR,61_humanlike100,3,2,2,1,2,3,3,2,2,1
+Qwen3-Omni-Thinking,HEAR,62_humanlike100,1,4,4,4,4,4,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,62_humanlike100,2,3,4,3,4,4,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,62_humanlike100,3,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,63_humanlike100,1,3,3,2,3,4,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,63_humanlike100,2,3,4,3,4,4,5,3,4,3
+Qwen3-Omni-Thinking,HEAR,63_humanlike100,3,3,3,2,4,4,4,4,4,2
+Qwen3-Omni-Thinking,HEAR,64_humanlike100,1,3,3,2,3,5,3,3,4,2
+Qwen3-Omni-Thinking,HEAR,64_humanlike100,2,3,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,64_humanlike100,3,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,65_humanlike100,1,4,4,5,4,4,4,4,5,5
+Qwen3-Omni-Thinking,HEAR,65_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,65_humanlike100,3,4,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,HEAR,66_humanlike100,1,2,3,2,3,3,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,66_humanlike100,2,2,3,2,2,3,3,2,3,2
+Qwen3-Omni-Thinking,HEAR,66_humanlike100,3,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,67_humanlike100,1,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,67_humanlike100,2,3,4,3,3,4,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,67_humanlike100,3,2,2,2,2,3,3,2,3,2
+Qwen3-Omni-Thinking,HEAR,68_humanlike100,1,4,4,4,3,4,4,3,4,5
+Qwen3-Omni-Thinking,HEAR,68_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,68_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,69_humanlike100,1,3,4,2,4,4,4,4,5,2
+Qwen3-Omni-Thinking,HEAR,69_humanlike100,2,3,4,3,3,5,4,3,5,3
+Qwen3-Omni-Thinking,HEAR,69_humanlike100,3,3,4,3,4,5,4,4,5,2
+Qwen3-Omni-Thinking,HEAR,70_humanlike100,1,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,70_humanlike100,2,4,4,4,4,5,3,4,5,4
+Qwen3-Omni-Thinking,HEAR,70_humanlike100,3,2,2,1,1,4,3,1,4,2
+Qwen3-Omni-Thinking,HEAR,71_humanlike100,1,2,5,3,4,5,5,3,5,2
+Qwen3-Omni-Thinking,HEAR,71_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,71_humanlike100,3,4,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,72_humanlike100,1,2,2,1,2,2,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,72_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,72_humanlike100,3,2,3,2,2,4,3,2,3,4
+Qwen3-Omni-Thinking,HEAR,73_humanlike100,1,2,3,2,2,4,2,2,5,2
+Qwen3-Omni-Thinking,HEAR,73_humanlike100,2,2,2,1,2,4,1,4,3,2
+Qwen3-Omni-Thinking,HEAR,73_humanlike100,3,3,3,2,3,4,3,3,4,2
+Qwen3-Omni-Thinking,HEAR,74_humanlike100,1,3,4,3,4,5,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,74_humanlike100,2,3,3,2,2,5,4,4,4,2
+Qwen3-Omni-Thinking,HEAR,74_humanlike100,3,3,4,3,3,5,5,3,5,3
+Qwen3-Omni-Thinking,HEAR,75_humanlike100,1,2,4,4,3,2,3,3,3,4
+Qwen3-Omni-Thinking,HEAR,75_humanlike100,2,2,2,1,2,1,3,2,2,3
+Qwen3-Omni-Thinking,HEAR,75_humanlike100,3,2,3,3,2,1,3,2,2,4
+Qwen3-Omni-Thinking,HEAR,76_humanlike100,1,3,3,3,3,4,4,3,4,3
+Qwen3-Omni-Thinking,HEAR,76_humanlike100,2,3,3,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,76_humanlike100,3,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,HEAR,77_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,77_humanlike100,2,4,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,HEAR,77_humanlike100,3,2,3,3,2,4,3,2,3,4
+Qwen3-Omni-Thinking,HEAR,78_humanlike100,1,2,2,1,1,4,2,1,2,1
+Qwen3-Omni-Thinking,HEAR,78_humanlike100,2,2,2,1,2,3,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,78_humanlike100,3,3,3,2,2,4,4,2,4,2
+Qwen3-Omni-Thinking,HEAR,79_humanlike100,1,3,3,2,3,4,3,3,3,2
+Qwen3-Omni-Thinking,HEAR,79_humanlike100,2,3,3,2,3,4,3,3,3,3
+Qwen3-Omni-Thinking,HEAR,79_humanlike100,3,3,3,2,2,4,3,2,3,1
+Qwen3-Omni-Thinking,HEAR,80_humanlike100,1,2,3,1,2,1,3,2,3,1
+Qwen3-Omni-Thinking,HEAR,80_humanlike100,2,2,2,2,2,1,2,3,3,2
+Qwen3-Omni-Thinking,HEAR,80_humanlike100,3,2,3,3,3,2,4,3,2,3
+Qwen3-Omni-Thinking,HEAR,81_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,81_humanlike100,2,5,5,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,HEAR,81_humanlike100,3,2,4,4,3,4,4,2,4,4
+Qwen3-Omni-Thinking,HEAR,82_humanlike100,1,3,4,3,3,5,4,4,4,2
+Qwen3-Omni-Thinking,HEAR,82_humanlike100,2,3,4,3,4,5,4,3,4,3
+Qwen3-Omni-Thinking,HEAR,82_humanlike100,3,2,2,1,1,5,2,2,3,1
+Qwen3-Omni-Thinking,HEAR,83_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,83_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,83_humanlike100,3,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,84_humanlike100,1,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,HEAR,84_humanlike100,2,3,4,3,4,4,4,3,4,3
+Qwen3-Omni-Thinking,HEAR,84_humanlike100,3,3,3,2,2,5,4,3,4,2
+Qwen3-Omni-Thinking,HEAR,85_humanlike100,1,4,4,5,4,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,85_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,85_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,86_humanlike100,1,1,2,1,2,1,3,2,1,1
+Qwen3-Omni-Thinking,HEAR,86_humanlike100,2,2,3,2,3,2,3,2,2,2
+Qwen3-Omni-Thinking,HEAR,86_humanlike100,3,2,4,3,4,2,4,3,2,3
+Qwen3-Omni-Thinking,HEAR,87_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,87_humanlike100,2,4,4,5,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,87_humanlike100,3,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,88_humanlike100,1,3,3,2,4,4,4,3,4,2
+Qwen3-Omni-Thinking,HEAR,88_humanlike100,2,2,2,1,1,3,2,2,2,1
+Qwen3-Omni-Thinking,HEAR,88_humanlike100,3,2,2,2,3,4,2,3,4,2
+Qwen3-Omni-Thinking,HEAR,89_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,89_humanlike100,2,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,HEAR,89_humanlike100,3,5,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,HEAR,90_humanlike100,1,2,3,1,2,1,3,2,1,1
+Qwen3-Omni-Thinking,HEAR,90_humanlike100,2,3,3,2,2,3,3,2,3,1
+Qwen3-Omni-Thinking,HEAR,90_humanlike100,3,3,3,2,3,5,3,2,4,2
+Qwen3-Omni-Thinking,HEAR,91_humanlike100,1,4,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,HEAR,91_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,91_humanlike100,3,4,4,4,4,5,4,4,4,5
+Qwen3-Omni-Thinking,HEAR,92_humanlike100,1,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,92_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,92_humanlike100,3,5,4,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,HEAR,93_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,93_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,93_humanlike100,3,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,HEAR,94_humanlike100,1,2,4,3,4,5,4,4,2,2
+Qwen3-Omni-Thinking,HEAR,94_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,HEAR,94_humanlike100,3,3,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,HEAR,95_humanlike100,1,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,95_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,95_humanlike100,3,5,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,96_humanlike100,1,4,4,4,4,4,5,4,4,3
+Qwen3-Omni-Thinking,HEAR,96_humanlike100,2,4,4,4,4,4,4,4,5,3
+Qwen3-Omni-Thinking,HEAR,96_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,97_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,97_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,97_humanlike100,3,4,4,5,4,3,4,4,4,5
+Qwen3-Omni-Thinking,HEAR,98_humanlike100,1,4,4,4,4,4,5,4,4,4
+Qwen3-Omni-Thinking,HEAR,98_humanlike100,2,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,98_humanlike100,3,2,2,1,2,3,2,2,3,1
+Qwen3-Omni-Thinking,HEAR,99_humanlike100,1,4,4,5,4,5,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,99_humanlike100,2,5,5,5,5,5,5,5,5,4
+Qwen3-Omni-Thinking,HEAR,99_humanlike100,3,4,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,HEAR,100_humanlike100,1,4,4,5,4,4,5,4,5,4
+Qwen3-Omni-Thinking,HEAR,100_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,HEAR,100_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Raw JSON,1_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,1_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,1_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,2_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,2_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,2_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,3_humanlike100,1,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,3_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,3_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,4_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,4_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,4_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,5_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,5_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,5_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,6_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,6_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,6_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,7_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,7_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,7_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,8_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,8_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,9_humanlike100,1,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,9_humanlike100,2,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,9_humanlike100,3,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,10_humanlike100,1,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,10_humanlike100,2,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,11_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,11_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,12_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,12_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,12_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,13_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,13_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,13_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,14_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,14_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,14_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,15_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,15_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,15_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,16_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,16_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,16_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,17_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,17_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,17_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,18_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,18_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,18_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,19_humanlike100,2,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,19_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,20_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,20_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,20_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,21_humanlike100,1,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,21_humanlike100,2,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,21_humanlike100,3,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,22_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,22_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,23_humanlike100,1,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,23_humanlike100,2,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,23_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,24_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,24_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,24_humanlike100,3,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,25_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,25_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,25_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,26_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,26_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,26_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,27_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,27_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,27_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,28_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,28_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,29_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,29_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,29_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,30_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,30_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,30_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,31_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,31_humanlike100,2,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,31_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,32_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,32_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,32_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,33_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,33_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,33_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,34_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,34_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,34_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,35_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,35_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,35_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,36_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,36_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,36_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,37_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,37_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,37_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,38_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,38_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,38_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,39_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,39_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,39_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,40_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,40_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,40_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,41_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,41_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,41_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,42_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,42_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,42_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,43_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,43_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,43_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,44_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,44_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,44_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,45_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,45_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,45_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,46_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,46_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,46_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,47_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,47_humanlike100,2,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,47_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,48_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,48_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,48_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,49_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,49_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,49_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,50_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,50_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,50_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,51_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,51_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,52_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,52_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,52_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,53_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,53_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,53_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,54_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,54_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,54_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,55_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,55_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,55_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,56_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,56_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,56_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,57_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,57_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,57_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,58_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,58_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,58_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,59_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,59_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,59_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,60_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,60_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,60_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,61_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,61_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,61_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,62_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,62_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,62_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,63_humanlike100,2,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,63_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,64_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,64_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,64_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,65_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,65_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,65_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,66_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,66_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,66_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,67_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,67_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,67_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,68_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,68_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,69_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,69_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,69_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,70_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,70_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,71_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,71_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,71_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,72_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,72_humanlike100,2,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,72_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,73_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,73_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,73_humanlike100,3,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,74_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,74_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,75_humanlike100,1,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,75_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,75_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,76_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,76_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,76_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,77_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,77_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,77_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,78_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,78_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,78_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,79_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,79_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,79_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,80_humanlike100,1,1.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,80_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,80_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,81_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,81_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,82_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,82_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,82_humanlike100,3,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,83_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,83_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,83_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,84_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,84_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,84_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,85_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,85_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,85_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,86_humanlike100,1,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,86_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,86_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,87_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,87_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,87_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,88_humanlike100,2,2.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,88_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,89_humanlike100,1,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,89_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,89_humanlike100,3,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,90_humanlike100,1,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,90_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,90_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,91_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,91_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,91_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,92_humanlike100,2,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,92_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,93_humanlike100,1,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,93_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,93_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,94_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,94_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,94_humanlike100,3,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,95_humanlike100,1,5.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,95_humanlike100,2,3.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,95_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,96_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,96_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,96_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,97_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,97_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,97_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,98_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,98_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,98_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,99_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,99_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,99_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,100_humanlike100,1,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,100_humanlike100,2,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Raw JSON,100_humanlike100,3,4.0,,,,,,,,
+Qwen3-Omni-Thinking,Without audio,1_humanlike100,1,4,5,5,4,4,5,4,5,5
+Qwen3-Omni-Thinking,Without audio,1_humanlike100,2,4,4,4,4,3,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,1_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,2_humanlike100,1,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,2_humanlike100,2,2,2,1,2,4,4,3,2,2
+Qwen3-Omni-Thinking,Without audio,2_humanlike100,3,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,3_humanlike100,1,2,2,2,3,2,3,3,2,2
+Qwen3-Omni-Thinking,Without audio,3_humanlike100,2,2,2,2,3,2,3,3,2,2
+Qwen3-Omni-Thinking,Without audio,3_humanlike100,3,2,2,2,2,2,3,2,2,2
+Qwen3-Omni-Thinking,Without audio,4_humanlike100,1,2,2,1,2,4,3,3,2,1
+Qwen3-Omni-Thinking,Without audio,4_humanlike100,2,2,2,1,2,3,3,2,1,1
+Qwen3-Omni-Thinking,Without audio,4_humanlike100,3,2,3,2,3,4,3,3,2,2
+Qwen3-Omni-Thinking,Without audio,5_humanlike100,1,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,5_humanlike100,2,3,4,3,3,5,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,5_humanlike100,3,2,3,2,3,4,4,3,3,2
+Qwen3-Omni-Thinking,Without audio,6_humanlike100,1,4,4,4,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without audio,6_humanlike100,2,2,4,2,4,5,4,4,2,3
+Qwen3-Omni-Thinking,Without audio,6_humanlike100,3,4,4,4,4,5,4,4,4,5
+Qwen3-Omni-Thinking,Without audio,7_humanlike100,1,4,4,3,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,7_humanlike100,2,3,3,2,4,3,4,4,3,2
+Qwen3-Omni-Thinking,Without audio,7_humanlike100,3,4,4,3,3,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,8_humanlike100,1,2,2,1,1,2,2,2,1,1
+Qwen3-Omni-Thinking,Without audio,8_humanlike100,2,3,4,2,4,3,4,3,3,2
+Qwen3-Omni-Thinking,Without audio,8_humanlike100,3,2,2,2,3,2,2,3,2,2
+Qwen3-Omni-Thinking,Without audio,9_humanlike100,1,5,5,4,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without audio,9_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,9_humanlike100,3,4,4,4,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,10_humanlike100,1,1,2,1,2,2,2,2,1,1
+Qwen3-Omni-Thinking,Without audio,10_humanlike100,2,2,3,1,2,3,2,3,1,1
+Qwen3-Omni-Thinking,Without audio,10_humanlike100,3,1,1,1,1,2,1,2,1,1
+Qwen3-Omni-Thinking,Without audio,11_humanlike100,1,2,4,4,4,2,4,3,3,4
+Qwen3-Omni-Thinking,Without audio,11_humanlike100,2,2,4,4,3,2,4,3,4,4
+Qwen3-Omni-Thinking,Without audio,11_humanlike100,3,3,4,4,3,2,4,3,3,4
+Qwen3-Omni-Thinking,Without audio,12_humanlike100,1,4,4,4,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,12_humanlike100,2,4,4,4,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without audio,12_humanlike100,3,3,2,2,2,4,4,3,3,4
+Qwen3-Omni-Thinking,Without audio,13_humanlike100,1,4,4,3,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,13_humanlike100,2,3,4,2,3,4,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,13_humanlike100,3,3,4,3,4,4,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,14_humanlike100,1,5,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without audio,14_humanlike100,2,5,5,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without audio,14_humanlike100,3,3,4,2,4,5,4,3,4,4
+Qwen3-Omni-Thinking,Without audio,15_humanlike100,1,2,3,3,4,4,3,4,2,2
+Qwen3-Omni-Thinking,Without audio,15_humanlike100,2,2,4,3,4,4,4,4,3,2
+Qwen3-Omni-Thinking,Without audio,15_humanlike100,3,2,3,2,3,3,4,3,2,1
+Qwen3-Omni-Thinking,Without audio,16_humanlike100,1,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without audio,16_humanlike100,2,4,4,4,3,5,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,16_humanlike100,3,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,17_humanlike100,1,4,4,4,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,17_humanlike100,2,4,4,4,4,4,5,4,4,4
+Qwen3-Omni-Thinking,Without audio,17_humanlike100,3,3,4,3,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,18_humanlike100,1,2,3,2,3,4,4,3,3,2
+Qwen3-Omni-Thinking,Without audio,18_humanlike100,2,3,4,2,4,5,5,4,5,2
+Qwen3-Omni-Thinking,Without audio,18_humanlike100,3,3,4,3,4,5,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,19_humanlike100,1,3,4,2,2,4,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,19_humanlike100,2,2,2,2,3,4,3,4,2,2
+Qwen3-Omni-Thinking,Without audio,19_humanlike100,3,3,3,2,3,4,3,4,3,2
+Qwen3-Omni-Thinking,Without audio,20_humanlike100,1,2,2,1,2,3,2,3,2,1
+Qwen3-Omni-Thinking,Without audio,20_humanlike100,2,2,3,2,3,4,3,3,2,2
+Qwen3-Omni-Thinking,Without audio,20_humanlike100,3,3,4,3,4,5,4,4,3,2
+Qwen3-Omni-Thinking,Without audio,21_humanlike100,1,2,4,4,3,2,4,3,3,5
+Qwen3-Omni-Thinking,Without audio,21_humanlike100,2,2,4,4,3,2,4,4,3,4
+Qwen3-Omni-Thinking,Without audio,21_humanlike100,3,3,4,4,3,2,4,3,3,5
+Qwen3-Omni-Thinking,Without audio,22_humanlike100,1,3,4,2,4,5,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,22_humanlike100,2,1,2,1,2,4,2,2,1,1
+Qwen3-Omni-Thinking,Without audio,22_humanlike100,3,1,2,1,2,3,2,2,1,1
+Qwen3-Omni-Thinking,Without audio,23_humanlike100,1,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,23_humanlike100,2,3,4,2,4,4,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,23_humanlike100,3,4,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,24_humanlike100,1,3,4,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,24_humanlike100,2,2,2,1,1,4,3,2,3,1
+Qwen3-Omni-Thinking,Without audio,24_humanlike100,3,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,25_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,25_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,25_humanlike100,3,4,4,3,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without audio,26_humanlike100,1,4,4,4,4,4,4,4,5,3
+Qwen3-Omni-Thinking,Without audio,26_humanlike100,2,5,5,5,4,4,5,4,5,5
+Qwen3-Omni-Thinking,Without audio,26_humanlike100,3,4,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without audio,27_humanlike100,1,3,3,2,3,4,3,4,4,2
+Qwen3-Omni-Thinking,Without audio,27_humanlike100,2,3,3,2,3,4,3,4,4,2
+Qwen3-Omni-Thinking,Without audio,27_humanlike100,3,3,3,3,3,4,3,4,3,2
+Qwen3-Omni-Thinking,Without audio,28_humanlike100,1,2,3,1,2,2,3,2,3,2
+Qwen3-Omni-Thinking,Without audio,28_humanlike100,2,2,3,2,3,2,4,2,3,2
+Qwen3-Omni-Thinking,Without audio,28_humanlike100,3,2,2,1,1,4,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,29_humanlike100,1,3,4,2,4,4,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,29_humanlike100,2,3,4,2,3,4,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,29_humanlike100,3,4,4,4,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,30_humanlike100,1,3,3,2,3,3,4,3,3,2
+Qwen3-Omni-Thinking,Without audio,30_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,30_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,31_humanlike100,1,2,3,2,2,2,3,2,2,2
+Qwen3-Omni-Thinking,Without audio,31_humanlike100,2,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,31_humanlike100,3,2,3,2,3,3,4,3,2,2
+Qwen3-Omni-Thinking,Without audio,32_humanlike100,1,2,2,1,2,3,3,2,2,1
+Qwen3-Omni-Thinking,Without audio,32_humanlike100,2,1,2,1,2,2,2,2,2,1
+Qwen3-Omni-Thinking,Without audio,32_humanlike100,3,2,3,2,2,3,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,33_humanlike100,1,4,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,33_humanlike100,2,4,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,33_humanlike100,3,3,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,34_humanlike100,1,4,4,3,3,4,5,3,5,4
+Qwen3-Omni-Thinking,Without audio,34_humanlike100,2,2,3,2,2,3,4,2,4,3
+Qwen3-Omni-Thinking,Without audio,34_humanlike100,3,4,4,4,3,4,4,4,4,5
+Qwen3-Omni-Thinking,Without audio,35_humanlike100,1,3,4,4,3,4,4,3,4,4
+Qwen3-Omni-Thinking,Without audio,35_humanlike100,2,4,4,4,4,4,5,4,4,4
+Qwen3-Omni-Thinking,Without audio,35_humanlike100,3,3,4,3,3,4,4,3,5,3
+Qwen3-Omni-Thinking,Without audio,36_humanlike100,1,3,3,3,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,36_humanlike100,2,3,4,3,4,5,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,36_humanlike100,3,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,37_humanlike100,1,3,4,3,4,5,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,37_humanlike100,2,4,4,3,3,4,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,37_humanlike100,3,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,38_humanlike100,1,2,3,2,3,2,3,3,2,2
+Qwen3-Omni-Thinking,Without audio,38_humanlike100,2,2,3,2,3,3,4,4,2,2
+Qwen3-Omni-Thinking,Without audio,38_humanlike100,3,2,4,3,3,3,4,4,2,1
+Qwen3-Omni-Thinking,Without audio,39_humanlike100,1,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,39_humanlike100,2,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without audio,39_humanlike100,3,4,4,3,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without audio,40_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,40_humanlike100,2,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without audio,40_humanlike100,3,4,4,4,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,41_humanlike100,1,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,41_humanlike100,2,3,4,4,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,41_humanlike100,3,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,42_humanlike100,1,4,4,4,4,5,5,5,5,4
+Qwen3-Omni-Thinking,Without audio,42_humanlike100,2,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,42_humanlike100,3,4,4,4,5,5,5,5,5,3
+Qwen3-Omni-Thinking,Without audio,43_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,43_humanlike100,2,4,4,4,4,4,5,4,5,5
+Qwen3-Omni-Thinking,Without audio,43_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,44_humanlike100,1,4,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without audio,44_humanlike100,2,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without audio,44_humanlike100,3,3,4,3,4,4,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,45_humanlike100,1,4,4,3,4,5,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,45_humanlike100,2,2,2,1,1,2,3,2,2,1
+Qwen3-Omni-Thinking,Without audio,45_humanlike100,3,3,3,2,2,4,4,3,3,2
+Qwen3-Omni-Thinking,Without audio,46_humanlike100,1,3,4,3,3,4,4,2,4,3
+Qwen3-Omni-Thinking,Without audio,46_humanlike100,2,4,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,46_humanlike100,3,3,3,2,3,3,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,47_humanlike100,1,2,2,2,3,4,2,3,1,1
+Qwen3-Omni-Thinking,Without audio,47_humanlike100,2,4,4,3,3,5,4,3,4,4
+Qwen3-Omni-Thinking,Without audio,47_humanlike100,3,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,48_humanlike100,1,4,4,3,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,48_humanlike100,2,3,4,3,4,4,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,48_humanlike100,3,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,49_humanlike100,1,4,4,3,4,5,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,49_humanlike100,2,3,4,3,3,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,49_humanlike100,3,3,4,4,3,4,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,50_humanlike100,1,2,2,2,3,4,2,3,4,2
+Qwen3-Omni-Thinking,Without audio,50_humanlike100,2,2,2,2,3,4,3,3,2,2
+Qwen3-Omni-Thinking,Without audio,50_humanlike100,3,2,2,2,3,5,2,4,3,4
+Qwen3-Omni-Thinking,Without audio,51_humanlike100,1,4,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,51_humanlike100,2,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without audio,51_humanlike100,3,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,52_humanlike100,1,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,52_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,52_humanlike100,3,3,4,3,3,5,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,53_humanlike100,1,3,3,2,3,3,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,53_humanlike100,2,3,4,3,3,4,4,4,5,3
+Qwen3-Omni-Thinking,Without audio,53_humanlike100,3,3,4,3,4,4,5,4,5,2
+Qwen3-Omni-Thinking,Without audio,54_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,54_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,54_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,55_humanlike100,1,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without audio,55_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,55_humanlike100,3,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,56_humanlike100,1,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without audio,56_humanlike100,2,3,4,3,3,4,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,56_humanlike100,3,4,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,57_humanlike100,1,2,4,2,2,4,3,2,3,2
+Qwen3-Omni-Thinking,Without audio,57_humanlike100,2,3,3,2,3,4,3,3,2,2
+Qwen3-Omni-Thinking,Without audio,57_humanlike100,3,3,4,3,3,5,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,58_humanlike100,1,2,3,2,2,4,4,2,3,2
+Qwen3-Omni-Thinking,Without audio,58_humanlike100,2,3,4,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,58_humanlike100,3,3,4,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,59_humanlike100,1,2,3,2,4,5,4,4,2,1
+Qwen3-Omni-Thinking,Without audio,59_humanlike100,2,3,4,3,4,5,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,59_humanlike100,3,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,60_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without audio,60_humanlike100,2,4,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without audio,60_humanlike100,3,4,4,3,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without audio,61_humanlike100,1,2,2,1,2,2,2,2,2,1
+Qwen3-Omni-Thinking,Without audio,61_humanlike100,2,2,3,2,3,4,3,3,3,2
+Qwen3-Omni-Thinking,Without audio,61_humanlike100,3,2,2,1,2,3,3,2,2,1
+Qwen3-Omni-Thinking,Without audio,62_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,62_humanlike100,2,3,4,3,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,62_humanlike100,3,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,63_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,63_humanlike100,2,3,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,63_humanlike100,3,3,4,3,4,5,5,4,4,2
+Qwen3-Omni-Thinking,Without audio,64_humanlike100,1,3,4,2,2,5,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,64_humanlike100,2,4,4,3,4,5,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,64_humanlike100,3,4,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,65_humanlike100,1,5,5,4,4,4,5,4,5,5
+Qwen3-Omni-Thinking,Without audio,65_humanlike100,2,4,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without audio,65_humanlike100,3,4,4,4,3,4,4,3,4,4
+Qwen3-Omni-Thinking,Without audio,66_humanlike100,1,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,66_humanlike100,2,4,4,3,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,66_humanlike100,3,4,4,4,4,4,5,4,4,5
+Qwen3-Omni-Thinking,Without audio,67_humanlike100,1,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,67_humanlike100,2,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,67_humanlike100,3,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,68_humanlike100,1,4,4,3,4,5,5,3,4,3
+Qwen3-Omni-Thinking,Without audio,68_humanlike100,2,4,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without audio,68_humanlike100,3,4,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without audio,69_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,69_humanlike100,2,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,69_humanlike100,3,3,3,2,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,70_humanlike100,1,2,2,2,2,4,3,2,3,2
+Qwen3-Omni-Thinking,Without audio,70_humanlike100,2,2,2,2,2,4,3,2,3,2
+Qwen3-Omni-Thinking,Without audio,70_humanlike100,3,1,2,1,2,3,2,2,3,1
+Qwen3-Omni-Thinking,Without audio,71_humanlike100,1,2,2,1,2,4,3,2,2,1
+Qwen3-Omni-Thinking,Without audio,71_humanlike100,2,3,4,3,3,5,5,3,4,3
+Qwen3-Omni-Thinking,Without audio,71_humanlike100,3,4,4,3,4,5,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,72_humanlike100,1,2,2,2,2,2,3,2,2,2
+Qwen3-Omni-Thinking,Without audio,72_humanlike100,2,2,3,2,2,4,3,2,2,2
+Qwen3-Omni-Thinking,Without audio,72_humanlike100,3,3,4,3,4,4,3,4,3,3
+Qwen3-Omni-Thinking,Without audio,73_humanlike100,1,4,4,3,4,4,3,4,5,3
+Qwen3-Omni-Thinking,Without audio,73_humanlike100,2,4,3,2,3,4,4,3,5,4
+Qwen3-Omni-Thinking,Without audio,73_humanlike100,3,4,4,4,4,4,5,4,4,4
+Qwen3-Omni-Thinking,Without audio,74_humanlike100,1,3,4,2,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,74_humanlike100,2,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,74_humanlike100,3,5,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without audio,75_humanlike100,1,1,2,1,1,1,2,1,1,2
+Qwen3-Omni-Thinking,Without audio,75_humanlike100,2,1,2,1,2,1,2,2,1,1
+Qwen3-Omni-Thinking,Without audio,75_humanlike100,3,1,2,2,2,1,2,2,2,2
+Qwen3-Omni-Thinking,Without audio,76_humanlike100,1,3,3,2,3,4,4,4,5,2
+Qwen3-Omni-Thinking,Without audio,76_humanlike100,2,4,4,3,4,4,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,76_humanlike100,3,3,4,3,3,4,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,77_humanlike100,1,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,77_humanlike100,2,4,4,3,3,4,4,4,5,4
+Qwen3-Omni-Thinking,Without audio,77_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without audio,78_humanlike100,1,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,78_humanlike100,2,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,78_humanlike100,3,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,79_humanlike100,1,2,3,2,2,5,4,2,4,2
+Qwen3-Omni-Thinking,Without audio,79_humanlike100,2,2,2,1,2,5,3,2,3,1
+Qwen3-Omni-Thinking,Without audio,79_humanlike100,3,2,3,2,2,4,3,3,3,2
+Qwen3-Omni-Thinking,Without audio,80_humanlike100,1,2,3,2,3,2,4,3,2,3
+Qwen3-Omni-Thinking,Without audio,80_humanlike100,2,2,2,1,3,1,3,2,2,1
+Qwen3-Omni-Thinking,Without audio,80_humanlike100,3,2,3,2,3,1,3,2,2,2
+Qwen3-Omni-Thinking,Without audio,81_humanlike100,1,2,4,3,2,4,4,2,3,2
+Qwen3-Omni-Thinking,Without audio,81_humanlike100,2,2,3,2,2,3,4,2,4,2
+Qwen3-Omni-Thinking,Without audio,81_humanlike100,3,2,3,2,2,3,4,2,4,3
+Qwen3-Omni-Thinking,Without audio,82_humanlike100,1,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,82_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,82_humanlike100,3,2,4,2,2,5,4,2,4,2
+Qwen3-Omni-Thinking,Without audio,83_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,83_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,83_humanlike100,3,3,4,3,4,5,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,84_humanlike100,1,3,4,3,4,5,5,3,5,3
+Qwen3-Omni-Thinking,Without audio,84_humanlike100,2,4,4,3,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,84_humanlike100,3,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,85_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,85_humanlike100,2,3,4,4,3,3,4,3,4,4
+Qwen3-Omni-Thinking,Without audio,85_humanlike100,3,4,4,4,4,3,5,3,4,4
+Qwen3-Omni-Thinking,Without audio,86_humanlike100,1,2,4,3,4,2,4,3,3,2
+Qwen3-Omni-Thinking,Without audio,86_humanlike100,2,2,3,2,2,1,3,2,1,3
+Qwen3-Omni-Thinking,Without audio,86_humanlike100,3,2,3,2,3,2,3,3,2,2
+Qwen3-Omni-Thinking,Without audio,87_humanlike100,1,4,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without audio,87_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,87_humanlike100,3,4,4,4,3,4,4,3,4,4
+Qwen3-Omni-Thinking,Without audio,88_humanlike100,1,3,4,3,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,88_humanlike100,2,3,3,2,3,4,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,88_humanlike100,3,2,2,1,2,4,3,3,3,2
+Qwen3-Omni-Thinking,Without audio,89_humanlike100,1,4,4,3,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,89_humanlike100,2,3,2,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,89_humanlike100,3,3,3,3,3,4,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,90_humanlike100,1,3,4,2,4,5,5,4,4,2
+Qwen3-Omni-Thinking,Without audio,90_humanlike100,2,3,4,2,4,5,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,90_humanlike100,3,3,4,3,3,5,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,91_humanlike100,1,4,4,4,4,5,4,4,4,5
+Qwen3-Omni-Thinking,Without audio,91_humanlike100,2,4,4,4,4,5,4,4,4,5
+Qwen3-Omni-Thinking,Without audio,91_humanlike100,3,5,5,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without audio,92_humanlike100,1,4,4,4,4,5,5,4,4,4
+Qwen3-Omni-Thinking,Without audio,92_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,92_humanlike100,3,4,4,4,4,5,4,3,4,4
+Qwen3-Omni-Thinking,Without audio,93_humanlike100,1,4,4,5,4,5,4,4,4,5
+Qwen3-Omni-Thinking,Without audio,93_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without audio,93_humanlike100,3,5,5,5,4,5,5,5,5,5
+Qwen3-Omni-Thinking,Without audio,94_humanlike100,1,3,4,3,4,5,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,94_humanlike100,2,3,4,4,4,5,5,5,3,2
+Qwen3-Omni-Thinking,Without audio,94_humanlike100,3,3,4,4,4,5,4,4,3,3
+Qwen3-Omni-Thinking,Without audio,95_humanlike100,1,3,4,4,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without audio,95_humanlike100,2,4,4,3,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without audio,95_humanlike100,3,3,4,2,4,5,5,5,5,3
+Qwen3-Omni-Thinking,Without audio,96_humanlike100,1,2,4,3,3,2,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,96_humanlike100,2,2,4,3,3,2,4,3,4,2
+Qwen3-Omni-Thinking,Without audio,96_humanlike100,3,2,4,3,4,2,4,4,4,2
+Qwen3-Omni-Thinking,Without audio,97_humanlike100,1,2,4,3,3,2,4,3,3,2
+Qwen3-Omni-Thinking,Without audio,97_humanlike100,2,2,4,4,4,2,4,3,3,5
+Qwen3-Omni-Thinking,Without audio,97_humanlike100,3,2,3,3,2,1,3,2,2,4
+Qwen3-Omni-Thinking,Without audio,98_humanlike100,1,3,3,2,3,3,4,3,2,2
+Qwen3-Omni-Thinking,Without audio,98_humanlike100,2,3,4,3,4,3,4,3,4,3
+Qwen3-Omni-Thinking,Without audio,98_humanlike100,3,2,4,2,3,2,4,3,3,2
+Qwen3-Omni-Thinking,Without audio,99_humanlike100,1,4,4,3,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,99_humanlike100,2,4,4,4,4,4,5,3,4,3
+Qwen3-Omni-Thinking,Without audio,99_humanlike100,3,5,4,5,4,4,5,5,5,4
+Qwen3-Omni-Thinking,Without audio,100_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,100_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without audio,100_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,1_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,1_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,1_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,2_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,2_humanlike100,2,4,4,3,4,5,4,3,4,3
+Qwen3-Omni-Thinking,Without segment records,2_humanlike100,3,4,4,3,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,3_humanlike100,1,2,3,2,4,4,4,3,2,2
+Qwen3-Omni-Thinking,Without segment records,3_humanlike100,2,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,3_humanlike100,3,2,2,2,2,3,3,2,2,2
+Qwen3-Omni-Thinking,Without segment records,4_humanlike100,1,4,4,4,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,4_humanlike100,2,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,4_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,5_humanlike100,1,4,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,5_humanlike100,2,5,5,4,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without segment records,5_humanlike100,3,3,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,6_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,6_humanlike100,2,4,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,6_humanlike100,3,2,4,3,3,4,4,3,2,3
+Qwen3-Omni-Thinking,Without segment records,7_humanlike100,1,4,4,3,4,4,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,7_humanlike100,2,5,4,4,5,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,7_humanlike100,3,5,5,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,8_humanlike100,1,2,2,2,4,4,2,3,2,2
+Qwen3-Omni-Thinking,Without segment records,8_humanlike100,2,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,8_humanlike100,3,2,2,2,3,3,2,3,2,2
+Qwen3-Omni-Thinking,Without segment records,9_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,9_humanlike100,2,4,4,4,4,5,4,4,4,5
+Qwen3-Omni-Thinking,Without segment records,9_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,10_humanlike100,1,4,4,3,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,10_humanlike100,2,5,5,4,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Without segment records,10_humanlike100,3,1,2,1,2,2,1,2,1,1
+Qwen3-Omni-Thinking,Without segment records,11_humanlike100,1,4,4,5,4,4,4,4,5,5
+Qwen3-Omni-Thinking,Without segment records,11_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,11_humanlike100,3,4,4,4,4,3,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,12_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,12_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,12_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,13_humanlike100,1,3,4,3,3,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,13_humanlike100,2,3,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,13_humanlike100,3,3,3,2,3,4,4,3,5,2
+Qwen3-Omni-Thinking,Without segment records,14_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,14_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,14_humanlike100,3,5,5,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without segment records,15_humanlike100,1,3,4,3,3,5,4,3,3,2
+Qwen3-Omni-Thinking,Without segment records,15_humanlike100,2,3,3,2,3,4,4,3,3,2
+Qwen3-Omni-Thinking,Without segment records,15_humanlike100,3,4,4,4,4,5,4,5,4,3
+Qwen3-Omni-Thinking,Without segment records,16_humanlike100,1,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,16_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,16_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,17_humanlike100,1,4,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,17_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,17_humanlike100,3,5,5,5,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without segment records,18_humanlike100,1,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,Without segment records,18_humanlike100,2,4,4,3,4,5,4,3,5,3
+Qwen3-Omni-Thinking,Without segment records,18_humanlike100,3,3,4,2,3,5,4,4,5,2
+Qwen3-Omni-Thinking,Without segment records,19_humanlike100,1,2,4,3,4,5,3,4,3,2
+Qwen3-Omni-Thinking,Without segment records,19_humanlike100,2,3,4,3,4,5,4,4,5,2
+Qwen3-Omni-Thinking,Without segment records,19_humanlike100,3,3,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,20_humanlike100,1,4,4,4,4,5,5,4,4,4
+Qwen3-Omni-Thinking,Without segment records,20_humanlike100,2,3,3,2,2,5,4,3,3,2
+Qwen3-Omni-Thinking,Without segment records,20_humanlike100,3,3,4,3,4,5,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,21_humanlike100,1,5,4,5,4,4,4,4,5,5
+Qwen3-Omni-Thinking,Without segment records,21_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,21_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,22_humanlike100,1,4,4,3,4,5,4,5,5,4
+Qwen3-Omni-Thinking,Without segment records,22_humanlike100,2,2,3,1,2,5,3,2,2,1
+Qwen3-Omni-Thinking,Without segment records,22_humanlike100,3,3,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,23_humanlike100,1,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,23_humanlike100,2,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,23_humanlike100,3,3,4,2,4,4,5,4,5,2
+Qwen3-Omni-Thinking,Without segment records,24_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,24_humanlike100,2,3,4,2,4,5,4,4,3,2
+Qwen3-Omni-Thinking,Without segment records,24_humanlike100,3,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,25_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,25_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,25_humanlike100,3,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,26_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,26_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,26_humanlike100,3,5,5,5,5,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,27_humanlike100,1,2,3,2,2,4,2,3,4,2
+Qwen3-Omni-Thinking,Without segment records,27_humanlike100,2,2,2,2,3,4,2,3,3,2
+Qwen3-Omni-Thinking,Without segment records,27_humanlike100,3,3,4,3,4,4,4,4,4,2
+Qwen3-Omni-Thinking,Without segment records,28_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,28_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,28_humanlike100,3,4,4,5,4,4,5,4,4,4
+Qwen3-Omni-Thinking,Without segment records,29_humanlike100,1,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,29_humanlike100,2,3,4,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,29_humanlike100,3,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,30_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,30_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,30_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,31_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,31_humanlike100,2,3,4,3,4,3,4,4,3,2
+Qwen3-Omni-Thinking,Without segment records,31_humanlike100,3,4,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,32_humanlike100,1,3,4,3,4,4,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,32_humanlike100,2,3,3,2,3,4,3,3,4,2
+Qwen3-Omni-Thinking,Without segment records,32_humanlike100,3,3,3,2,3,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,33_humanlike100,1,3,4,3,4,4,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,33_humanlike100,2,3,4,4,4,4,5,3,4,3
+Qwen3-Omni-Thinking,Without segment records,33_humanlike100,3,3,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,34_humanlike100,1,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Without segment records,34_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,34_humanlike100,3,5,5,5,4,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,35_humanlike100,1,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,35_humanlike100,2,5,5,4,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without segment records,35_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,36_humanlike100,1,3,4,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,36_humanlike100,2,3,3,3,3,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,36_humanlike100,3,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,37_humanlike100,1,4,4,4,4,5,5,4,4,4
+Qwen3-Omni-Thinking,Without segment records,37_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,37_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,38_humanlike100,1,2,3,2,3,3,2,3,2,2
+Qwen3-Omni-Thinking,Without segment records,38_humanlike100,2,2,2,1,2,2,2,2,1,1
+Qwen3-Omni-Thinking,Without segment records,38_humanlike100,3,2,3,2,3,2,3,2,2,2
+Qwen3-Omni-Thinking,Without segment records,39_humanlike100,1,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,39_humanlike100,2,4,4,4,4,5,4,4,4,5
+Qwen3-Omni-Thinking,Without segment records,39_humanlike100,3,5,5,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without segment records,40_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,40_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,40_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,41_humanlike100,1,4,4,4,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,41_humanlike100,2,4,3,4,4,4,4,4,3,3
+Qwen3-Omni-Thinking,Without segment records,41_humanlike100,3,4,4,5,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,42_humanlike100,1,3,4,3,4,4,4,3,4,3
+Qwen3-Omni-Thinking,Without segment records,42_humanlike100,2,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,42_humanlike100,3,4,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,43_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,43_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,43_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,44_humanlike100,1,3,4,3,4,5,4,4,4,2
+Qwen3-Omni-Thinking,Without segment records,44_humanlike100,2,4,4,4,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,44_humanlike100,3,2,2,2,2,5,3,2,2,1
+Qwen3-Omni-Thinking,Without segment records,45_humanlike100,1,5,5,5,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without segment records,45_humanlike100,2,3,3,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,45_humanlike100,3,3,3,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,46_humanlike100,1,4,4,4,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,46_humanlike100,2,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,46_humanlike100,3,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,47_humanlike100,1,3,3,2,2,4,3,3,3,2
+Qwen3-Omni-Thinking,Without segment records,47_humanlike100,2,2,2,1,1,3,2,2,2,1
+Qwen3-Omni-Thinking,Without segment records,47_humanlike100,3,1,2,2,2,4,2,2,2,2
+Qwen3-Omni-Thinking,Without segment records,48_humanlike100,1,4,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,48_humanlike100,2,3,3,2,3,4,4,3,5,2
+Qwen3-Omni-Thinking,Without segment records,48_humanlike100,3,4,4,3,3,4,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,49_humanlike100,1,3,4,3,3,5,4,3,4,3
+Qwen3-Omni-Thinking,Without segment records,49_humanlike100,2,3,3,2,2,4,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,49_humanlike100,3,4,4,3,3,5,4,3,4,3
+Qwen3-Omni-Thinking,Without segment records,50_humanlike100,1,2,2,2,2,4,3,3,2,2
+Qwen3-Omni-Thinking,Without segment records,50_humanlike100,2,2,2,2,2,4,3,3,3,1
+Qwen3-Omni-Thinking,Without segment records,50_humanlike100,3,2,2,2,2,5,2,2,2,1
+Qwen3-Omni-Thinking,Without segment records,51_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,51_humanlike100,2,5,4,4,4,5,5,5,5,4
+Qwen3-Omni-Thinking,Without segment records,51_humanlike100,3,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,52_humanlike100,1,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,52_humanlike100,2,3,4,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,52_humanlike100,3,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,53_humanlike100,1,2,2,2,2,3,2,2,3,3
+Qwen3-Omni-Thinking,Without segment records,53_humanlike100,2,3,4,3,3,4,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,53_humanlike100,3,3,3,2,3,5,3,4,5,2
+Qwen3-Omni-Thinking,Without segment records,54_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,54_humanlike100,2,4,4,5,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without segment records,54_humanlike100,3,4,4,5,4,4,5,4,4,5
+Qwen3-Omni-Thinking,Without segment records,55_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,55_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,55_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,56_humanlike100,1,3,3,2,2,4,3,2,4,2
+Qwen3-Omni-Thinking,Without segment records,56_humanlike100,2,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,56_humanlike100,3,3,4,3,4,4,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,57_humanlike100,1,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,57_humanlike100,2,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,57_humanlike100,3,4,4,3,4,5,5,4,4,3
+Qwen3-Omni-Thinking,Without segment records,58_humanlike100,1,4,4,4,4,5,5,4,4,3
+Qwen3-Omni-Thinking,Without segment records,58_humanlike100,2,3,4,2,2,5,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,58_humanlike100,3,4,4,3,5,5,5,4,4,3
+Qwen3-Omni-Thinking,Without segment records,59_humanlike100,1,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,59_humanlike100,2,4,4,3,3,4,4,3,4,3
+Qwen3-Omni-Thinking,Without segment records,59_humanlike100,3,4,4,4,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,60_humanlike100,1,2,2,1,2,3,2,2,2,1
+Qwen3-Omni-Thinking,Without segment records,60_humanlike100,2,1,2,1,1,4,2,2,2,1
+Qwen3-Omni-Thinking,Without segment records,60_humanlike100,3,1,2,1,1,4,2,2,2,1
+Qwen3-Omni-Thinking,Without segment records,61_humanlike100,1,3,4,3,4,5,5,4,5,2
+Qwen3-Omni-Thinking,Without segment records,61_humanlike100,2,3,3,2,2,4,4,2,3,2
+Qwen3-Omni-Thinking,Without segment records,61_humanlike100,3,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,62_humanlike100,1,4,4,3,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without segment records,62_humanlike100,2,3,3,2,2,4,3,3,3,2
+Qwen3-Omni-Thinking,Without segment records,62_humanlike100,3,4,4,4,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without segment records,63_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,63_humanlike100,2,3,3,2,3,4,3,3,4,3
+Qwen3-Omni-Thinking,Without segment records,63_humanlike100,3,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,64_humanlike100,1,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,64_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,64_humanlike100,3,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,65_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,65_humanlike100,2,4,5,5,4,4,5,4,5,5
+Qwen3-Omni-Thinking,Without segment records,65_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,66_humanlike100,1,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,66_humanlike100,2,4,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,66_humanlike100,3,4,4,4,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,67_humanlike100,1,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,67_humanlike100,2,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,67_humanlike100,3,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,68_humanlike100,1,4,4,4,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without segment records,68_humanlike100,2,4,4,5,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without segment records,68_humanlike100,3,5,4,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without segment records,69_humanlike100,1,3,4,3,3,5,4,3,5,3
+Qwen3-Omni-Thinking,Without segment records,69_humanlike100,2,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,69_humanlike100,3,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,70_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,70_humanlike100,2,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,70_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,71_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,71_humanlike100,2,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,71_humanlike100,3,4,4,4,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,72_humanlike100,1,2,2,1,2,3,2,2,2,2
+Qwen3-Omni-Thinking,Without segment records,72_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,72_humanlike100,3,3,4,3,3,4,4,3,4,4
+Qwen3-Omni-Thinking,Without segment records,73_humanlike100,1,4,4,3,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,73_humanlike100,2,3,3,3,3,4,4,3,4,3
+Qwen3-Omni-Thinking,Without segment records,73_humanlike100,3,4,4,3,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,74_humanlike100,1,3,4,3,4,5,4,3,5,3
+Qwen3-Omni-Thinking,Without segment records,74_humanlike100,2,3,4,2,3,5,5,3,5,2
+Qwen3-Omni-Thinking,Without segment records,74_humanlike100,3,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,75_humanlike100,1,5,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,75_humanlike100,2,3,4,4,3,2,4,3,4,4
+Qwen3-Omni-Thinking,Without segment records,75_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,76_humanlike100,1,3,4,4,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,76_humanlike100,2,3,3,2,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,76_humanlike100,3,3,3,2,3,4,4,3,4,3
+Qwen3-Omni-Thinking,Without segment records,77_humanlike100,1,4,4,3,3,4,4,3,4,4
+Qwen3-Omni-Thinking,Without segment records,77_humanlike100,2,5,4,4,4,4,5,4,5,5
+Qwen3-Omni-Thinking,Without segment records,77_humanlike100,3,4,4,4,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without segment records,78_humanlike100,1,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,Without segment records,78_humanlike100,2,2,2,1,2,5,2,2,2,1
+Qwen3-Omni-Thinking,Without segment records,78_humanlike100,3,3,4,3,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,79_humanlike100,1,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,79_humanlike100,2,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,79_humanlike100,3,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,80_humanlike100,1,2,3,2,3,2,3,3,2,2
+Qwen3-Omni-Thinking,Without segment records,80_humanlike100,2,3,2,2,2,4,3,4,4,2
+Qwen3-Omni-Thinking,Without segment records,80_humanlike100,3,2,2,1,2,2,2,2,2,1
+Qwen3-Omni-Thinking,Without segment records,81_humanlike100,1,2,3,2,1,2,2,1,2,3
+Qwen3-Omni-Thinking,Without segment records,81_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,81_humanlike100,3,4,4,4,4,4,4,3,5,4
+Qwen3-Omni-Thinking,Without segment records,82_humanlike100,1,4,4,3,4,5,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,82_humanlike100,2,2,3,2,3,4,3,3,3,2
+Qwen3-Omni-Thinking,Without segment records,82_humanlike100,3,3,4,2,3,5,4,4,4,2
+Qwen3-Omni-Thinking,Without segment records,83_humanlike100,1,4,4,3,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,83_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,83_humanlike100,3,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,84_humanlike100,1,2,2,1,1,4,2,2,2,1
+Qwen3-Omni-Thinking,Without segment records,84_humanlike100,2,3,4,3,4,5,4,4,5,2
+Qwen3-Omni-Thinking,Without segment records,84_humanlike100,3,4,4,4,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without segment records,85_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,85_humanlike100,2,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,85_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,86_humanlike100,1,2,4,2,2,2,4,3,3,2
+Qwen3-Omni-Thinking,Without segment records,86_humanlike100,2,3,4,2,3,2,4,4,4,2
+Qwen3-Omni-Thinking,Without segment records,86_humanlike100,3,2,4,2,3,2,4,3,3,2
+Qwen3-Omni-Thinking,Without segment records,87_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,87_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,87_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,88_humanlike100,1,3,4,3,3,4,4,4,4,3
+Qwen3-Omni-Thinking,Without segment records,88_humanlike100,2,3,3,2,3,4,4,4,4,2
+Qwen3-Omni-Thinking,Without segment records,88_humanlike100,3,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,89_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,89_humanlike100,2,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Without segment records,89_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,90_humanlike100,1,4,4,3,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,90_humanlike100,2,3,4,3,4,5,5,4,5,2
+Qwen3-Omni-Thinking,Without segment records,90_humanlike100,3,3,3,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without segment records,91_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,91_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,91_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,92_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,92_humanlike100,2,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,92_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,93_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,93_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,93_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,94_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,94_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without segment records,94_humanlike100,3,2,4,4,4,5,4,4,2,2
+Qwen3-Omni-Thinking,Without segment records,95_humanlike100,1,3,4,3,5,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,95_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,95_humanlike100,3,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,96_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,96_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,96_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,97_humanlike100,1,4,4,5,4,4,5,4,5,5
+Qwen3-Omni-Thinking,Without segment records,97_humanlike100,2,3,4,4,3,3,4,3,4,5
+Qwen3-Omni-Thinking,Without segment records,97_humanlike100,3,4,4,5,4,3,4,4,4,5
+Qwen3-Omni-Thinking,Without segment records,98_humanlike100,1,3,4,3,4,4,4,3,4,3
+Qwen3-Omni-Thinking,Without segment records,98_humanlike100,2,4,4,4,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without segment records,98_humanlike100,3,4,4,4,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,99_humanlike100,1,5,4,5,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without segment records,99_humanlike100,2,5,4,5,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without segment records,99_humanlike100,3,4,4,5,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without segment records,100_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without segment records,100_humanlike100,2,4,4,5,4,4,5,4,5,5
+Qwen3-Omni-Thinking,Without segment records,100_humanlike100,3,4,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,1_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,1_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,1_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,2_humanlike100,1,4,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,2_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,2_humanlike100,3,3,4,3,4,5,4,3,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,3_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,3_humanlike100,2,3,3,2,2,4,3,3,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,3_humanlike100,3,2,3,2,3,3,3,2,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,4_humanlike100,1,2,3,2,2,3,3,3,2,1
+Qwen3-Omni-Thinking,Without tool-observation records,4_humanlike100,2,4,4,4,4,5,4,3,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,4_humanlike100,3,3,3,2,3,4,4,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,5_humanlike100,1,4,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,5_humanlike100,2,3,3,2,2,4,3,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,5_humanlike100,3,4,4,4,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,6_humanlike100,1,2,4,3,3,4,4,3,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,6_humanlike100,2,3,3,3,3,4,3,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,6_humanlike100,3,2,4,3,4,5,4,3,2,3
+Qwen3-Omni-Thinking,Without tool-observation records,7_humanlike100,1,4,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,7_humanlike100,2,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,7_humanlike100,3,3,4,3,4,4,4,4,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,8_humanlike100,1,2,3,2,2,2,3,2,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,8_humanlike100,2,3,4,2,4,3,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,8_humanlike100,3,2,2,2,2,3,2,2,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,9_humanlike100,1,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,9_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,9_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,10_humanlike100,1,1,2,1,2,3,2,1,1,1
+Qwen3-Omni-Thinking,Without tool-observation records,10_humanlike100,2,1,1,1,1,1,1,1,1,1
+Qwen3-Omni-Thinking,Without tool-observation records,10_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,11_humanlike100,1,4,4,4,4,3,4,4,4,5
+Qwen3-Omni-Thinking,Without tool-observation records,11_humanlike100,2,5,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without tool-observation records,11_humanlike100,3,4,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without tool-observation records,12_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,12_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,12_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,13_humanlike100,1,3,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,13_humanlike100,2,3,4,3,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,13_humanlike100,3,3,3,2,3,4,3,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,14_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,14_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,14_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,15_humanlike100,1,3,2,2,2,4,3,2,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,15_humanlike100,2,2,4,4,4,5,4,4,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,15_humanlike100,3,3,4,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,16_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,16_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,16_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,17_humanlike100,1,4,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,17_humanlike100,2,4,4,5,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,17_humanlike100,3,4,4,4,3,5,4,3,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,18_humanlike100,1,2,2,1,2,3,2,3,2,1
+Qwen3-Omni-Thinking,Without tool-observation records,18_humanlike100,2,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,18_humanlike100,3,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,19_humanlike100,1,1,2,1,2,4,2,3,1,1
+Qwen3-Omni-Thinking,Without tool-observation records,19_humanlike100,2,3,4,3,3,5,4,3,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,19_humanlike100,3,3,4,4,5,5,5,5,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,20_humanlike100,1,2,3,2,2,4,3,2,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,20_humanlike100,2,1,2,1,1,3,2,2,1,1
+Qwen3-Omni-Thinking,Without tool-observation records,20_humanlike100,3,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,21_humanlike100,1,4,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without tool-observation records,21_humanlike100,2,4,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without tool-observation records,21_humanlike100,3,4,4,5,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without tool-observation records,22_humanlike100,1,2,3,1,2,4,3,2,4,1
+Qwen3-Omni-Thinking,Without tool-observation records,22_humanlike100,2,2,3,1,2,4,3,3,2,1
+Qwen3-Omni-Thinking,Without tool-observation records,22_humanlike100,3,3,4,2,4,5,4,4,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,23_humanlike100,1,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,23_humanlike100,2,3,4,3,4,4,4,3,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,23_humanlike100,3,3,3,3,3,5,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,24_humanlike100,1,4,4,3,4,5,4,4,3,3
+Qwen3-Omni-Thinking,Without tool-observation records,24_humanlike100,2,2,2,1,2,4,2,2,2,1
+Qwen3-Omni-Thinking,Without tool-observation records,24_humanlike100,3,2,3,1,2,5,3,4,4,1
+Qwen3-Omni-Thinking,Without tool-observation records,25_humanlike100,1,5,4,4,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,25_humanlike100,2,4,4,4,4,5,5,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,25_humanlike100,3,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,26_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,26_humanlike100,2,4,4,4,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,26_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,27_humanlike100,1,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,27_humanlike100,2,3,4,3,4,5,4,4,5,2
+Qwen3-Omni-Thinking,Without tool-observation records,27_humanlike100,3,3,4,3,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,28_humanlike100,1,5,4,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,28_humanlike100,2,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,28_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,29_humanlike100,1,3,4,4,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,29_humanlike100,2,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,29_humanlike100,3,3,3,2,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,30_humanlike100,1,4,4,4,4,4,4,3,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,30_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,30_humanlike100,3,4,4,4,3,5,4,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,31_humanlike100,1,3,4,3,4,4,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,31_humanlike100,2,3,3,3,3,4,4,3,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,31_humanlike100,3,3,4,3,4,3,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,32_humanlike100,1,2,2,2,2,3,3,2,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,32_humanlike100,2,2,2,2,2,3,2,2,3,1
+Qwen3-Omni-Thinking,Without tool-observation records,32_humanlike100,3,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,33_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,33_humanlike100,2,3,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,33_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,34_humanlike100,1,5,5,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,34_humanlike100,2,5,5,4,4,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,34_humanlike100,3,4,4,3,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,35_humanlike100,1,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,35_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,35_humanlike100,3,3,4,2,3,4,4,3,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,36_humanlike100,1,3,4,2,4,5,4,4,5,2
+Qwen3-Omni-Thinking,Without tool-observation records,36_humanlike100,2,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,36_humanlike100,3,3,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,37_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,37_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,37_humanlike100,3,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,38_humanlike100,1,5,4,4,5,5,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,38_humanlike100,2,3,3,2,3,4,4,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,38_humanlike100,3,3,4,3,3,3,4,3,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,39_humanlike100,1,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,39_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,39_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,40_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,40_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,40_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,41_humanlike100,1,4,4,4,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,41_humanlike100,2,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,41_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,42_humanlike100,1,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,42_humanlike100,2,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,42_humanlike100,3,3,3,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,43_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,43_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,43_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,44_humanlike100,1,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,44_humanlike100,2,2,3,2,2,4,4,2,3,1
+Qwen3-Omni-Thinking,Without tool-observation records,44_humanlike100,3,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,45_humanlike100,1,2,2,1,2,3,2,2,3,1
+Qwen3-Omni-Thinking,Without tool-observation records,45_humanlike100,2,4,4,3,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,45_humanlike100,3,4,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,46_humanlike100,1,4,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,46_humanlike100,2,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,46_humanlike100,3,4,5,4,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,47_humanlike100,1,1,2,1,1,2,2,2,1,1
+Qwen3-Omni-Thinking,Without tool-observation records,47_humanlike100,2,2,3,2,2,4,3,3,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,47_humanlike100,3,3,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,48_humanlike100,1,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,48_humanlike100,2,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,48_humanlike100,3,4,4,4,4,4,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,49_humanlike100,1,3,3,3,3,4,4,4,3,3
+Qwen3-Omni-Thinking,Without tool-observation records,49_humanlike100,2,4,4,3,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,49_humanlike100,3,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,50_humanlike100,1,2,2,3,3,4,4,3,3,3
+Qwen3-Omni-Thinking,Without tool-observation records,50_humanlike100,2,2,2,2,2,5,2,2,2,4
+Qwen3-Omni-Thinking,Without tool-observation records,50_humanlike100,3,3,2,2,3,5,3,4,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,51_humanlike100,1,4,5,4,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,51_humanlike100,2,5,5,5,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,51_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,52_humanlike100,1,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,52_humanlike100,2,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,52_humanlike100,3,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,53_humanlike100,1,3,3,3,3,4,3,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,53_humanlike100,2,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,53_humanlike100,3,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,54_humanlike100,1,4,4,4,4,4,4,3,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,54_humanlike100,2,3,3,2,2,3,3,2,3,3
+Qwen3-Omni-Thinking,Without tool-observation records,54_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,55_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,55_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,55_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,56_humanlike100,1,3,4,3,4,4,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,56_humanlike100,2,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,56_humanlike100,3,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,57_humanlike100,1,2,3,2,2,4,3,2,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,57_humanlike100,2,3,4,2,3,5,4,3,5,2
+Qwen3-Omni-Thinking,Without tool-observation records,57_humanlike100,3,3,4,2,4,5,5,4,5,2
+Qwen3-Omni-Thinking,Without tool-observation records,58_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,58_humanlike100,2,3,3,2,3,4,4,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,58_humanlike100,3,3,3,2,3,5,4,4,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,59_humanlike100,1,2,3,2,2,4,3,3,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,59_humanlike100,2,2,4,3,4,5,4,3,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,59_humanlike100,3,3,4,3,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,60_humanlike100,1,3,3,2,2,4,4,3,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,60_humanlike100,2,4,4,3,4,5,4,3,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,60_humanlike100,3,4,4,4,4,5,4,4,4,5
+Qwen3-Omni-Thinking,Without tool-observation records,61_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,61_humanlike100,2,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,61_humanlike100,3,3,3,2,3,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,62_humanlike100,1,3,4,3,4,4,4,3,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,62_humanlike100,2,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,62_humanlike100,3,4,4,4,5,4,5,5,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,63_humanlike100,1,3,4,2,4,4,5,4,5,2
+Qwen3-Omni-Thinking,Without tool-observation records,63_humanlike100,2,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,63_humanlike100,3,3,3,3,4,4,4,3,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,64_humanlike100,1,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,64_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,64_humanlike100,3,3,3,2,3,5,3,2,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,65_humanlike100,1,4,4,5,4,4,4,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,65_humanlike100,2,4,4,5,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without tool-observation records,65_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,66_humanlike100,1,3,3,2,3,4,3,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,66_humanlike100,2,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,66_humanlike100,3,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,67_humanlike100,1,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,67_humanlike100,2,3,3,2,3,4,4,4,5,2
+Qwen3-Omni-Thinking,Without tool-observation records,67_humanlike100,3,3,4,3,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,68_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,68_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,68_humanlike100,3,5,5,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,69_humanlike100,1,3,4,3,4,4,5,3,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,69_humanlike100,2,3,3,2,4,4,4,3,5,2
+Qwen3-Omni-Thinking,Without tool-observation records,69_humanlike100,3,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,70_humanlike100,1,2,2,2,2,4,3,2,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,70_humanlike100,2,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,70_humanlike100,3,2,2,2,2,5,4,2,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,71_humanlike100,1,5,4,4,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,71_humanlike100,2,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,71_humanlike100,3,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,72_humanlike100,1,2,2,1,2,4,2,2,1,1
+Qwen3-Omni-Thinking,Without tool-observation records,72_humanlike100,2,4,4,3,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,72_humanlike100,3,4,4,3,3,4,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,73_humanlike100,1,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,73_humanlike100,2,4,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,73_humanlike100,3,4,4,4,4,5,4,5,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,74_humanlike100,1,3,3,2,2,5,4,3,5,2
+Qwen3-Omni-Thinking,Without tool-observation records,74_humanlike100,2,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,74_humanlike100,3,3,4,2,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,75_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,75_humanlike100,2,3,4,4,3,2,4,3,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,75_humanlike100,3,2,4,3,3,2,4,2,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,76_humanlike100,1,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,76_humanlike100,2,4,4,3,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,76_humanlike100,3,3,3,2,2,4,4,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,77_humanlike100,1,4,4,5,4,4,4,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,77_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,77_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,78_humanlike100,1,2,2,1,2,4,2,2,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,78_humanlike100,2,3,3,2,3,5,3,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,78_humanlike100,3,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,79_humanlike100,1,3,3,2,2,4,3,2,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,79_humanlike100,2,3,3,2,4,5,5,4,5,2
+Qwen3-Omni-Thinking,Without tool-observation records,79_humanlike100,3,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,80_humanlike100,1,2,3,2,2,1,3,2,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,80_humanlike100,2,2,2,2,2,3,2,2,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,80_humanlike100,3,2,3,2,3,2,4,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,81_humanlike100,1,4,4,5,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,81_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,81_humanlike100,3,4,4,5,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,82_humanlike100,1,3,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,82_humanlike100,2,3,4,2,4,5,4,4,5,2
+Qwen3-Omni-Thinking,Without tool-observation records,82_humanlike100,3,4,4,3,4,5,4,4,5,2
+Qwen3-Omni-Thinking,Without tool-observation records,83_humanlike100,1,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,83_humanlike100,2,5,4,4,4,5,5,4,4,5
+Qwen3-Omni-Thinking,Without tool-observation records,83_humanlike100,3,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,84_humanlike100,1,3,4,2,3,5,4,4,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,84_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,84_humanlike100,3,3,3,2,3,4,4,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,85_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,85_humanlike100,2,4,4,5,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,85_humanlike100,3,4,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,86_humanlike100,1,2,4,2,3,1,4,2,1,2
+Qwen3-Omni-Thinking,Without tool-observation records,86_humanlike100,2,2,3,2,2,2,3,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,86_humanlike100,3,2,4,2,3,2,3,2,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,87_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,87_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,87_humanlike100,3,4,4,5,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,88_humanlike100,1,3,3,2,4,4,4,4,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,88_humanlike100,2,3,3,2,4,4,4,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,88_humanlike100,3,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,Without tool-observation records,89_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,89_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,89_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,90_humanlike100,1,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,90_humanlike100,2,3,3,2,3,4,4,3,3,2
+Qwen3-Omni-Thinking,Without tool-observation records,90_humanlike100,3,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,91_humanlike100,1,3,3,3,3,4,3,3,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,91_humanlike100,2,4,4,4,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,91_humanlike100,3,5,4,5,5,5,4,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,92_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,92_humanlike100,2,4,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,92_humanlike100,3,5,5,4,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,93_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,93_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,93_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,94_humanlike100,1,3,3,3,4,5,3,4,3,3
+Qwen3-Omni-Thinking,Without tool-observation records,94_humanlike100,2,2,4,2,3,5,4,4,2,2
+Qwen3-Omni-Thinking,Without tool-observation records,94_humanlike100,3,2,3,2,3,4,3,3,1,1
+Qwen3-Omni-Thinking,Without tool-observation records,95_humanlike100,1,5,5,5,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,95_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,95_humanlike100,3,5,5,5,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,96_humanlike100,1,5,5,5,5,5,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,96_humanlike100,2,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,96_humanlike100,3,3,4,4,4,4,4,3,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,97_humanlike100,1,4,3,4,4,5,4,4,4,5
+Qwen3-Omni-Thinking,Without tool-observation records,97_humanlike100,2,4,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,97_humanlike100,3,3,3,3,3,2,3,3,3,3
+Qwen3-Omni-Thinking,Without tool-observation records,98_humanlike100,1,5,5,4,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without tool-observation records,98_humanlike100,2,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,98_humanlike100,3,3,4,3,4,4,4,3,4,3
+Qwen3-Omni-Thinking,Without tool-observation records,99_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,99_humanlike100,2,5,4,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,99_humanlike100,3,4,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without tool-observation records,100_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without tool-observation records,100_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without tool-observation records,100_humanlike100,3,5,4,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,1_humanlike100,1,4,4,5,4,4,4,4,5,5
+Qwen3-Omni-Thinking,Without word records,1_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,1_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,2_humanlike100,1,3,4,3,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,2_humanlike100,2,4,4,3,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,2_humanlike100,3,3,4,3,4,5,4,3,4,4
+Qwen3-Omni-Thinking,Without word records,3_humanlike100,1,3,3,2,3,4,3,3,4,2
+Qwen3-Omni-Thinking,Without word records,3_humanlike100,2,3,2,2,2,4,3,4,3,2
+Qwen3-Omni-Thinking,Without word records,3_humanlike100,3,2,2,2,3,4,3,3,4,2
+Qwen3-Omni-Thinking,Without word records,4_humanlike100,1,3,3,2,3,5,4,3,3,2
+Qwen3-Omni-Thinking,Without word records,4_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,4_humanlike100,3,2,2,2,3,4,3,2,2,2
+Qwen3-Omni-Thinking,Without word records,5_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,5_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,5_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,6_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,6_humanlike100,2,2,4,3,4,5,3,4,3,2
+Qwen3-Omni-Thinking,Without word records,6_humanlike100,3,2,4,3,4,5,4,4,3,2
+Qwen3-Omni-Thinking,Without word records,7_humanlike100,1,4,4,3,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without word records,7_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,7_humanlike100,3,3,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,8_humanlike100,1,2,2,2,2,2,2,2,1,2
+Qwen3-Omni-Thinking,Without word records,8_humanlike100,2,2,3,2,3,3,4,3,2,2
+Qwen3-Omni-Thinking,Without word records,8_humanlike100,3,2,3,2,2,2,2,2,1,2
+Qwen3-Omni-Thinking,Without word records,9_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,9_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,9_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,10_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,10_humanlike100,2,1,2,1,2,3,2,3,1,1
+Qwen3-Omni-Thinking,Without word records,10_humanlike100,3,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,11_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,11_humanlike100,2,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,11_humanlike100,3,4,4,5,4,3,4,4,4,5
+Qwen3-Omni-Thinking,Without word records,12_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,12_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,12_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,13_humanlike100,1,2,2,1,2,4,2,2,3,1
+Qwen3-Omni-Thinking,Without word records,13_humanlike100,2,3,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,13_humanlike100,3,3,3,3,4,5,5,4,4,3
+Qwen3-Omni-Thinking,Without word records,14_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,14_humanlike100,2,4,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without word records,14_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,15_humanlike100,1,4,4,3,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,15_humanlike100,2,2,4,3,4,4,4,4,2,2
+Qwen3-Omni-Thinking,Without word records,15_humanlike100,3,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,16_humanlike100,1,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,16_humanlike100,2,4,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without word records,16_humanlike100,3,4,4,4,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,17_humanlike100,1,4,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,17_humanlike100,2,3,3,3,3,4,4,3,4,3
+Qwen3-Omni-Thinking,Without word records,17_humanlike100,3,4,4,4,4,4,4,4,5,3
+Qwen3-Omni-Thinking,Without word records,18_humanlike100,1,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,18_humanlike100,2,2,3,1,2,4,3,2,2,1
+Qwen3-Omni-Thinking,Without word records,18_humanlike100,3,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,19_humanlike100,1,3,3,2,3,4,3,3,2,2
+Qwen3-Omni-Thinking,Without word records,19_humanlike100,2,2,2,1,2,4,2,1,1,2
+Qwen3-Omni-Thinking,Without word records,19_humanlike100,3,3,3,2,3,5,3,2,2,2
+Qwen3-Omni-Thinking,Without word records,20_humanlike100,1,2,2,1,2,5,3,2,2,1
+Qwen3-Omni-Thinking,Without word records,20_humanlike100,2,2,2,1,1,4,2,2,2,1
+Qwen3-Omni-Thinking,Without word records,20_humanlike100,3,2,2,2,2,4,3,2,2,2
+Qwen3-Omni-Thinking,Without word records,21_humanlike100,1,5,5,5,4,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,21_humanlike100,2,5,4,5,4,4,4,4,5,5
+Qwen3-Omni-Thinking,Without word records,21_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,22_humanlike100,1,2,3,2,3,4,2,3,2,2
+Qwen3-Omni-Thinking,Without word records,22_humanlike100,2,2,2,1,2,4,2,3,1,1
+Qwen3-Omni-Thinking,Without word records,22_humanlike100,3,4,4,3,4,4,4,4,3,3
+Qwen3-Omni-Thinking,Without word records,23_humanlike100,1,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,23_humanlike100,2,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,23_humanlike100,3,3,4,2,4,5,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,24_humanlike100,1,2,2,1,2,4,3,2,3,1
+Qwen3-Omni-Thinking,Without word records,24_humanlike100,2,2,3,2,2,5,3,2,2,2
+Qwen3-Omni-Thinking,Without word records,24_humanlike100,3,2,3,2,3,4,3,2,2,2
+Qwen3-Omni-Thinking,Without word records,25_humanlike100,1,5,4,4,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,25_humanlike100,2,5,4,4,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,25_humanlike100,3,5,5,4,5,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,26_humanlike100,1,3,3,3,3,4,3,3,4,3
+Qwen3-Omni-Thinking,Without word records,26_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,26_humanlike100,3,4,4,5,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,27_humanlike100,1,3,3,2,3,4,3,2,3,2
+Qwen3-Omni-Thinking,Without word records,27_humanlike100,2,3,2,2,3,4,3,2,3,2
+Qwen3-Omni-Thinking,Without word records,27_humanlike100,3,2,2,2,2,3,2,3,2,2
+Qwen3-Omni-Thinking,Without word records,28_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,28_humanlike100,2,3,2,2,2,4,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,28_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,29_humanlike100,1,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,29_humanlike100,2,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without word records,29_humanlike100,3,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,30_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,30_humanlike100,2,4,3,3,3,4,4,3,3,4
+Qwen3-Omni-Thinking,Without word records,30_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,31_humanlike100,1,2,2,2,3,3,2,3,2,2
+Qwen3-Omni-Thinking,Without word records,31_humanlike100,2,2,3,2,3,3,4,2,3,2
+Qwen3-Omni-Thinking,Without word records,31_humanlike100,3,3,4,3,3,4,4,3,3,2
+Qwen3-Omni-Thinking,Without word records,32_humanlike100,1,2,2,1,2,3,2,2,3,1
+Qwen3-Omni-Thinking,Without word records,32_humanlike100,2,1,2,1,2,3,2,2,3,1
+Qwen3-Omni-Thinking,Without word records,32_humanlike100,3,2,2,2,2,3,2,2,3,2
+Qwen3-Omni-Thinking,Without word records,33_humanlike100,1,3,4,4,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without word records,33_humanlike100,2,3,3,2,3,3,4,4,4,2
+Qwen3-Omni-Thinking,Without word records,33_humanlike100,3,3,4,3,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,34_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,34_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,34_humanlike100,3,4,4,4,4,5,4,3,5,4
+Qwen3-Omni-Thinking,Without word records,35_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,35_humanlike100,2,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,35_humanlike100,3,5,5,4,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without word records,36_humanlike100,1,3,4,3,4,5,4,4,3,3
+Qwen3-Omni-Thinking,Without word records,36_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,36_humanlike100,3,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without word records,37_humanlike100,1,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,37_humanlike100,2,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,37_humanlike100,3,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,38_humanlike100,1,2,4,3,4,2,4,3,4,3
+Qwen3-Omni-Thinking,Without word records,38_humanlike100,2,5,5,4,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,38_humanlike100,3,2,4,3,3,2,4,3,2,3
+Qwen3-Omni-Thinking,Without word records,39_humanlike100,1,4,4,5,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,39_humanlike100,2,4,4,5,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,39_humanlike100,3,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,40_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,40_humanlike100,2,3,3,4,2,4,4,3,4,3
+Qwen3-Omni-Thinking,Without word records,40_humanlike100,3,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,41_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,41_humanlike100,2,4,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,41_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,42_humanlike100,1,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,Without word records,42_humanlike100,2,3,4,4,4,4,5,4,4,3
+Qwen3-Omni-Thinking,Without word records,42_humanlike100,3,3,4,3,4,4,5,4,5,3
+Qwen3-Omni-Thinking,Without word records,43_humanlike100,1,5,5,5,5,4,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,43_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,43_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,44_humanlike100,1,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,44_humanlike100,2,2,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,44_humanlike100,3,3,4,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,45_humanlike100,1,3,3,2,3,5,4,4,5,2
+Qwen3-Omni-Thinking,Without word records,45_humanlike100,2,3,4,3,3,4,4,3,4,3
+Qwen3-Omni-Thinking,Without word records,45_humanlike100,3,2,2,2,2,3,2,2,3,1
+Qwen3-Omni-Thinking,Without word records,46_humanlike100,1,2,2,2,2,2,3,2,3,2
+Qwen3-Omni-Thinking,Without word records,46_humanlike100,2,2,4,3,2,4,4,2,4,3
+Qwen3-Omni-Thinking,Without word records,46_humanlike100,3,3,4,3,3,3,4,3,4,3
+Qwen3-Omni-Thinking,Without word records,47_humanlike100,1,3,3,2,3,5,4,2,4,3
+Qwen3-Omni-Thinking,Without word records,47_humanlike100,2,2,2,1,1,5,2,2,1,1
+Qwen3-Omni-Thinking,Without word records,47_humanlike100,3,2,3,2,3,5,4,2,2,1
+Qwen3-Omni-Thinking,Without word records,48_humanlike100,1,3,4,2,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without word records,48_humanlike100,2,3,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without word records,48_humanlike100,3,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,49_humanlike100,1,4,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without word records,49_humanlike100,2,3,4,3,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,49_humanlike100,3,3,4,3,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,50_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,50_humanlike100,2,2,2,2,2,4,3,2,3,2
+Qwen3-Omni-Thinking,Without word records,50_humanlike100,3,2,2,2,3,5,3,4,4,2
+Qwen3-Omni-Thinking,Without word records,51_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,51_humanlike100,2,5,5,4,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without word records,51_humanlike100,3,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,52_humanlike100,1,3,4,3,4,5,4,4,5,2
+Qwen3-Omni-Thinking,Without word records,52_humanlike100,2,3,4,4,4,5,5,3,5,3
+Qwen3-Omni-Thinking,Without word records,52_humanlike100,3,3,4,3,4,5,4,3,4,3
+Qwen3-Omni-Thinking,Without word records,53_humanlike100,1,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,Without word records,53_humanlike100,2,4,4,3,4,4,4,4,5,3
+Qwen3-Omni-Thinking,Without word records,53_humanlike100,3,3,4,2,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,54_humanlike100,1,4,4,4,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,54_humanlike100,2,4,4,5,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without word records,54_humanlike100,3,5,4,5,4,4,5,4,4,5
+Qwen3-Omni-Thinking,Without word records,55_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,55_humanlike100,2,5,5,5,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without word records,55_humanlike100,3,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,56_humanlike100,1,3,4,3,4,5,4,4,5,2
+Qwen3-Omni-Thinking,Without word records,56_humanlike100,2,3,3,2,3,4,4,4,4,2
+Qwen3-Omni-Thinking,Without word records,56_humanlike100,3,3,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,57_humanlike100,1,2,4,3,2,5,4,2,4,3
+Qwen3-Omni-Thinking,Without word records,57_humanlike100,2,2,3,2,2,4,4,2,3,2
+Qwen3-Omni-Thinking,Without word records,57_humanlike100,3,1,2,1,2,5,2,2,2,1
+Qwen3-Omni-Thinking,Without word records,58_humanlike100,1,2,3,1,2,4,4,2,3,1
+Qwen3-Omni-Thinking,Without word records,58_humanlike100,2,3,3,2,2,5,3,3,3,2
+Qwen3-Omni-Thinking,Without word records,58_humanlike100,3,3,3,3,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,59_humanlike100,1,3,4,3,4,5,4,3,5,2
+Qwen3-Omni-Thinking,Without word records,59_humanlike100,2,4,4,3,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,59_humanlike100,3,4,4,4,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without word records,60_humanlike100,1,4,4,4,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,60_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,60_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,61_humanlike100,1,2,2,1,2,3,2,1,2,1
+Qwen3-Omni-Thinking,Without word records,61_humanlike100,2,3,4,2,3,4,4,4,4,2
+Qwen3-Omni-Thinking,Without word records,61_humanlike100,3,1,2,1,2,3,2,2,1,1
+Qwen3-Omni-Thinking,Without word records,62_humanlike100,1,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,62_humanlike100,2,4,4,3,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,62_humanlike100,3,3,4,3,4,4,3,4,5,3
+Qwen3-Omni-Thinking,Without word records,63_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,63_humanlike100,2,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without word records,63_humanlike100,3,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,64_humanlike100,1,4,4,4,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,64_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,64_humanlike100,3,3,4,3,4,5,3,3,4,3
+Qwen3-Omni-Thinking,Without word records,65_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,65_humanlike100,2,5,5,5,5,4,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,65_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,66_humanlike100,1,4,4,4,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,66_humanlike100,2,4,4,3,4,3,4,4,3,3
+Qwen3-Omni-Thinking,Without word records,66_humanlike100,3,4,4,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,67_humanlike100,1,3,3,2,2,4,4,3,5,2
+Qwen3-Omni-Thinking,Without word records,67_humanlike100,2,3,3,3,3,4,4,3,4,4
+Qwen3-Omni-Thinking,Without word records,67_humanlike100,3,3,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,68_humanlike100,1,5,4,5,4,4,4,4,5,5
+Qwen3-Omni-Thinking,Without word records,68_humanlike100,2,4,4,4,4,4,4,4,4,5
+Qwen3-Omni-Thinking,Without word records,68_humanlike100,3,4,4,4,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without word records,69_humanlike100,1,4,4,3,3,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,69_humanlike100,2,3,4,4,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without word records,69_humanlike100,3,4,4,4,5,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,70_humanlike100,1,1,2,1,1,2,2,2,2,2
+Qwen3-Omni-Thinking,Without word records,70_humanlike100,2,3,3,3,3,4,3,3,3,2
+Qwen3-Omni-Thinking,Without word records,70_humanlike100,3,2,2,2,3,4,4,3,2,2
+Qwen3-Omni-Thinking,Without word records,71_humanlike100,1,3,4,3,4,5,5,4,3,2
+Qwen3-Omni-Thinking,Without word records,71_humanlike100,2,2,4,3,3,5,4,3,2,2
+Qwen3-Omni-Thinking,Without word records,71_humanlike100,3,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without word records,72_humanlike100,1,3,3,2,3,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,72_humanlike100,2,3,4,3,4,4,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,72_humanlike100,3,3,3,2,3,5,4,4,5,2
+Qwen3-Omni-Thinking,Without word records,73_humanlike100,1,3,3,2,3,4,4,3,5,2
+Qwen3-Omni-Thinking,Without word records,73_humanlike100,2,4,4,3,3,4,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,73_humanlike100,3,3,4,2,3,5,5,4,5,3
+Qwen3-Omni-Thinking,Without word records,74_humanlike100,1,3,3,2,2,4,3,3,4,2
+Qwen3-Omni-Thinking,Without word records,74_humanlike100,2,3,3,2,3,5,4,3,5,2
+Qwen3-Omni-Thinking,Without word records,74_humanlike100,3,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without word records,75_humanlike100,1,1,2,1,1,1,2,1,2,1
+Qwen3-Omni-Thinking,Without word records,75_humanlike100,2,1,2,1,2,1,2,2,1,1
+Qwen3-Omni-Thinking,Without word records,75_humanlike100,3,2,3,2,2,2,3,3,2,2
+Qwen3-Omni-Thinking,Without word records,76_humanlike100,1,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,76_humanlike100,2,2,3,2,2,4,3,2,4,2
+Qwen3-Omni-Thinking,Without word records,76_humanlike100,3,3,3,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,77_humanlike100,1,3,3,2,3,4,4,3,3,2
+Qwen3-Omni-Thinking,Without word records,77_humanlike100,2,3,4,4,3,4,4,3,4,4
+Qwen3-Omni-Thinking,Without word records,77_humanlike100,3,4,4,4,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without word records,78_humanlike100,1,2,2,1,1,3,2,1,2,1
+Qwen3-Omni-Thinking,Without word records,78_humanlike100,2,3,3,2,2,4,4,3,4,3
+Qwen3-Omni-Thinking,Without word records,78_humanlike100,3,3,3,2,2,4,3,3,3,2
+Qwen3-Omni-Thinking,Without word records,79_humanlike100,1,3,3,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,79_humanlike100,2,2,2,1,2,4,4,2,3,1
+Qwen3-Omni-Thinking,Without word records,79_humanlike100,3,4,4,3,4,5,4,4,5,3
+Qwen3-Omni-Thinking,Without word records,80_humanlike100,1,2,2,1,1,4,2,2,2,1
+Qwen3-Omni-Thinking,Without word records,80_humanlike100,2,3,3,3,4,4,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,80_humanlike100,3,3,3,2,3,4,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,81_humanlike100,1,4,4,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,81_humanlike100,2,4,4,4,4,4,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,81_humanlike100,3,2,4,3,2,4,4,2,4,3
+Qwen3-Omni-Thinking,Without word records,82_humanlike100,1,3,4,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,82_humanlike100,2,3,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,82_humanlike100,3,3,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without word records,83_humanlike100,1,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,83_humanlike100,2,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,83_humanlike100,3,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,84_humanlike100,1,3,4,3,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,84_humanlike100,2,4,4,3,4,5,5,4,5,3
+Qwen3-Omni-Thinking,Without word records,84_humanlike100,3,3,4,3,3,5,4,4,4,2
+Qwen3-Omni-Thinking,Without word records,85_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,85_humanlike100,2,5,5,5,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without word records,85_humanlike100,3,5,4,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,86_humanlike100,1,2,4,3,4,2,4,3,3,2
+Qwen3-Omni-Thinking,Without word records,86_humanlike100,2,3,4,3,4,2,4,4,3,3
+Qwen3-Omni-Thinking,Without word records,86_humanlike100,3,2,4,3,3,2,4,3,4,4
+Qwen3-Omni-Thinking,Without word records,87_humanlike100,1,5,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without word records,87_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,87_humanlike100,3,4,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without word records,88_humanlike100,1,2,2,1,1,3,3,2,2,1
+Qwen3-Omni-Thinking,Without word records,88_humanlike100,2,2,2,2,2,3,3,3,2,2
+Qwen3-Omni-Thinking,Without word records,88_humanlike100,3,2,2,2,2,3,3,2,2,2
+Qwen3-Omni-Thinking,Without word records,89_humanlike100,1,4,4,5,4,5,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,89_humanlike100,2,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,89_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,90_humanlike100,1,3,3,2,3,5,4,3,4,2
+Qwen3-Omni-Thinking,Without word records,90_humanlike100,2,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,90_humanlike100,3,3,4,3,3,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,91_humanlike100,1,5,4,5,4,5,4,4,5,5
+Qwen3-Omni-Thinking,Without word records,91_humanlike100,2,5,5,5,5,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,91_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,92_humanlike100,1,5,5,5,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without word records,92_humanlike100,2,5,5,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,92_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,93_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,93_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,93_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,94_humanlike100,1,4,4,3,4,5,4,4,4,3
+Qwen3-Omni-Thinking,Without word records,94_humanlike100,2,3,4,3,4,5,4,4,3,2
+Qwen3-Omni-Thinking,Without word records,94_humanlike100,3,4,4,4,4,5,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,95_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,95_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,95_humanlike100,3,4,4,4,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,96_humanlike100,1,4,5,5,4,4,4,4,5,4
+Qwen3-Omni-Thinking,Without word records,96_humanlike100,2,3,4,3,3,2,4,4,4,4
+Qwen3-Omni-Thinking,Without word records,96_humanlike100,3,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,97_humanlike100,1,4,4,4,4,3,4,4,4,5
+Qwen3-Omni-Thinking,Without word records,97_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,97_humanlike100,3,4,4,5,4,3,4,4,4,5
+Qwen3-Omni-Thinking,Without word records,98_humanlike100,1,4,5,4,5,4,5,4,5,3
+Qwen3-Omni-Thinking,Without word records,98_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,98_humanlike100,3,4,4,4,4,5,5,4,5,4
+Qwen3-Omni-Thinking,Without word records,99_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,99_humanlike100,2,5,5,5,5,5,5,5,5,4
+Qwen3-Omni-Thinking,Without word records,99_humanlike100,3,5,4,5,4,5,5,4,5,5
+Qwen3-Omni-Thinking,Without word records,100_humanlike100,1,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,100_humanlike100,2,5,5,5,5,5,5,5,5,5
+Qwen3-Omni-Thinking,Without word records,100_humanlike100,3,5,5,5,5,5,5,5,5,5

@@ -1,0 +1,112 @@
+{
+  "dataset": "Humanlike-100",
+  "executed_plan": {
+    "model": "gemini-2.5-flash",
+    "datasets": [
+      "humanlike100_trace_adaptation"
+    ],
+    "items": {
+      "humanlike100_trace_adaptation": 100
+    },
+    "valid_repeats": {
+      "humanlike100_trace_adaptation": 3
+    },
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "max_tokens": {
+      "humanlike100_trace_adaptation": 8192
+    },
+    "thinking": "provider default; no override",
+    "concurrency": 8,
+    "max_attempts_per_output": 4,
+    "seed_policy": "(4099 + repeat * 100000 + int(sha256(item_id)[:8],16)) modulo (2**31-1); Gemini signed-int32 compatibility",
+    "prompt_file_sha256": {
+      "humanlike100_trace_adaptation": "f8d0b707fef33b151e9eb59f1a51e8dfad955f6055a3057317f7bb86b25e616f"
+    },
+    "system_prompt": "Follow the frozen evaluation contract and return only valid JSON.",
+    "trace_commit": "9cb2a59bedf3d85bffd1446e1555706805fb3ba0",
+    "labels_loaded": false,
+    "input_modality": "text only; no audio payload",
+    "aggregation": "Mean of the first valid output for each of repeats 1, 2 and 3.",
+    "retry_policy": "Only transport/schema failures; all attempts retained; no score-based selection",
+    "seed_policy_note": "The executed seed policy used the original item IDs; public Humanlike-100 display IDs were subsequently normalized."
+  },
+  "paper_human_columns": {
+    "overall": "overall_score",
+    "Rhythm & Pacing": "rhythm_and_pace",
+    "Paralinguistic Cues": "paralinguistics",
+    "Non-lexical Vocal Sounds": "non_lexical_sounds",
+    "Identity Consistency": "identity_stability",
+    "Stress & Intonation": "stress",
+    "Acoustic Realism": "environmental_realism",
+    "Difficult-content Handling": "difficult_content_handling",
+    "Error Correction": "error_correction"
+  },
+  "reference_metrics": {
+    "humanlike100_trace_adaptation": {
+      "overall": {
+        "n": 100,
+        "pearson": 0.35555413675828296,
+        "spearman": 0.33300469027383806,
+        "complete_items_missing_label": 0
+      },
+      "scalar_dimensions": {
+        "overall": {
+          "n": 100,
+          "pearson": 0.35555413675828296,
+          "spearman": 0.33300469027383806,
+          "complete_items_missing_label": 0
+        },
+        "Rhythm & Pacing": {
+          "n": 100,
+          "pearson": 0.2158471799183844,
+          "spearman": 0.21168934854283705,
+          "complete_items_missing_label": 0
+        },
+        "Paralinguistic Cues": {
+          "n": 100,
+          "pearson": 0.3320618725397763,
+          "spearman": 0.32666481140827885,
+          "complete_items_missing_label": 0
+        },
+        "Non-lexical Vocal Sounds": {
+          "n": 100,
+          "pearson": 0.2671088240145359,
+          "spearman": 0.27284799884028216,
+          "complete_items_missing_label": 0
+        },
+        "Identity Consistency": {
+          "n": 100,
+          "pearson": 0.32799099733087084,
+          "spearman": 0.31327333888259834,
+          "complete_items_missing_label": 0
+        },
+        "Stress & Intonation": {
+          "n": 100,
+          "pearson": 0.2840725146253125,
+          "spearman": 0.24523638512806029,
+          "complete_items_missing_label": 0
+        },
+        "Acoustic Realism": {
+          "n": 100,
+          "pearson": 0.24249305974064797,
+          "spearman": 0.29302316430597763,
+          "complete_items_missing_label": 0
+        },
+        "Difficult-content Handling": {
+          "n": 100,
+          "pearson": 0.15765471163764516,
+          "spearman": 0.11868595975223166,
+          "complete_items_missing_label": 0
+        },
+        "Error Correction": {
+          "n": 100,
+          "pearson": 0.17583275935283846,
+          "spearman": 0.19263815809309703,
+          "complete_items_missing_label": 0
+        }
+      }
+    }
+  },
+  "scope": "Per-audio means of three valid text-only outputs. Individual repeat scores and raw responses are not included."
+}

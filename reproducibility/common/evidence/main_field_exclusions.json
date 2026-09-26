@@ -1,0 +1,12 @@
+{
+  "removed_recursive_keys": [
+    "jitter_tag",
+    "shimmer_tag",
+    "acoustic_realism_tag",
+    "jitter",
+    "shimmer",
+    "pitch_variation_tag",
+    "fundamental_frequency"
+  ],
+  "verification": "Checked against all 100 saved main-configuration evidence objects; no semantic mismatches were found."
+}

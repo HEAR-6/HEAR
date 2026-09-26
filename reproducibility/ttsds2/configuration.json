@@ -1,0 +1,44 @@
+{
+  "dataset": "TTSDS2",
+  "task": "overall_naturalness_mos",
+  "model": "Qwen3-Omni-30B-A3B-Thinking",
+  "conditions": ["audio_only", "hear"],
+  "utterances": 460,
+  "systems": 20,
+  "domains": {"Clean": 98, "Noisy": 121, "Wild": 130, "Kids": 111},
+  "prompt": "prompt.txt",
+  "prompt_sha256": "f750dbd4c753d793385029b17f1fa955484a8fd4191eef6f5db9ed0d7f08a581",
+  "backend": "vllm",
+  "decoding": {
+    "tensor_parallel_size": 4,
+    "dtype": "bfloat16",
+    "max_model_len": 32768,
+    "batch_size": 8,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "repetition_penalty": 1.05,
+    "initial_max_tokens": 8192,
+    "after_length_failure_max_tokens": 16384,
+    "observed_selected_valid_output_budgets": [8192],
+    "input_truncation": false,
+    "seed": "1234 + attempt * 100000 + one-based index in the sorted full-dataset sample list"
+  },
+  "response": {
+    "field": "overall_naturalness",
+    "integer_rating_range": [1, 5],
+    "nonempty_reason_required": true
+  },
+  "aggregation": {
+    "utterance_score": "mean of the first three schema-valid ratings",
+    "system_score": "unweighted mean of evaluated utterance scores within a system",
+    "pooled": "aggregate utterances across all four domains within each system, then correlate the 20 system means",
+    "domain": "aggregate utterances within each system and domain, then correlate system means",
+    "macro": "arithmetic mean of the four domain correlations"
+  },
+  "hear_routing": {
+    "Clean_Noisy_Kids": "base HEAR evidence (330 utterances)",
+    "Wild": "MMS+AASIST evidence (130 utterances)"
+  },
+  "packaged_prediction_rows": 920
+}

@@ -1,0 +1,4 @@
+Dataset,Domain,Evaluator,Metric,Value,Unit,n
+S2S-Arena,,TRACE,Four-way preference accuracy,45.2,%,314
+S2S-Arena,,Gemini-3.5-Flash Audio-only,Four-way preference accuracy,45.9,%,314
+S2S-Arena,,Gemini-3.5-Flash + HEAR,Four-way preference accuracy,47.8,%,314

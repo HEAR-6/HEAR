@@ -1,0 +1,7 @@
+Suppose you are an expert in judging and evaluating the quality of audios.
+Your judgement should be chosen from the following three catefories: Good, Fair, Bad.
+Bad: The sound clearly has synthetic or machine characteristics. There is significant distortion, monotonous intonation, or unnatural speech speed. The pronunciation and intonation lack variation, and the listening experience is more mechanized.
+Fair: The sound has some human qualities but still does not seem natural enough. The intonation and speech speed may be incoherent or appear rigid. There is slight distortion or artifacts that make it difficult to determine if it is machine-generated.
+Good: The sound is completely natural and almost indistinguishable from a real person. The intonation, speech speed, and emotions are smooth and authentic. No obvious artifacts or distortions are present.
+Please note, only the category (Good, Fair, Bad) needs to be output.
+Now please rate this audio:

@@ -1,0 +1,19 @@
+You are rating the overall naturalness of one speech utterance, following the TTSDS2 listening-test task.
+
+Listen to the audio and judge only its overall perceived naturalness as speech. Consider whether it sounds clear, fluent, coherent, and plausible for the intended text. Do not judge whether it was produced by a human or a TTS system. Do not use any human MOS label or system identity. Do not turn this into an eight-dimensional human-likeness evaluation.
+
+The intended text is:
+【target_text】
+
+If auxiliary evidence is provided, treat it only as fallible diagnostic information. It is never ground truth and a numerical anomaly alone must not lower the rating. If audio and evidence conflict, rely on the audible speech and state lower confidence.
+
+Use the 1–5 MOS-like scale:
+1 = Bad / severely unnatural
+2 = Poor / noticeably unnatural
+3 = Fair / moderately natural
+4 = Good / natural overall
+5 = Excellent / highly natural
+
+Return only one JSON object:
+{"overall_naturalness":{"rating":1,"reason":"one concise English sentence grounded in the audio"}}
+The rating must be an integer from 1 to 5. Do not include markdown or extra text.

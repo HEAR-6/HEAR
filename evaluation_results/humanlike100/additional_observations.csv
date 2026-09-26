@@ -1,0 +1,12 @@
+﻿Dataset,Additional observations,Overall Pearson r,Overall Spearman rho
+Humanlike-100,None (HEAR),0.477,0.524
+Humanlike-100,Acoustic artifacts,0.331,0.384
+Humanlike-100,pYIN,0.361,0.390
+Humanlike-100,CREPE,0.303,0.371
+Humanlike-100,eGeMAPS,0.372,0.438
+Humanlike-100,WavLM,0.347,0.407
+Humanlike-100,HuBERT,0.335,0.372
+Humanlike-100,SSL combination,0.346,0.433
+Humanlike-100,Pitch ensemble,0.339,0.402
+Humanlike-100,Artifacts + eGeMAPS,0.343,0.398
+Humanlike-100,All candidate tools,0.306,0.359

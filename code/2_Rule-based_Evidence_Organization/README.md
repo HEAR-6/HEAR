@@ -1,6 +1,12 @@
 # Stage 2: rule-based evidence organization
 
-Stage 2 converts numeric Stage-1 observations into a fixed three-level schema:
+This directory documents the generic Stage-2 implementation. The ICLR 2027
+main experiments use the separate [frozen rules and field exclusions](../../reproducibility/README.md),
+which retain tool-observation records. These two configurations are not
+interchangeable.
+
+The generic implementation converts numeric Stage-1 observations into three
+top-level fields:
 
 - `global_tags`: utterance-wide prosody, acoustic, and speaker-stability tags;
 - `word_level`: aligned token timing/prosody tags; and

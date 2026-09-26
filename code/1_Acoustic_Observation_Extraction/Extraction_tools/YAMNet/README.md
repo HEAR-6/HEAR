@@ -5,14 +5,13 @@ YAMNet/
 ├── scripts/
 │   ├── yamnet_infer.py       # Model load and single-file inference (used by infer_dir_frame)
 │   └── infer_dir_frame.py    # Batch frame-level CSV (called by pipeline)
-├── models/yamnet/yamnet_class_map.csv
-└── requirements.txt
+└── models/yamnet/yamnet_class_map.csv
 ```
 
 ## Installation
 
 ```bash
-pip install -r requirements.txt
+pip install -r ../../../environments/hear-yamnet.txt
 ```
 
 ## Pipeline Usage

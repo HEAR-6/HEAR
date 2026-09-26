@@ -19,8 +19,8 @@ binary are downloaded or built during setup and are not committed here.
 ## Vendored-source provenance
 
 The repository preserves the upstream license files for ECAPA-TDNN, Respiro,
-and the Wavelet Prosody Toolkit. The historical archive did not retain the Git
-commit IDs from which those three source snapshots were copied. The table
+and the Wavelet Prosody Toolkit. The Git commit IDs for these three
+copied source snapshots were not recorded. The table
 therefore identifies the upstream project and pins every separately downloaded
 model artifact by revision and/or SHA-256 without inventing a source revision.
 Before a formal archival release, the authors should either recover those three

@@ -709,6 +709,9 @@ def main() -> int:
         "--output-root",
         help="Stage 2 evidence directory (default: EVIDENCE_ROOT)",
     )
+    parser.add_argument('--measurement-policy', choices=['legacy', 'exclude_unvalidated_perturbation_v1'], default='legacy', help='Versioned policy; excludes whole-utterance jitter/shimmer and their composite verdict from judge evidence while retaining Stage-1 observations.')
+    parser.add_argument('--global-policy', choices=['legacy', 'descriptive_global_v2'], default='legacy', help='Versioned descriptive global summaries without quality thresholds.')
+    parser.add_argument('--reliability-policy', choices=['none', 'reliability_conflict_v1'], default='none', help='Add provenance and conflict metadata without changing measurements.')
     args = parser.parse_args()
 
     hear_root = os.environ.get("HEAR_ROOT", "").strip()
@@ -747,6 +750,16 @@ def main() -> int:
         rel = os.path.relpath(path, input_root)
         try:
             result = analyse_single_file(path)
+            if args.measurement_policy == 'exclude_unvalidated_perturbation_v1':
+                from measurement_policy import apply_measurement_policy
+                result = apply_measurement_policy(result)
+            if args.global_policy == 'descriptive_global_v2':
+                from global_policy import apply_global_policy
+                with open(path, encoding='utf-8') as raw_file:
+                    result = apply_global_policy(result, json.load(raw_file))
+            if args.reliability_policy == 'reliability_conflict_v1':
+                from reliability_policy import apply_reliability_policy
+                result = apply_reliability_policy(result)
             out_path = os.path.join(output_root, rel)
             out_dir = os.path.dirname(out_path)
             os.makedirs(out_dir, exist_ok=True)
@@ -767,3 +780,5 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+

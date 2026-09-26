@@ -13,6 +13,22 @@ import time
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import wave
+from functools import lru_cache
+
+@lru_cache(maxsize=1)
+def _resample_backend_signature():
+    from importlib.metadata import version, PackageNotFoundError
+    result = {}
+    for name in ['librosa', 'soundfile', 'pydub']:
+        try:
+            result[name] = version(name)
+        except PackageNotFoundError:
+            result[name] = None
+    try:
+        result['ffmpeg'] = subprocess.check_output(['ffmpeg', '-version'], text=True).splitlines()[0]
+    except (OSError, subprocess.SubprocessError):
+        result['ffmpeg'] = None
+    return result
 
 # Try importing optional libraries
 HAS_PYDUB = False
@@ -127,6 +143,21 @@ def get_sample_rate_fast(input_path):
     return get_audio_info_ffmpeg(input_path)
 
 
+def _matches_audio_format(path, sample_rate, channels):
+    try:
+        with wave.open(str(path), 'rb') as f:
+            return f.getframerate() == sample_rate and f.getnchannels() == channels
+    except (wave.Error, EOFError):
+        import json
+        try:
+            data = subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'a:0',
+                '-show_entries', 'stream=sample_rate,channels', '-of', 'json', str(path)], text=True)
+            stream = json.loads(data)['streams'][0]
+            return int(stream['sample_rate']) == sample_rate and int(stream['channels']) == channels
+        except (OSError, subprocess.SubprocessError, ValueError, KeyError, IndexError):
+            return False
+
+
 def resample_with_ffmpeg(
     input_path,
     output_path,
@@ -141,8 +172,7 @@ def resample_with_ffmpeg(
     
     # Optional sample-rate check (can be skipped when prefiltered in batch mode).
     if not skip_sr_check:
-        current_sr = get_sample_rate_fast(input_path)
-        if current_sr == sample_rate:
+        if _matches_audio_format(input_path, sample_rate, channels):
             # Copy file if different path
             if input_path != output_path:
                 _link_or_copy(input_path, output_path)
@@ -189,7 +219,7 @@ def resample_with_librosa(input_path, output_path, sample_rate=16000, channels=1
     try:
         info = sf.info(str(input_path))
         current_sr = info.samplerate
-        if current_sr == sample_rate:
+        if current_sr == sample_rate and info.channels == channels:
             print(f"  Sample rate already {sample_rate} Hz, skipping...")
             if input_path != output_path:
                 _link_or_copy(input_path, output_path)
@@ -220,7 +250,7 @@ def resample_with_pydub(input_path, output_path, sample_rate=16000, channels=1):
     
     # Get current sample rate
     current_sr = audio.frame_rate
-    if current_sr == sample_rate:
+    if current_sr == sample_rate and audio.channels == channels:
         print(f"  Sample rate already {sample_rate} Hz, skipping...")
         if input_path != output_path:
             _link_or_copy(input_path, output_path)
@@ -237,7 +267,7 @@ def resample_with_pydub(input_path, output_path, sample_rate=16000, channels=1):
     audio.export(str(output_path), format="wav")
 
 
-def resample_audio(
+def _resample_audio_uncached(
     input_path,
     output_path=None,
     sample_rate=16000,
@@ -325,6 +355,56 @@ def resample_audio(
         raise e
 
 
+def resample_audio(input_path, output_path=None, sample_rate=16000, channels=1,
+                   method=None, prechecked_need_resample=False, ffmpeg_threads=1):
+    """Reuse a verified conversion; never overwrite a shared audio target in place."""
+    import hashlib
+    import json
+    import tempfile
+    src = Path(input_path)
+    if output_path is None or Path(output_path).absolute() == src.absolute():
+        return _resample_audio_uncached(src, output_path, sample_rate, channels,
+                                        method, prechecked_need_resample, ffmpeg_threads)
+    dst = Path(output_path)
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    def digest(p):
+        h = hashlib.sha256()
+        with p.open('rb') as f:
+            for b in iter(lambda: f.read(1024 * 1024), b''):
+                h.update(b)
+        return h.hexdigest()
+    key = dict(input_sha256=digest(src), sample_rate=sample_rate, channels=channels,
+               method=method, prechecked_need_resample=prechecked_need_resample,
+               ffmpeg_threads=ffmpeg_threads, implementation_sha256=digest(Path(__file__)),
+               backends=_resample_backend_signature())
+    meta = dst.with_suffix(dst.suffix + '.resample.json')
+    if dst.exists() and meta.exists():
+        try:
+            cached = json.loads(meta.read_text())
+            if cached['key'] == key and cached['output_sha256'] == digest(dst):
+                return dst
+        except (ValueError, KeyError, OSError):
+            pass
+    fd, name = tempfile.mkstemp(prefix='.' + dst.stem + '.', suffix=dst.suffix, dir=dst.parent)
+    os.close(fd)
+    temp = Path(name)
+    try:
+        _resample_audio_uncached(src, temp, sample_rate, channels, method,
+                                 prechecked_need_resample, ffmpeg_threads)
+        record = dict(key=key, output_sha256=digest(temp))
+        if digest(src) != key['input_sha256']:
+            raise RuntimeError('Input changed during conversion; refusing to publish cached output')
+        os.replace(temp, dst)
+        # Per-output cache records: stale/missing metadata causes recomputation, never false reuse.
+        meta_temp = Path(name + '.json')
+        meta_temp.write_text(json.dumps(record, indent=2))
+        os.replace(meta_temp, meta)
+        return dst
+    finally:
+        if temp.exists():
+            temp.unlink()
+
+
 def resample_directory(
     input_dir,
     output_dir=None,
@@ -406,8 +486,7 @@ def resample_directory(
     temp_dir.mkdir(parents=True, exist_ok=True)
 
     def _classify_file(p: Path):
-        sr = get_sample_rate_fast(p)
-        if sr == sample_rate:
+        if _matches_audio_format(p, sample_rate, channels):
             return ("same_sr", p)
         return ("need_resample", p)
 
@@ -654,4 +733,3 @@ Examples:
 
 if __name__ == "__main__":
     main()
-

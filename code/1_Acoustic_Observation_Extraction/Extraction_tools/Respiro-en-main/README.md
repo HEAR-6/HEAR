@@ -15,12 +15,19 @@ Official PyTorch implementation of the paper: \
 This model is developed for detecting the positions of breath sounds in speech utterances. \
 We call it **Respiro-en** temporarily.
 It was trained using **[LibriTTS-R](https://arxiv.org/abs/2305.18802)** corpus. \
-The manually annotated validation & test sets are available in the `datasets` folder.
+The upstream project describes manually annotated validation and test sets; those datasets are not included in this HEAR inference copy.
 
 <img src="model.png" width="50%"/>
 
 
-## Install & Environment
+## HEAR integration
+
+Use the shared HEAR installer in [code/README.md](../../../README.md). The
+reference environment is [hear-respiro.txt](../../../environments/hear-respiro.txt).
+HEAR includes `modules.py` and `run_detection_dir.py`; model weights are obtained
+by the installer. The examples below describe the upstream model interface.
+
+## Upstream example environment
 <!--To clone the repository, make sure you have `git lfs` installed to get the model's weight. \
 You can also download the weight on <a href='https://huggingface.co/DongYANG/Respiro-en/tree/main'><img src='https://img.shields.io/badge/🤗-yellow'></a> (`respiro-en.pt`).-->
 

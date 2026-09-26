@@ -1,48 +1,55 @@
 # HEAR
 
-**H**uman-likeness **E**valuation with **A**coustic **R**easoning for
-Generative Speech.
+**Human-likeness Evaluation with Acoustic Reasoning for Generative Speech**
 
-This initial release contains the complete runnable HEAR evaluation pipeline.
-Validation data and experiment results will be released separately.
+Code, data, and saved results for the ICLR 2027 submission.
+
+HEAR is a training-free method with three stages: extract acoustic observations,
+organize numerical measurements into evidence, and evaluate the audio with a
+task-specific rubric. Humanlike-100 uses an independent overall human-likeness
+score and eight diagnostic dimensions. External benchmarks retain their own
+naturalness, MOS, and spoken-response preference targets.
+
+## Repository layout
 
 | Directory | Contents |
 |---|---|
-| [`code/`](code/) | Stage 1/2/3 pipeline, environment setup, unified CLI, prompt, and a four-file interface example |
+| [code/](code/README.md) | Three-stage HEAR pipeline, setup, and interface example |
+| [datasets/](datasets/README.md) | Audio where included, human labels, manifests, and source instructions |
+| [reproducibility/](reproducibility/README.md) | Each experiment's configuration, prompts, and offline statistics |
+| [evaluation_results/](evaluation_results/README.md) | Paper tables and saved per-item predictions |
 
-## Start here
+The last three directories use the same dataset names: `humanlike100`,
+`speechjudge`, `ttsds2`, `speakbench`, and `s2sarena`. Humanlike-100's baselines
+and ablations are grouped inside its reproduction directory. Shared code is
+under `reproducibility/common/`.
 
-For installation and use of the evaluator:
+## Recompute saved results
+
+```bash
+python -m pip install -r reproducibility/requirements.txt
+python reproducibility/humanlike100/recompute.py
+```
+
+The [experiment guide](reproducibility/README.md) lists every command and its
+available coverage. These commands use saved predictions without model inference.
+[Humanlike-100](datasets/humanlike100/README.md) includes 100 audio files and
+ratings from ten annotators; IDs `1_humanlike100` through `100_humanlike100`
+match audio filenames, human ratings, and predictions.
+
+## Run HEAR
 
 ```bash
 cd code
 bash scripts/setup_envs.sh
 conda activate hear
-
-# Put same-basename files under data/audio/my_batch/ and
-# data/target_text/my_batch/, then run:
 python hear.py my_batch
 ```
 
-Then follow the complete [`code/README.md`](code/README.md) for Stage 1, Stage
-2, and Stage 3 commands. The input/output interfaces are illustrated under
-[`code/example/`](code/example/).
+See [pipeline setup and inputs](code/README.md). The generic pipeline and each
+paper experiment have their own documented settings.
 
-## Release status
-
-This commit publishes the evaluator code and reproducible environment files.
-It intentionally excludes validation audio, human ratings, per-utterance
-predictions, and statistical analyses; those evaluation artifacts will follow
-in a separate release. Third-party components and download requirements are
-listed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
-
-A root software license has not yet been selected, so this repository should
-currently be described as a **public code release**, not a licensed open-source
-distribution.
-
-## Citation
-
-Please cite the IEEE SLT 2026 paper “HEAR: Human-likeness Evaluation with
-Acoustic Reasoning for Generative Speech.” A complete `CITATION.cff` should be
-added after the final author list, venue metadata, and persistent paper URL are
-confirmed.
+[HEAR-HSet](https://huggingface.co/datasets/dinosaaaur/HEAR-HSet) is a separate
+speech-generation resource. External benchmark audio and model weights are
+obtained from their providers; [third-party notices](THIRD_PARTY_NOTICES.md)
+retain the component attributions.

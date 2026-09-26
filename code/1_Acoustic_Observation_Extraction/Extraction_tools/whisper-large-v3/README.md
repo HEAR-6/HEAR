@@ -1,6 +1,6 @@
 # Whisper Large v3 Usage Guide
 
-This directory contains scripts for using [Whisper Large v3](https://huggingface.co/openai/whisper-large-v3), OpenAI's latest state-of-the-art model for automatic speech recognition (ASR).
+This directory contains the [Whisper Large v3](https://huggingface.co/openai/whisper-large-v3) transcription wrapper used in HEAR. Commands below run from this directory.
 
 ## Features
 
@@ -12,14 +12,16 @@ This directory contains scripts for using [Whisper Large v3](https://huggingface
 
 ## Important Limitations
 
-⚠️ **This model can only handle audio segments up to 30 seconds in length.**
-
-If your audio is longer than 30 seconds, you'll need to split it into chunks.
+The model has a 30-second receptive field, while this wrapper supports
+long-form decoding and preserves the full waveform by default
+(`--max-duration 0`). Setting a positive `--max-duration` explicitly trims
+the input and changes the evaluated signal. Humanlike-100 includes recordings
+longer than 30 seconds; keep the default for full-utterance transcription.
 
 ## Installation
 
 ```bash
-pip install -r requirements.txt
+pip install -r ../../../environments/hear-whisper.txt
 ```
 
 ## Model Download (if auto-download is slow)
@@ -32,20 +34,18 @@ If automatic model download is too slow, try:
 bash download_model.sh
 ```
 
-This uses `huggingface-cli` with multi-threading and resume support.
+The download script uses `hf download`, with automatic resume behavior.
 
-### Method 2: Manual huggingface-cli
+### Method 2: Manual download
 
 ```bash
-# Install huggingface-cli
-pip install huggingface_hub[cli]
+# Install the hf CLI
+python -m pip install "huggingface_hub[cli]"
 
 # Download model
 export HF_ENDPOINT=https://huggingface.co  # or https://hf-mirror.com
-huggingface-cli download openai/whisper-large-v3 \
-    --local-dir "${HF_HOME:-$HOME/.cache/huggingface}/models/whisper-large-v3" \
-    --local-dir-use-symlinks False \
-    --resume-download
+hf download openai/whisper-large-v3 \
+    --local-dir "${HF_HOME:-$HOME/.cache/huggingface}/models/whisper-large-v3"
 ```
 
 ### Method 3: Switch download endpoint
@@ -75,7 +75,10 @@ python whisper_large_v3_inference.py --audio path/to/your/audio.wav
 - `--audio`: Path to audio file (required)
 - `--output`: Path to save transcription text file (optional)
 - `--device`: Device to use (`cuda` or `cpu`, default: `cuda`)
-- `--max-duration`: Maximum audio duration in seconds (default: 30)
+- `--max-duration`: Explicit duration cap in seconds; `0` preserves the full waveform (default: `0`).
+- `--output-dir`: Per-file transcription directory for batch input.
+- `--output-lab-dir`: Cleaned `.lab` transcription directory for MFA.
+- `--model-path`: Override the local model directory.
 
 ### Examples
 
@@ -141,4 +144,3 @@ If you use this model, please cite:
 
 - Model page: https://huggingface.co/openai/whisper-large-v3
 - Paper: https://arxiv.org/abs/2212.04356
-

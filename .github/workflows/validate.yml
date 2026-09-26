@@ -15,5 +15,7 @@ jobs:
       - name: Validate example interfaces
         run: |
           python code/scripts/validate_example.py
+      - name: Validate Humanlike-100 audio and ratings
+        run: python datasets/humanlike100/validate.py
       - name: Compile Python sources
-        run: python -m compileall -q code
+        run: python -m compileall -q code datasets reproducibility

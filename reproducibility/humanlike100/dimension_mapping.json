@@ -1,0 +1,19 @@
+{
+  "description": "Dimension-to-human-column mappings. paper_mapping overrides the two Para/Non entries of semantic_mapping to reproduce the current manuscript tables.",
+  "semantic_mapping": {
+    "overall": "overall_score",
+    "rhythm_and_pacing": "rhythm_and_pace",
+    "paralinguistic_cues": "non_lexical_sounds",
+    "non_lexical_vocal_sounds": "paralinguistics",
+    "identity_consistency": "identity_stability",
+    "stress_and_intonation": "stress",
+    "acoustic_realism": "environmental_realism",
+    "difficult_content_handling": "difficult_content_handling",
+    "error_correction": "error_correction"
+  },
+  "status": "The current tables use paper_mapping. The Para/Non annotation definitions still require reconciliation; this mapping does not resolve that scientific question.",
+  "paper_mapping": {
+    "paralinguistic_cues": "paralinguistics",
+    "non_lexical_vocal_sounds": "non_lexical_sounds"
+  }
+}

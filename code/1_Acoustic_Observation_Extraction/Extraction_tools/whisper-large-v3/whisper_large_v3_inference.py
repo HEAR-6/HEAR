@@ -275,13 +275,13 @@ def load_model(device='cuda', dtype=None, model_path=None):
     return model, processor, tokenizer
 
 
-def preprocess_audio(audio_path, max_duration=30, target_sr=16000):
+def preprocess_audio(audio_path, max_duration=0, target_sr=16000):
     """
     Preprocess audio file for Whisper Large v3
     
     Args:
         audio_path: Path to audio file
-        max_duration: Maximum duration in seconds (default 30, Whisper's receptive field)
+        max_duration: Explicit duration cap; 0 (default) preserves the whole waveform.
         target_sr: Target sample rate (16000 Hz for Whisper)
     
     Returns:
@@ -336,9 +336,10 @@ def preprocess_audio(audio_path, max_duration=30, target_sr=16000):
         resampler = torchaudio.transforms.Resample(sr, target_sr)
         audio = resampler(audio)
     
-    # Trim to max duration (30 seconds is Whisper's receptive field)
-    max_samples = target_sr * max_duration
-    if audio.shape[1] > max_samples:
+    # Long inputs are processed by Whisper's sequential timestamp decoding below.
+    # A crop is performed only when explicitly requested by the caller.
+    max_samples = int(target_sr * max_duration)
+    if max_duration > 0 and audio.shape[1] > max_samples:
         print(f"Warning: Audio is longer than {max_duration} seconds. Trimming to {max_duration} seconds.")
         audio = audio[:, :max_samples]
     else:
@@ -363,7 +364,11 @@ def transcribe_audio(model, processor, tokenizer, audio, device='cuda'):
         Transcribed text
     """
     # Follow README example: processor without language/task specification
-    inputs = processor(audio, return_tensors="pt", sampling_rate=16000)
+    long_form = len(audio) > 30 * 16000
+    inputs = processor(audio, return_tensors="pt", sampling_rate=16000,
+                       truncation=False if long_form else True,
+                       padding='longest' if long_form else 'max_length',
+                       return_attention_mask=True)
     
     model_dtype = next(model.parameters()).dtype
     if device == 'cuda' and torch.cuda.is_available():
@@ -383,10 +388,12 @@ def transcribe_audio(model, processor, tokenizer, audio, device='cuda'):
     
     # Generate transcription
     # Explicitly pass attention_mask to avoid warnings
+    generation_kwargs = {'return_timestamps': True} if long_form else {}
     with torch.no_grad():
         model_out = model.generate(
             input_features,
-            attention_mask=attention_mask
+            attention_mask=attention_mask,
+            **generation_kwargs,
         )
     
     text = tokenizer.decode(model_out[0], skip_special_tokens=True)
@@ -503,8 +510,8 @@ Examples:
     parser.add_argument(
         '--max-duration',
         type=int,
-        default=30,
-        help='Maximum audio duration in seconds (default: 30, Whisper\'s receptive field)'
+        default=0,
+        help='Explicit audio duration cap; 0 preserves full audio with long-form decoding (default: 0)'
     )
     
     parser.add_argument(

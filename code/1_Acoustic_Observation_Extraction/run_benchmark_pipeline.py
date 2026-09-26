@@ -21,6 +21,7 @@ import wave
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import dataclass
 from pathlib import Path
+from audio_paths import audio_paths, configure_audio_paths
 from typing import Any, Dict, Iterable, List, Optional, Sequence, Tuple
 
 
@@ -799,10 +800,11 @@ def _parse_sense_of_environment_md(path: Path) -> Optional[Dict[str, Any]]:
 
 def _audio_rel_stem_for_features(audio_path: Path, dataset_root: Path, split: str, run_root: Path) -> str:
     """Path under split without extension, e.g. p225/foo for nested uploads (mirrors dataset layout)."""
-    bases = [dataset_root / split, run_root / "resample_to_16k" / split]
+    bases = [dataset_root / split, audio_paths(run_root)["audio_16k_root"] / split]
     for base in bases:
+        # Keep relative IDs of symlink input views; target names may differ.
         try:
-            rel = audio_path.resolve().relative_to(base.resolve())
+            rel = audio_path.absolute().relative_to(base.absolute())
             return str(rel.with_suffix("")).replace("\\", "/")
         except ValueError:
             continue
@@ -833,10 +835,10 @@ def _build_one_json(
     # Flat layout (common with batch_splits / merged jobs): dataset has audio_machine/foo.wav but
     # tools write resample_to_16k/foo.wav with no audio_machine/ segment — try <leaf> at tool root last.
     resampled_wav = _pick_existing(
-        run_root / "resample_to_16k" / split / subdirs / f"{leaf}.wav",
-        run_root / "resample_to_16k" / split / f"{stem}.wav",
-        run_root / "resample_to_16k" / f"{stem}.wav",
-        run_root / "resample_to_16k" / f"{leaf}.wav",
+        audio_paths(run_root)["audio_16k_root"] / split / subdirs / f"{leaf}.wav",
+        audio_paths(run_root)["audio_16k_root"] / split / f"{stem}.wav",
+        audio_paths(run_root)["audio_16k_root"] / f"{stem}.wav",
+        audio_paths(run_root)["audio_16k_root"] / f"{leaf}.wav",
     )
     whisper_lab = _pick_existing(
         run_root / "whisper_transcribe_lab" / split / subdirs / f"{leaf}.lab",
@@ -932,7 +934,7 @@ def _input_for_model_source_files(
     Batch tools process whole directories and are not limited by --max-files; using
     resampled wavs keeps JSON aggregation aligned with actual tool outputs.
     """
-    resampled = _list_audio_files(run_root / "resample_to_16k", True)
+    resampled = _list_audio_files(audio_paths(run_root)["audio_16k_root"], True)
     if resampled:
         return {"": resampled}, "resample_to_16k"
     return split_files, "dataset_scan"
@@ -948,7 +950,7 @@ def _build_input_for_model_jsons(
 ) -> None:
     """
     For each audio file, aggregate tool outputs into a single JSON under
-    {run_root}/input_for_model, following the structure of 1_NonverbalTTS.json.
+    {run_root}/input_for_model, following the structure of 1_humanlike100.json.
     """
     # Collect all tasks
     tasks = []
@@ -1018,6 +1020,35 @@ def _build_input_for_model_jsons(
                         print(f"[input_for_model] Failed to write {out_path}: {e}")
                 except Exception as e:
                     print(f"[input_for_model] Failed to process {audio_path}: {e}")
+
+
+def _tool_coverage(tool_name: str, run_root: Path) -> Optional[Dict[str, Any]]:
+    """Check each audio's required artifact, rather than one matching glob."""
+    suffixes = {
+        'whisper_transcribe_lab': '.lab', 'mfa_align_from_lab': '.TextGrid',
+        'wavelet': '.prom', 'yamnet_frame_level': '_frame_results.csv',
+        'respiro_breath_detection': '_breath_intervals.txt',
+        'sense_of_environment': '_analysis.md', 'sidon_clean_wav': '.wav',
+        'speaker_stability_ecapa': '_similarity.txt',
+    }
+    if tool_name not in suffixes:
+        return None
+    source = audio_paths(run_root)['audio_16k_root']
+    expected = sorted(source.rglob('*.wav'))
+    output = audio_paths(run_root)["clean_audio_root"] if tool_name == "sidon_clean_wav" else run_root/tool_name
+    missing = []
+    for wav in expected:
+        rel = wav.relative_to(source)
+        name = wav.stem + suffixes[tool_name]
+        p = output/rel.parent/name
+        if not p.is_file():
+            candidates = list(output.rglob(name))
+            p = candidates[0] if len(candidates)==1 else p
+        if not p.is_file():
+            missing.append(rel.as_posix())
+        elif tool_name in {'whisper_transcribe_lab','wavelet','mfa_align_from_lab'} and not p.read_text(encoding='utf-8',errors='replace').strip():
+            missing.append(rel.as_posix())
+    return {'expected':len(expected),'present':len(expected)-len(missing),'missing':missing,'complete':bool(expected) and not missing}
 
 
 def _process_one_target(
@@ -1105,13 +1136,15 @@ def _process_one_target(
         "run_dir": str(run_dir),
         "tool": tool_name,
     }
+    mapping.update({k:str(v) for k,v in audio_paths(run_root).items()})
     for k, v in meta_row.items():
         mapping[f"meta__{k}"] = str(v)
     
     # Check if should skip (incremental_artifacts: still run tool; pass per-file skip flags)
     incremental = bool(tool.get("incremental_artifacts", False))
     if skip_existing and not dry_run and not incremental:
-        if _check_artifacts_exist(artifacts, mapping):
+        coverage = _tool_coverage(tool_name, run_root)
+        if _check_artifacts_exist(artifacts, mapping) and (coverage is None or coverage['complete']):
             if not quiet:
                 print(f"  ⊘ Skipped (artifacts already exist)")
             return {
@@ -1215,6 +1248,13 @@ def _process_one_target(
             run_entry["returncode"] = rc
             extra = "whisper finished with rc=0 but produced no .lab artifacts"
             run_entry["stderr_tail"] = ((run_entry.get("stderr_tail") or "") + ("\n" if run_entry.get("stderr_tail") else "") + extra)[-stderr_tail_chars:]
+        coverage = _tool_coverage(tool_name, run_root)
+        if coverage is not None:
+            run_entry['coverage'] = coverage
+            if rc == 0 and not coverage['complete']:
+                rc = 2
+                run_entry['returncode'] = rc
+                run_entry['stderr_tail'] = (run_entry.get('stderr_tail','') + '\nIncomplete per-audio artifacts: ' + json.dumps(coverage,ensure_ascii=False))[-stderr_tail_chars:]
         
         if not quiet:
             if rc == 0:
@@ -1311,6 +1351,10 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         default="",
         help="If set to an existing run_root path, only rebuild input_for_model JSONs from existing artifacts.",
     )
+    ap.add_argument('--audio-16k-dir', help='Existing mono 16 kHz WAVs with matching relative IDs; read directly')
+    ap.add_argument('--audio-cache-dir', help='Location for necessary audio transformations, separate from feature outputs')
+    ap.add_argument('--clean-audio-dir', help='Existing restored WAVs with matching relative IDs; skip Sidon')
+    ap.add_argument('--clean-audio-16k-dir', help='Existing restored mono 16 kHz WAVs; skip Sidon and its resampling')
     args = ap.parse_args(argv)
 
     if not args.skip_env_check and not args.dry_run and not args.rebuild_input_for_model:
@@ -1409,6 +1453,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     split_files: Dict[str, List[Path]] = {}
     split_meta: Dict[str, Dict[str, Dict[str, str]]] = {}
     all_files = _list_audio_files(dataset_root, bool(args.recursive))
+    routing = configure_audio_paths(run_root, dataset_root, all_files,
+        args.audio_16k_dir, args.audio_cache_dir, args.clean_audio_dir, args.clean_audio_16k_dir)
+    report['audio_routing'] = routing
     files = all_files
     if args.max_files and len(files) > args.max_files:
         files = files[: args.max_files]
@@ -1451,6 +1498,9 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
         return deps
 
     def _run_tool(tool: Dict[str, Any]) -> Dict[str, Any]:
+        if tool.get('name') in routing['reused_stages']:
+            return {'name':tool['name'], 'status':'ok', 'runs':[], 'reused_audio':True,
+                    'note':'Shared input path; no audio copy or conversion executed'}
         tool_name = tool.get("name") or "unnamed"
         workdir = _resolve_workdir(str(tool["workdir"]), tools_config)
 

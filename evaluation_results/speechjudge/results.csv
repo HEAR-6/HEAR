@@ -1,0 +1,7 @@
+Dataset,Domain,Evaluator,Metric,Value,Unit,n
+SpeechJudge-Eval,,WER,Binary preference accuracy,57.9,%,1000
+SpeechJudge-Eval,,DNSMOS,Binary preference accuracy,57.9,%,1000
+SpeechJudge-Eval,,Qwen2.5-Omni,Binary preference accuracy,60.6,%,1000
+SpeechJudge-Eval,,SpeechJudge-BTRM,Binary preference accuracy,72.8,%,1000
+SpeechJudge-Eval,,Qwen3-Omni-Thinking,Binary preference accuracy,62.1,%,1000
+SpeechJudge-Eval,,Qwen3-Omni-Thinking + HEAR,Binary preference accuracy,68.2,%,1000

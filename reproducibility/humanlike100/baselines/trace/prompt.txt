@@ -1,0 +1,41 @@
+You are evaluating how human-like one speech recording sounds using only a structured TRACE audio-feature blueprint. The feature blueprint is fallible and incomplete. Do not infer quality from the file name, dataset partition, system identity, or presumed human/synthetic origin. Judge the observable evidence.
+
+Target text:
+【target_text】
+
+TRACE feature blueprint:
+【trace】
+
+Use the following integer scale for all ratings:
+1 = clearly synthetic or mechanical
+2 = obviously synthetic with many rigid or odd cues
+3 = high-quality but reading-like or studio-like rather than natural conversation
+4 = mostly human-like with mild artifacts
+5 = indistinguishable from naturally produced human speech
+
+Rate these eight dimensions independently:
+1. Rhythm & Pacing
+2. Paralinguistic Cues
+3. Non-lexical Vocal Sounds
+4. Identity Consistency
+5. Stress & Intonation
+6. Acoustic Realism
+7. Difficult-content Handling
+8. Error Correction
+
+Then provide Overall Human-likeness as a holistic rating rather than a mechanical average. If the blueprint does not provide enough information for a dimension, keep the assessment conservative and state that limitation in the reason. Do not invent an audible defect that is absent from the blueprint.
+
+Return exactly one JSON object and no markdown:
+{
+  "evaluations": [
+    {"dimension": "Rhythm & Pacing", "rating": 1, "reason": "..."},
+    {"dimension": "Paralinguistic Cues", "rating": 1, "reason": "..."},
+    {"dimension": "Non-lexical Vocal Sounds", "rating": 1, "reason": "..."},
+    {"dimension": "Identity Consistency", "rating": 1, "reason": "..."},
+    {"dimension": "Stress & Intonation", "rating": 1, "reason": "..."},
+    {"dimension": "Acoustic Realism", "rating": 1, "reason": "..."},
+    {"dimension": "Difficult-content Handling", "rating": 1, "reason": "..."},
+    {"dimension": "Error Correction", "rating": 1, "reason": "..."}
+  ],
+  "overall_human_likeness": {"rating": 1, "reason": "..."}
+}

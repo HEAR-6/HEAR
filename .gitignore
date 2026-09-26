@@ -21,8 +21,7 @@ runtime_data/
 **/._*
 *.log
 
-# Validation WAVs must not be published before per-item provenance and
-# redistribution permissions have been completed in manifest.csv.
+# Legacy evaluation-assets workspace; the bundled dataset is under datasets/.
 /evaluation_assets/
 evaluation_assets/validation_set/audio/audio_human/*.wav
 evaluation_assets/validation_set/audio/audio_machine/*.wav
@@ -38,5 +37,10 @@ evaluation_assets/validation_set/audio/assembly_report.json
 code/1_Acoustic_Observation_Extraction/Extraction_tools/Librosa_and_praat/praat_barren
 code/models/
 
-# Docs (optional local copies)
-docs/
+# Private deployment files and credentials.
+**/.runtime_secrets/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
